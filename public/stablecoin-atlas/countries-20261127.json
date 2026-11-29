@@ -453,11 +453,11 @@
       "confidence": "low",
       "sources": [
         {
-          "title": "Regulatory evidence",
-          "url": "https://prifi.info/access/countries/af/"
+          "title": "Bloomberg: Afghanistan crypto ban",
+          "url": "https://news.bloomberglaw.com/crypto/taliban-ban-crypto-in-afghanistan-arrest-digital-coin-dealers"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "banned",
       "nuance_en": "Crypto transactions restricted or banned",
       "nuance_zh": "加密交易受限或被禁"
@@ -478,6 +478,9 @@
       "currency": "AFN",
       "regime": "managed_float"
     },
+    "flags": [
+      "patched:fc-20261129-c2-asia-south-central-west-1"
+    ],
     "fx_volatility": {
       "currency": "AFN",
       "window_start": "2023-11-27",
@@ -667,7 +670,7 @@
           "url": "https://laws.gov.ag/wp-content/uploads/2020/07/No.-16-of-2020-Digital-Assets-Business-Act-2020.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Digital Assets Business Act 2020",
       "regulator": "Financial Services Regulatory Commission"
     },
@@ -692,7 +695,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "XCD",
@@ -887,6 +891,11 @@
           "title": "Anguilla FSC legislative library",
           "url": "https://www.fsc.org.ai/legislation.php",
           "publisher": "Anguilla Financial Services Commission"
+        },
+        {
+          "title": "Digital Assets Business Act 2023",
+          "url": "https://www.fsc.org.ai/documents/Document%20Library/Legislation/Digital%20Asset%20Business%20Act%2C%202023.pdf",
+          "publisher": "Anguilla FSC"
         }
       ],
       "last_reviewed": "2026-11-29",
@@ -915,7 +924,8 @@
     "flags": [
       "patched:qa-urls",
       "patched:qa-fix3",
-      "patched:fc-20261129-americas-caribbean"
+      "patched:fc-20261129-americas-caribbean",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "XCD",
@@ -1702,14 +1712,19 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "unclear",
-      "summary_en": "A locally applicable stablecoin framework could not be verified from reliable sources.",
-      "summary_zh": "未能从可靠来源核实当地适用的稳定币制度。",
-      "sources": [],
+      "summary_en": "Antarctica has no single sovereign jurisdiction; the Antarctic Treaty preserves differing territorial claims. A continent-wide stablecoin framework was not verified.",
+      "summary_zh": "南极洲没有单一主权司法管辖区；《南极条约》保留各方领土主张。未核实适用于整个南极洲的稳定币制度。",
+      "sources": [
+        {
+          "title": "Antarctic Treaty Secretariat: the Antarctic Treaty",
+          "url": "https://www.ats.aq/e/antarctictreaty.html?trk=article-ssr-frontend-pulse_little-text-block"
+        }
+      ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "unclear",
@@ -1727,7 +1742,8 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-urls",
-      "patched:qa-fix2"
+      "patched:qa-fix2",
+      "patched:fc-20261129-c2-oceania-antarctic-1"
     ],
     "fx_volatility": {
       "currency": "XXX",
@@ -1976,8 +1992,8 @@
     "sovereign_iso2": "US",
     "stablecoin": {
       "status": "legal_regulated",
-      "summary_en": "The GENIUS Act establishes a federal payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
-      "summary_zh": "《GENIUS法案》建立联邦支付稳定币发行监管框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
+      "summary_en": "As a US territory, federal law applies: the GENIUS Act establishes a payment stablecoin issuer framework, effective 18 January 2027, with implementation and transition continuing.",
+      "summary_zh": "作为美国领地，适用联邦法律：《GENIUS法案》建立支付稳定币发行框架，自2027年1月18日起生效，实施和过渡安排仍在推进。",
       "sources": [
         {
           "title": "Federal Register: GENIUS Act commencement",
@@ -1988,7 +2004,7 @@
       "crypto_general": "legal_regulated",
       "nuance_en": "Enacted, effective 18 January 2027",
       "nuance_zh": "已立法，2027年1月18日生效",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "GENIUS Act",
       "effective_date": "2027-01-18",
       "regulator": "Federal and state payment stablecoin regulators",
@@ -2008,7 +2024,8 @@
     },
     "flags": [
       "patched:qa-key",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-oceania-antarctic-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -2188,10 +2205,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Financial Market Authority (FMA)"
     },
     "fx_controls": {
       "level": "none",
@@ -2214,6 +2237,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -2635,7 +2659,7 @@
           "publisher": "CFATF"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -2657,7 +2681,8 @@
     },
     "flags": [
       "patched:qa-urls",
-      "patched:qa-fix2"
+      "patched:qa-fix2",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "AWG",
@@ -2665,7 +2690,7 @@
       "window_end": "2026-11-27",
       "rate_start": 1.7899999618530273,
       "rate_end": 1.79,
-      "change_pct": -0.000002131115794945515,
+      "change_pct": -2.131115794945515e-06,
       "max_depreciation_pct": -4.299619753720052,
       "max_appreciation_pct": 3.9130431477499172,
       "band": "pegged",
@@ -3071,24 +3096,27 @@
       "nuance_zh": "加密资产规则制定中"
     },
     "fx_controls": {
-      "level": "none",
-      "note_en": "Foreign exchange and transfers are generally liberal.",
-      "note_zh": "外汇兑换及资金转移总体宽松。",
-      "confidence": "medium",
+      "level": "moderate",
+      "note_en": "Personal transfers abroad face limits; some transactions require supporting documents.",
+      "note_zh": "个人境外汇款受到限额约束，部分交易须提供证明文件。",
+      "confidence": "high",
       "sources": [
         {
-          "title": "Foreign exchange evidence",
-          "url": "https://www.trade.gov/country-commercial-guides/azerbaijan-trade-financing"
+          "title": "Central bank currency operations regulations",
+          "url": "https://www.cbar.az/law-189/decision-no-451?language=en"
         }
       ]
     },
     "currency_regime": {
       "currency": "AZN",
-      "regime": "hard_peg",
-      "anchor": "USD"
+      "regime": "managed_float",
+      "anchor": "USD",
+      "note_en": "The IMF describes a de facto stabilized arrangement; the manat has stayed close to 1.70 per US dollar.",
+      "note_zh": "国际货币基金组织将其列为事实上的稳定汇率安排；马纳特兑美元长期接近1.70。"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-asia-south-central-west-1"
     ],
     "fx_volatility": {
       "currency": "AZN",
@@ -3099,7 +3127,7 @@
       "change_pct": 0.049275070517862396,
       "max_depreciation_pct": -0.23335559721943122,
       "max_appreciation_pct": 0.24037824938727415,
-      "band": "pegged",
+      "band": "stable",
       "observations": 144,
       "series": [
         [
@@ -3241,7 +3269,7 @@
       "parallel_rate_note_zh": "",
       "direction": "flat"
     },
-    "risk_score": 20
+    "risk_score": 35
   },
   {
     "iso2": "BA",
@@ -3464,7 +3492,7 @@
           "url": "https://library.barbadosparliament-laws.com/index.html"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Virtual Asset Service Providers Act 2026",
       "regulator": "Financial Services Commission",
       "effective_date": "2026-10-16",
@@ -3495,7 +3523,8 @@
     },
     "flags": [
       "patched:qa-stablecoin2",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "BBD",
@@ -3897,10 +3926,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "National Bank of Belgium (NBB) and Financial Services and Markets Authority (FSMA); Ministry of Economy for certain EMT provisions"
     },
     "fx_controls": {
       "level": "none",
@@ -3923,6 +3958,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -4333,10 +4369,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Financial Supervision Commission (FSC) and Bulgarian National Bank (BNB)"
     },
     "fx_controls": {
       "level": "none",
@@ -4364,6 +4406,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -4548,15 +4591,18 @@
       "confidence": "high",
       "sources": [
         {
-          "title": "Regulatory evidence",
-          "url": "https://www.cbb.gov.bh/wp-content/uploads/2024/10/Stablecoin-Issuance-and-Offering-Module.pdf"
+          "title": "CBB Rulebook: Stablecoin Issuance and Offering",
+          "url": "https://cbben.thomsonreuters.com/sites/default/files/net_file_store/Vol_6_SIO_July_2025.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
       "nuance_en": "Stablecoin issuance regulated",
       "nuance_zh": "稳定币发行受监管",
-      "in_force": true
+      "in_force": true,
+      "key_law": "CBB Rulebook Volume 6, Stablecoin Issuance and Offering Module",
+      "regulator": "Central Bank of Bahrain",
+      "effective_date": "2025-07"
     },
     "fx_controls": {
       "level": "none",
@@ -4576,7 +4622,8 @@
       "anchor": "USD"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-asia-south-central-west-1"
     ],
     "fx_volatility": {
       "currency": "BHD",
@@ -5207,7 +5254,7 @@
           "publisher": "Légifrance"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -5224,6 +5271,7 @@
       "note_zh": "虽然不属于欧盟，仍依据货币协议使用欧元。"
     },
     "flags": [
+      "patched:fc-20261129-c2-americas-caribbean-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -6079,17 +6127,18 @@
           "publisher": "DNB"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "Sovereign-state open-capital treatment used as a provisional proxy; local exceptions require verification.",
-      "note_zh": "暂以宗主国资本开放制度作为参考；当地例外仍待核实。",
+      "note_en": "Bonaire is reported to have no exchange controls; the wider BES islands are provisionally treated as open pending confirmation.",
+      "note_zh": "据报告，博内尔没有外汇管制；其他荷属加勒比岛屿暂按开放处理，仍待核实。",
       "confidence": "low",
       "sources": [
         {
-          "title": "European Commission free movement of capital",
-          "url": "https://finance.ec.europa.eu/regulation-and-supervision/free-movement-capital_en"
+          "title": "Bonaire tax guide 2026",
+          "url": "https://www.dawgen.global/wp-content/uploads/tax-guides-2026/Dawgen_Global_Tax_Guide_Bonaire_2026.pdf",
+          "publisher": "Dawgen Global"
         }
       ]
     },
@@ -6099,7 +6148,8 @@
       "anchor": "USD"
     },
     "flags": [
-      "patched:qa-fx"
+      "patched:qa-fx",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -6723,8 +6773,8 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "summary_en": "The IMF reports no comprehensive crypto framework; bank access and domestic crypto payments are restricted.",
-      "summary_zh": "据国际货币基金组织，不丹尚无全面加密制度，银行参与及境内加密支付受限。",
+      "summary_en": "The IMF reports no comprehensive crypto framework and restrictions on bank on-ramping and crypto payments, alongside an approved tourist payment pilot.",
+      "summary_zh": "国际货币基金组织称，不丹尚无全面加密制度，银行入金和加密支付受限，但已批准游客支付试点。",
       "confidence": "high",
       "sources": [
         {
@@ -6732,7 +6782,7 @@
           "url": "https://www.imf.org/-/media/files/publications/tar/2026/english/tarea2026039.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
       "nuance_en": "Banks and crypto payments restricted",
       "nuance_zh": "银行参与及加密支付受限"
@@ -6753,10 +6803,12 @@
       "currency": "BTN",
       "regime": "hard_peg",
       "anchor": "INR",
-      "note_en": "The Indian rupee also circulates; the ngultrum is pegged at par."
+      "note_en": "The Indian rupee also circulates; the ngultrum is pegged at par.",
+      "note_zh": "印度卢比亦在流通；努尔特鲁姆与卢比按面值挂钩。"
     },
     "flags": [
       "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-asia-south-central-west-1",
       "anchor:INR"
     ],
     "fx_volatility": {
@@ -6920,14 +6972,23 @@
     "sovereign_iso2": "NO",
     "stablecoin": {
       "status": "unclear",
-      "summary_en": "A locally applicable stablecoin framework could not be verified from reliable sources.",
-      "summary_zh": "未能从可靠来源核实当地适用的稳定币制度。",
-      "sources": [],
+      "summary_en": "Norway enacted MiCA-based issuer rules, but its Dependencies Act does not automatically extend all Norwegian public law to Bouvet Island; extension of the issuer regime was not verified.",
+      "summary_zh": "挪威已制定基于MiCA的发行监管规则，但《属地法》并不自动将所有挪威公法延伸至布韦岛；未核实发行制度是否适用。",
+      "sources": [
+        {
+          "title": "Norwegian government: law in the dependencies",
+          "url": "https://www.regjeringen.no/en/documents/meld.-st.-32-20142015/id2415997/?ch=5"
+        },
+        {
+          "title": "Norwegian financial regulator: MiCA",
+          "url": "https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/?header=Rundskriv+og+rettleiingar"
+        }
+      ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "unclear",
@@ -6949,7 +7010,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:fc-20261129-oceania-antarctic"
+      "patched:fc-20261129-oceania-antarctic",
+      "patched:fc-20261129-c2-oceania-antarctic-1"
     ],
     "fx_volatility": {
       "currency": "XXX",
@@ -7199,12 +7261,15 @@
       "confidence": "medium",
       "sources": [
         {
-          "title": "Belarus cryptocurrency regulation",
-          "url": "https://wwws.loc.gov/law/help/cryptocurrency/belarus.php",
-          "publisher": "Library of Congress"
+          "title": "Library of Congress: Regulatory Approaches to Cryptoassets",
+          "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2019668148/2019668148.pdf"
+        },
+        {
+          "title": "Decree on digital tokens",
+          "url": "https://cis-legislation.com/document.fwx?rgn=162121"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted"
     },
     "fx_controls": {
@@ -7225,7 +7290,8 @@
     },
     "flags": [
       "patched:qa-stablecoin2",
-      "patched:qa-fix2"
+      "patched:qa-fix2",
+      "patched:fc-20261129-c2-europe-other-1"
     ],
     "fx_volatility": {
       "currency": "BYN",
@@ -7404,11 +7470,11 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "nuance_en": "Virtual asset services require licensing",
-      "nuance_zh": "虚拟资产服务须持牌",
-      "summary_en": "Virtual asset services fall within financial services licensing; licence availability and a separate stablecoin issuer framework remain uncertain.",
-      "summary_zh": "虚拟资产服务纳入金融服务许可范围；牌照发放及专门稳定币制度仍不明朗。",
-      "crypto_general": "legal_unregulated",
+      "nuance_en": "Virtual asset services restricted",
+      "nuance_zh": "虚拟资产服务受限",
+      "summary_en": "The Financial Services Commission Act restricts virtual asset services without a licence and originally barred issuing relevant licences through 2025. Current licence availability remains uncertain; no stablecoin-specific issuer regime was verified.",
+      "summary_zh": "金融服务委员会法限制无牌虚拟资产服务，原规定相关牌照在2025年底前不得发放。目前牌照发放情况尚不明，未核实稳定币发行专门制度。",
+      "crypto_general": "restricted",
       "confidence": "low",
       "sources": [
         {
@@ -7416,7 +7482,9 @@
           "url": "https://www.agm.gov.bz/uploads/laws/64bae9b5dca1d_Act_No._08_of_2023_Financial_Services_Commission_Act.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "key_law": "Financial Services Commission Act 2023, section 81",
+      "regulator": "Financial Services Commission"
     },
     "fx_controls": {
       "level": "moderate",
@@ -7436,7 +7504,8 @@
       "anchor": "USD"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-americas-mainland-1"
     ],
     "fx_volatility": {
       "currency": "BZD",
@@ -7841,8 +7910,8 @@
     "sovereign_iso2": "AU",
     "stablecoin": {
       "status": "partial",
-      "summary_en": "Existing financial and AML rules can apply to digital assets. A dedicated stablecoin issuer licensing framework remains proposed.",
-      "summary_zh": "现有金融与反洗钱规则可能适用；稳定币发行专项许可制度仍在拟议中。",
+      "summary_en": "As an Australian external territory, Australian financial and AML rules apply to digital assets where applicable. A dedicated payment stablecoin issuer framework remains proposed.",
+      "summary_zh": "作为澳大利亚外部领地，相关澳大利亚金融及反洗钱规则适用于数字资产；支付稳定币发行专项制度仍在拟议中。",
       "sources": [
         {
           "title": "ASIC digital asset guidance",
@@ -7857,7 +7926,7 @@
       "crypto_general": "legal_regulated",
       "nuance_en": "Issuer rules proposed",
       "nuance_zh": "发行规则拟议中",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -7872,6 +7941,7 @@
       "anchor": "AUD"
     },
     "flags": [
+      "patched:fc-20261129-c2-oceania-antarctic-1",
       "anchor:AUD"
     ],
     "fx_volatility": {
@@ -9136,7 +9206,7 @@
     "iso3": "COK",
     "name_en": "Cook Islands",
     "name_zh": "库克群岛",
-    "sovereign_iso2": "NZ",
+    "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
       "summary_en": "The Cook Islands FIU addresses reporting of digital asset transactions; an advisory group is considering crypto policy. New Zealand law does not automatically apply.",
@@ -9149,23 +9219,27 @@
         {
           "title": "Cook Islands crypto advisory group",
           "url": "https://www.pmoffice.gov.ck/2026/03/09/government-establishes-cryptocurrency-advisory-working-group/"
+        },
+        {
+          "title": "NZ FMA: stablecoin regulatory pathway consultation",
+          "url": "https://www.fma.govt.nz/news/all-releases/media-releases/stablecoin-regulatory-pathway-consultation/"
         }
       ],
       "confidence": "medium",
       "crypto_general": "legal_regulated",
       "nuance_en": "Local reporting rules",
       "nuance_zh": "当地申报规则",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "New Zealand’s generally open exchange regime is used as a provisional proxy; local exceptions remain unverified.",
-      "note_zh": "暂以新西兰总体开放的外汇制度作为参考；当地例外尚未核实。",
+      "note_en": "The 1948 exchange control regulations were revoked by the 2012 customs law. No comprehensive current assessment of capital-account restrictions was found; none remains provisional.",
+      "note_zh": "2012年海关法废除了1948年外汇管制条例。未找到对现行资本账户限制的全面评估；暂列为无管制。",
       "confidence": "low",
       "sources": [
         {
-          "title": "IMF AREAER 2023 overview",
-          "url": "https://www.elibrary.imf.org/supplemental/book/9798400260391/9798400260391.xml/AEIEA2023001-S001_SOURCE_PDF.pdf"
+          "title": "Cook Islands Customs Revenue and Border Protection Act, section 365 and schedule 7",
+          "url": "https://cook-islands.tradeportal.org/media/Customs%20Revenue%20and%20Border%20Protection_merged.pdf"
         }
       ]
     },
@@ -9178,6 +9252,7 @@
     },
     "flags": [
       "patched:qa-fx",
+      "patched:fc-20261129-c2-oceania-antarctic-1",
       "anchor:NZD"
     ],
     "fx_volatility": {
@@ -10483,7 +10558,7 @@
           "publisher": "Cubalex"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Central Bank Resolutions 215/2021 and 89/2022",
       "regulator": "Banco Central de Cuba"
     },
@@ -10503,12 +10578,13 @@
     "currency_regime": {
       "currency": "CUP",
       "regime": "managed_float",
-      "note_en": "CUC was withdrawn; multiple official and informal exchange rates complicate classification.",
-      "note_zh": "可兑换比索已退出流通；多种官方及非正式汇率并存。"
+      "note_en": "The public and private sector use a managed floating rate; two other official rates apply to state transactions.",
+      "note_zh": "公众及私营部门适用管理浮动汇率，国家部门交易另有两档官方汇率。"
     },
     "flags": [
       "patched:qa-stablecoin2",
-      "patched:fc-20261129-americas-caribbean"
+      "patched:fc-20261129-americas-caribbean",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "CUP",
@@ -10922,7 +10998,7 @@
           "publisher": "CBCS"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Centrale Bank van Curaçao en Sint Maarten"
     },
     "fx_controls": {
@@ -10946,7 +11022,8 @@
       "note_zh": "2025年加勒比盾取代荷属安的列斯盾，与美元按1.79比1挂钩。"
     },
     "flags": [
-      "patched:qa-urls"
+      "patched:qa-urls",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "XCG",
@@ -10972,8 +11049,8 @@
     "sovereign_iso2": "AU",
     "stablecoin": {
       "status": "partial",
-      "summary_en": "Existing financial and AML rules can apply to digital assets. A dedicated stablecoin issuer licensing framework remains proposed.",
-      "summary_zh": "现有金融与反洗钱规则可能适用；稳定币发行专项许可制度仍在拟议中。",
+      "summary_en": "As an Australian external territory, Australian financial and AML rules apply to digital assets where applicable. A dedicated payment stablecoin issuer framework remains proposed.",
+      "summary_zh": "作为澳大利亚外部领地，相关澳大利亚金融及反洗钱规则适用于数字资产；支付稳定币发行专项制度仍在拟议中。",
       "sources": [
         {
           "title": "ASIC digital asset guidance",
@@ -10988,7 +11065,7 @@
       "crypto_general": "legal_regulated",
       "nuance_en": "Issuer rules proposed",
       "nuance_zh": "发行规则拟议中",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -11003,6 +11080,7 @@
       "anchor": "AUD"
     },
     "flags": [
+      "patched:fc-20261129-c2-oceania-antarctic-1",
       "anchor:AUD"
     ],
     "fx_volatility": {
@@ -11195,10 +11273,21 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
+        },
+        {
+          "title": "MiCA legislation and designation of competent authorities",
+          "url": "https://www.cysec.gov.cy/en-GB/legislation/services-markets/Markets-in-crypto-assets/",
+          "publisher": "CySEC"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Cyprus Securities and Exchange Commission (CySEC) and Central Bank of Cyprus"
     },
     "fx_controls": {
       "level": "none",
@@ -11221,6 +11310,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -11413,10 +11503,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Czech National Bank (CNB)"
     },
     "fx_controls": {
       "level": "none",
@@ -11436,7 +11532,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1"
     ],
     "fx_volatility": {
       "currency": "CZK",
@@ -11632,9 +11729,14 @@
         {
           "title": "National authority: MiCA token issuers",
           "url": "https://bafin.de/DE/unternehmen-maerkte/erlaubnis-registrierung/geschaefte-krypto/emission-art-emt/emission-art-emt.html"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "in_force": true,
       "regulator": "BaFin; European Banking Authority for significant tokens"
     },
@@ -11660,6 +11762,7 @@
     "flags": [
       "patched:qa-fix1",
       "patched:qa-fix4a",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -11841,10 +11944,10 @@
       "status": "partial",
       "nuance_en": "Crypto service provider circular",
       "nuance_zh": "加密资产服务商通函",
-      "summary_en": "The central bank lists a 2026 amendment to its crypto-asset service provider circular. A stablecoin-specific issuer regime has not been verified.",
-      "summary_zh": "央行列出2026年加密资产服务商通函修订；尚未核实稳定币发行专门制度。",
-      "crypto_general": "unclear",
-      "confidence": "low",
+      "summary_en": "Central bank circulars govern crypto-asset service providers, including trading, exchange and custody. A stablecoin-specific issuer regime has not been verified.",
+      "summary_zh": "央行通函监管加密资产服务商，包括交易、兑换和托管；尚未核实稳定币发行专门制度。",
+      "crypto_general": "legal_regulated",
+      "confidence": "medium",
       "sources": [
         {
           "title": "Central Bank of Djibouti Circular 2026-01",
@@ -11856,7 +11959,7 @@
         }
       ],
       "last_reviewed": "2026-11-29",
-      "key_law": "Circular 2026-01 (details not independently verified)",
+      "key_law": "Circular 2025-01, as amended by Circular 2026-01",
       "regulator": "Central Bank of Djibouti"
     },
     "fx_controls": {
@@ -11884,7 +11987,8 @@
     "flags": [
       "patched:qa-stablecoin",
       "patched:qa-fix4b",
-      "patched:fc-20261129-africa-east-middle-south"
+      "patched:fc-20261129-africa-east-middle-south",
+      "patched:fc-20261129-c2-africa-east-middle-south-1"
     ],
     "fx_volatility": {
       "currency": "DJF",
@@ -12076,10 +12180,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Danish Financial Supervisory Authority (Finanstilsynet)"
     },
     "fx_controls": {
       "level": "none",
@@ -12103,6 +12213,7 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -12294,7 +12405,7 @@
           "url": "https://dominica.gov.dm/laws/2022/Virtual_Asset_Business_Act_202_Act_1_of_2022.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Virtual Asset Business Act 2022"
     },
     "fx_controls": {
@@ -12318,7 +12429,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "XCD",
@@ -12515,7 +12627,7 @@
           "publisher": "Cripto Dominicano"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -12535,7 +12647,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "DOP",
@@ -13152,10 +13265,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Estonian Financial Supervision Authority (Finantsinspektsioon)"
     },
     "fx_controls": {
       "level": "none",
@@ -13178,6 +13297,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -13803,12 +13923,18 @@
       "status": "unclear",
       "nuance_en": "Stablecoin rules not verified",
       "nuance_zh": "稳定币规则尚未核实",
-      "summary_en": "Reliable jurisdiction-specific evidence was insufficient to determine the legal treatment of stablecoin issuance or use.",
-      "summary_zh": "现有可靠的当地资料不足，无法确定稳定币发行或使用的法律地位。",
+      "summary_en": "The mutual evaluation found no evidence of virtual-asset activity or providers; it does not establish the legal treatment of stablecoin issuance or use.",
+      "summary_zh": "反洗钱评估未发现虚拟资产交易或服务商，但不足以确定稳定币发行或使用的法律地位。",
       "crypto_general": "unclear",
       "confidence": "low",
-      "sources": [],
-      "last_reviewed": "2026-11-27"
+      "sources": [
+        {
+          "title": "Eritrea mutual evaluation report",
+          "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-mer/Eritrea-MER-2025.pdf.coredownload.inline.pdf",
+          "publisher": "ESAAMLG"
+        }
+      ],
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "strict",
@@ -13827,6 +13953,9 @@
       "regime": "hard_peg",
       "anchor": "USD"
     },
+    "flags": [
+      "patched:fc-20261129-c2-africa-east-middle-south-1"
+    ],
     "fx_volatility": {
       "currency": "ERN",
       "window_start": "2024-03-02",
@@ -13834,8 +13963,8 @@
       "rate_start": 15,
       "rate_end": 15,
       "change_pct": 0,
-      "max_depreciation_pct": -0.0000680666474406344,
-      "max_appreciation_pct": 0.000039800015838586944,
+      "max_depreciation_pct": -6.80666474406344e-05,
+      "max_appreciation_pct": 3.9800015838586944e-05,
       "band": "pegged",
       "observations": 144,
       "series": [
@@ -14001,10 +14130,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Bank of Spain (ART and EMT issuers); CNMV (crypto-asset services)"
     },
     "fx_controls": {
       "level": "none",
@@ -14027,6 +14162,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -14441,10 +14577,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Finnish Financial Supervisory Authority (FIN-FSA)"
     },
     "fx_controls": {
       "level": "none",
@@ -14467,6 +14609,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -14646,19 +14789,23 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "summary_en": "Fiji prohibits virtual asset service businesses and related services to residents, including services involving stablecoins. A blanket ban on individual possession was not verified.",
-      "summary_zh": "斐济禁止虚拟资产服务商经营及向居民提供相关服务，涵盖稳定币；未核实个人持有是否全面禁止。",
+      "summary_en": "Fiji prohibits virtual asset service businesses and related services to residents, including stablecoins. The central bank also prohibits crypto payments and purchases using funds held in Fiji; a blanket ban on possession was not verified.",
+      "summary_zh": "斐济禁止虚拟资产服务商经营及向居民提供相关服务，涵盖稳定币。央行还禁止加密货币支付及使用境内资金购买；未核实个人持有是否全面禁止。",
       "sources": [
         {
           "title": "RBF virtual asset services prohibition",
           "url": "https://www.rbf.gov.fj/wp-content/uploads/2025/09/Press-Release-No-15-VASP-Prohibition.pdf"
+        },
+        {
+          "title": "Reserve Bank of Fiji: crypto payments and purchases",
+          "url": "https://www.rbf.gov.fj/press-release-no-08-rbf-cautions-public-on-the-use-of-and-investment-in-cryptocurrencies-and-virtual-assets/"
         }
       ],
       "confidence": "high",
       "crypto_general": "restricted",
       "nuance_en": "Virtual asset services prohibited",
       "nuance_zh": "虚拟资产服务被禁止",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "effective_date": "2025-08-30"
     },
     "fx_controls": {
@@ -14678,6 +14825,9 @@
       "regime": "hard_peg",
       "anchor": "basket"
     },
+    "flags": [
+      "patched:fc-20261129-c2-oceania-antarctic-1"
+    ],
     "fx_volatility": {
       "currency": "FJD",
       "window_start": "2023-11-27",
@@ -15053,12 +15203,17 @@
       "status": "unclear",
       "summary_en": "A locally applicable stablecoin framework could not be verified from reliable sources.",
       "summary_zh": "未能从可靠来源核实当地适用的稳定币制度。",
-      "sources": [],
+      "sources": [
+        {
+          "title": "IMF: digital money in Pacific island countries",
+          "url": "https://www.imf.org/-/media/files/publications/dp/2024/english/rdmea.pdf"
+        }
+      ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -15083,7 +15238,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:fc-20261129-oceania-antarctic"
+      "patched:fc-20261129-oceania-antarctic",
+      "patched:fc-20261129-c2-oceania-antarctic-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -15266,22 +15422,25 @@
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "No general exchange controls identified; sanctions and ordinary financial checks may apply.",
-      "note_zh": "未发现普遍外汇管制；制裁和一般金融审查仍可能适用。",
+      "note_en": "A Faroese bank prospectus reported no general exchange controls in 2007; current local restrictions could not be independently verified.",
+      "note_zh": "法罗银行招股书称2007年没有普遍外汇管制；当前当地限制尚未独立核实。",
       "confidence": "low",
       "sources": [
         {
-          "title": "Faroese banknotes",
-          "url": "https://www.nationalbanken.dk/en/what-we-do/notes-and-coins/faroese-banknote-series"
+          "title": "Føroya Banki prospectus: exchange controls",
+          "url": "https://attachment.news.eu.nasdaq.com/a3676e9a7cd0716c3a02335eefe2b73c4"
         }
       ]
     },
     "currency_regime": {
       "currency": "DKK",
       "regime": "hard_peg",
-      "anchor": "EUR"
+      "anchor": "EUR",
+      "note_en": "Faroese króna banknotes exchange at par with Danish kroner; DKK follows Denmark’s euro exchange-rate policy.",
+      "note_zh": "法罗克朗纸币与丹麦克朗平价兑换；丹麦克朗遵循丹麦的欧元汇率政策。"
     },
     "flags": [
+      "patched:fc-20261129-c2-europe-other-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -15478,11 +15637,16 @@
         {
           "title": "National authority: MiCA token issuers",
           "url": "https://acpr.banque-france.fr/fr/professionnels/lacpr-vous-accompagne/parcours-fintech/contenus-pedagogiques/de-quel-statut-releve-mon-activite/jemets-des-crypto-actifs"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "in_force": true,
-      "regulator": "ACPR and AMF; European Banking Authority for significant tokens"
+      "regulator": "ACPR (ART and EMT issuers); AMF and ACPR (crypto-asset services)"
     },
     "fx_controls": {
       "level": "none",
@@ -15506,6 +15670,7 @@
     "flags": [
       "patched:qa-fix1",
       "patched:qa-fix4a",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -16140,19 +16305,19 @@
           "url": "https://www.garfin.gd/index.php/legislation/virtual-asset-legislation"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Virtual Asset Business Act 2021"
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "IMF AREAER reported no controls on capital and money market instruments in 2019; more recent comprehensive verification was unavailable.",
-      "note_zh": "IMF 2019年报告称资本及货币市场工具交易没有管制；未找到更新的全面核实资料。",
-      "confidence": "low",
+      "note_en": "The 2004 order generally suspended the listed exchange-control provisions; ordinary financial checks still apply.",
+      "note_zh": "2004年命令普遍暂停所列外汇管制条款；一般金融审查仍适用。",
+      "confidence": "medium",
       "sources": [
         {
-          "title": "2019 AREAER overview: Grenada",
-          "url": "https://www.imf.org/-/media/files/publications/areaer/aeiea2019001-overview.pdf",
-          "publisher": "IMF"
+          "title": "Exchange control instruments",
+          "url": "https://www.investcaricom.org/market-rating-index/evidence/national-law/exchange-control/",
+          "publisher": "InvestCARICOM"
         }
       ]
     },
@@ -16164,7 +16329,8 @@
       "note_zh": "东加勒比元与美元挂钩，汇率为2.70比1。"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "XCD",
@@ -16354,7 +16520,7 @@
         },
         {
           "title": "National Bank of Georgia Order No. 52/04 on stablecoin initial offerings",
-          "url": "https://nbg.gov.ge/fm/%E1%83%A1%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%AE%E1%83%93%E1%83%9D/vasps/initial-coin-offering-stablecoin-final-eng.pdf",
+          "url": "https://nbg.gov.ge/fm/%E1%83%A1%E1%83%90%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%AE%E1%83%93%E1%83%9D/vasps/initial-coin-offering-stablecoin-final-eng.pdf",
           "publisher": "National Bank of Georgia"
         }
       ],
@@ -16364,7 +16530,8 @@
       "nuance_zh": "稳定币首次发行须事先获批",
       "key_law": "National Bank Order No. 52/04",
       "regulator": "National Bank of Georgia",
-      "in_force": true
+      "in_force": true,
+      "effective_date": "2026-03-09"
     },
     "fx_controls": {
       "level": "none",
@@ -16386,7 +16553,8 @@
       "patched:qa-key",
       "patched:qa-fix1",
       "patched:qa-fix5",
-      "patched:fc-20261129-asia-south-central-west"
+      "patched:fc-20261129-asia-south-central-west",
+      "patched:fc-20261129-c2-asia-south-central-west-1"
     ],
     "fx_volatility": {
       "currency": "GEL",
@@ -16549,31 +16717,42 @@
     "sovereign_iso2": "FR",
     "stablecoin": {
       "status": "legal_regulated",
-      "nuance_en": "Stablecoin regulatory framework",
-      "nuance_zh": "稳定币监管制度",
+      "nuance_en": "MiCA stablecoin rules apply",
+      "nuance_zh": "适用MiCA稳定币规则",
       "summary_en": "As an EU outermost region and French department, French Guiana is covered by MiCA stablecoin rules.",
       "summary_zh": "法属圭亚那是法国海外省及欧盟最外层地区，适用MiCA稳定币规则。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
         {
-          "title": "French Guiana cryptoasset regulation and legal status",
-          "url": "https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en"
+          "title": "French Guiana and the euro",
+          "url": "https://economy-finance.ec.europa.eu/euro/use-euro/euro-outside-euro-area_en",
+          "publisher": "European Commission"
         },
         {
-          "title": "MiCA crypto-assets regulation",
-          "url": "https://www.finanstilsynet.dk/lovgivning/eu-lovsamling/mica"
+          "title": "Markets in Crypto-assets Regulation",
+          "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj",
+          "publisher": "European Union"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "key_law": "Regulation (EU) 2023/1114 (MiCA)",
+      "regulator": "ACPR and AMF",
+      "effective_date": "2024-06-30"
     },
     "fx_controls": {
       "level": "none",
       "note_en": "Current and capital transactions are generally open, subject to standard reporting and exceptions.",
       "note_zh": "经常项目和资本项目总体开放，常规申报和例外规定仍适用。",
       "confidence": "medium",
-      "sources": []
+      "sources": [
+        {
+          "title": "Free movement of capital",
+          "url": "https://finance.ec.europa.eu/regulation-and-supervision/free-movement-capital_en",
+          "publisher": "European Commission"
+        }
+      ]
     },
     "currency_regime": {
       "currency": "EUR",
@@ -16582,6 +16761,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-americas-mainland-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -16787,8 +16967,13 @@
       "level": "none",
       "note_en": "No general exchange controls identified; sanctions and ordinary financial checks may apply.",
       "note_zh": "未发现普遍外汇管制；制裁和一般金融审查仍可能适用。",
-      "confidence": "low",
-      "sources": []
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "IMF Guernsey financial sector assessment",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2011/002/article-A001-en.xml"
+        }
+      ]
     },
     "currency_regime": {
       "currency": "GBP",
@@ -16797,6 +16982,7 @@
     },
     "flags": [
       "patched:qa-key2",
+      "patched:fc-20261129-c2-europe-other-1",
       "anchor:GBP"
     ],
     "fx_volatility": {
@@ -17227,7 +17413,12 @@
       "note_en": "No general exchange controls identified; sanctions and ordinary financial checks may apply.",
       "note_zh": "未发现普遍外汇管制；制裁和一般金融审查仍可能适用。",
       "confidence": "medium",
-      "sources": []
+      "sources": [
+        {
+          "title": "Investing in Gibraltar: exchange controls",
+          "url": "https://www.gibraltarlaw.com/media/2026/01/Legal-500-Investing-In.-Comparative-Guide.pdf"
+        }
+      ]
     },
     "currency_regime": {
       "currency": "GIP",
@@ -17236,6 +17427,7 @@
     },
     "flags": [
       "patched:qa-key2",
+      "patched:fc-20261129-c2-europe-other-1",
       "anchor:GBP"
     ],
     "fx_volatility": {
@@ -18060,7 +18252,7 @@
           "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Regulation (EU) 2023/1114 (MiCA)",
       "regulator": "AMF and ACPR",
       "effective_date": "2024-06-30",
@@ -18087,6 +18279,7 @@
     "flags": [
       "patched:qa-fix1",
       "patched:qa-fix4b",
+      "patched:fc-20261129-c2-americas-caribbean-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -18498,10 +18691,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Hellenic Capital Market Commission (HCMC) and Bank of Greece"
     },
     "fx_controls": {
       "level": "none",
@@ -18524,6 +18723,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -18709,13 +18909,17 @@
         {
           "title": "South Georgia currency information",
           "url": "https://gov.gs/wp-content/uploads/2024/04/240325-GSGSSI-Coins-Tender-Invitation-FINAL-For-Publication.pdf"
+        },
+        {
+          "title": "SGSSI laws: constitutional framework",
+          "url": "https://laws.gov.gs/constitutional/"
         }
       ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "unclear",
@@ -18739,6 +18943,7 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-urls",
+      "patched:fc-20261129-c2-oceania-antarctic-1",
       "anchor:GBP"
     ],
     "fx_volatility": {
@@ -18926,11 +19131,17 @@
       "confidence": "medium",
       "sources": [
         {
+          "title": "Decree 15-2026",
+          "url": "https://www.congreso.gob.gt/detalle_pdf/decretos/13705",
+          "publisher": "Congress of Guatemala"
+        },
+        {
           "title": "Guatemala cryptoasset regulation and legal status",
           "url": "https://www.terralex.org/insights-cross-border-guides/terralex-cross-border-guide-to-crypto-assets/guatemala"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "key_law": "Decree 15-2026, anti-money-laundering law"
     },
     "fx_controls": {
       "level": "none",
@@ -18950,7 +19161,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-americas-mainland-1"
     ],
     "fx_volatility": {
       "currency": "GTQ",
@@ -19129,8 +19341,8 @@
     "sovereign_iso2": "US",
     "stablecoin": {
       "status": "legal_regulated",
-      "summary_en": "The GENIUS Act establishes a federal payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
-      "summary_zh": "《GENIUS法案》建立联邦支付稳定币发行监管框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
+      "summary_en": "As a US territory, federal law applies: the GENIUS Act establishes a payment stablecoin issuer framework, effective 18 January 2027, with implementation and transition continuing.",
+      "summary_zh": "作为美国领地，适用联邦法律：《GENIUS法案》建立支付稳定币发行框架，自2027年1月18日起生效，实施和过渡安排仍在推进。",
       "sources": [
         {
           "title": "Federal Register: GENIUS Act commencement",
@@ -19141,7 +19353,7 @@
       "crypto_general": "legal_regulated",
       "nuance_en": "Enacted, effective 18 January 2027",
       "nuance_zh": "已立法，2027年1月18日生效",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "GENIUS Act",
       "effective_date": "2027-01-18",
       "regulator": "Federal and state payment stablecoin regulators",
@@ -19161,7 +19373,8 @@
     },
     "flags": [
       "patched:qa-key",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-oceania-antarctic-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -19977,14 +20190,23 @@
     "sovereign_iso2": "AU",
     "stablecoin": {
       "status": "unclear",
-      "summary_en": "A locally applicable stablecoin framework could not be verified from reliable sources.",
-      "summary_zh": "未能从可靠来源核实当地适用的稳定币制度。",
-      "sources": [],
+      "summary_en": "Heard and McDonald Islands are an Australian external territory. Australia has proposed payment stablecoin issuer rules, but their existing local application was not verified.",
+      "summary_zh": "赫德岛和麦克唐纳群岛是澳大利亚外部领地。澳大利亚已拟议支付稳定币发行规则，但未核实现有规则在当地的适用范围。",
+      "sources": [
+        {
+          "title": "Australian external territories and applicable laws",
+          "url": "https://www.legislation.gov.au/help-and-resources/understanding-legislation/territories"
+        },
+        {
+          "title": "ASIC digital asset guidance",
+          "url": "https://www.asic.gov.au/regulatory-resources/digital-transformation/digital-assets-financial-products-and-services"
+        }
+      ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "unclear",
@@ -20005,7 +20227,8 @@
       "note_zh": "当地无流通货币；XXX是无货币的ISO代码。"
     },
     "flags": [
-      "patched:qa-fx"
+      "patched:qa-fx",
+      "patched:fc-20261129-c2-oceania-antarctic-1"
     ],
     "fx_volatility": {
       "currency": "XXX",
@@ -20047,10 +20270,15 @@
     },
     "fx_controls": {
       "level": "strict",
-      "note_en": "The central bank has rationed dollar access; businesses report severe difficulty paying imports and repatriating profits.",
-      "note_zh": "央行曾配给美元；企业报告支付进口款和汇出利润面临严重困难。",
-      "confidence": "medium",
+      "note_en": "The FX auction has rationed access to dollars; 2026 reforms eased documentation and access, but restrictions and allocation pressures remain.",
+      "note_zh": "外汇拍卖曾配给美元；2026年改革简化文件要求并改善外汇获取，但限制和分配压力仍存。",
+      "confidence": "low",
       "sources": [
+        {
+          "title": "Honduras 2026 IMF program review",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2026/160/article-A001-en.xml",
+          "publisher": "IMF"
+        },
         {
           "title": "US investment climate statement 2024",
           "url": "https://2021-2025.state.gov/reports/2024-investment-climate-statements/honduras/"
@@ -20064,7 +20292,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-americas-mainland-1"
     ],
     "fx_volatility": {
       "currency": "HNL",
@@ -20256,10 +20485,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Croatian National Bank (ART and EMT issuers); HANFA (crypto-asset services)"
     },
     "fx_controls": {
       "level": "none",
@@ -20282,6 +20517,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -20479,7 +20715,7 @@
           "publisher": "Horizon 360"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -20499,7 +20735,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "HTG",
@@ -20693,13 +20930,19 @@
           "publisher": "European Union"
         },
         {
-          "title": "Hungary repeals crypto-asset validation regime",
-          "url": "https://cms.law/en/hun/legal-updates/hungary-repeals-crypto-asset-conversion-validation-regime",
-          "publisher": "CMS"
+          "title": "Act XXXVIII of 2026 repealing crypto conversion validation provisions",
+          "url": "https://www.magyarkozlony.hu/hivatalos-lapok/II4qavV14uUUFMxsMkPD6a6394ffb8e81/dokumentumok/0d5f80ec06f807d7a5f83a87bb3d91ef5f39534f/letoltes",
+          "publisher": "Hungarian Official Gazette"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Magyar Nemzeti Bank (MNB)"
     },
     "fx_controls": {
       "level": "none",
@@ -20719,7 +20962,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1"
     ],
     "fx_volatility": {
       "currency": "HUF",
@@ -20907,7 +21151,7 @@
       "sources": [
         {
           "title": "Digital financial asset trading rules",
-          "url": "https://ojk.go.id/id/regulasi/Pages/POJK-27-2024-AKD-AK.aspx",
+          "url": "https://ojk.go.id/id/regulasi/Documents/Pages/POJK-27-2024-AKD-AK/POJK%2027%20Tahun%202024%20Penyelenggaraan%20Perdagangan%20Aset%20Keuangan%20Digital%20Termasuk%20Aset%20Kripto%20AKD%20AK.pdf",
           "publisher": "OJK"
         },
         {
@@ -20926,7 +21170,7 @@
           "publisher": "SPP & Partners"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "OJK; Bank Indonesia",
       "key_law": "OJK Regulation 27/2024, amended by 23/2025; Bank Indonesia Regulation 23/6/PBI/2021"
     },
@@ -20952,7 +21196,8 @@
     "flags": [
       "patched:qa-fix3",
       "patched:qa-fix4b",
-      "patched:qa-fix5"
+      "patched:qa-fix5",
+      "patched:fc-20261129-c2-asia-east-southeast-1"
     ],
     "fx_volatility": {
       "currency": "IDR",
@@ -21144,10 +21389,16 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA Article 93: list of national competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf",
+          "publisher": "ESMA"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Central Bank of Ireland"
     },
     "fx_controls": {
       "level": "none",
@@ -21170,6 +21421,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -21372,14 +21624,20 @@
       "note_en": "The shekel is generally convertible and capital movements are open.",
       "note_zh": "谢克尔通常可自由兑换，资本流动开放。",
       "confidence": "medium",
-      "sources": []
+      "sources": [
+        {
+          "title": "IMF Israel 2026 informational annex",
+          "url": "https://www.elibrary.imf.org/abstract/journals/002/2026/161/article-A002-en.xml"
+        }
+      ]
     },
     "currency_regime": {
       "currency": "ILS",
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-c2-asia-south-central-west-1"
     ],
     "fx_volatility": {
       "currency": "ILS",
@@ -21579,8 +21837,13 @@
       "level": "none",
       "note_en": "No general exchange controls identified; current primary evidence on capital flows is limited.",
       "note_zh": "未发现普遍外汇管制；有关资本流动的近期一手证据有限。",
-      "confidence": "low",
-      "sources": []
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Isle of Man banking and finance",
+          "url": "https://cains.com/banking-and-finance-isle-of-man-structuring-and-documentation-considerations/"
+        }
+      ]
     },
     "currency_regime": {
       "currency": "GBP",
@@ -21592,6 +21855,7 @@
     "flags": [
       "patched:qa-key2",
       "patched:qa-fix4b",
+      "patched:fc-20261129-c2-europe-other-1",
       "anchor:GBP"
     ],
     "fx_volatility": {
@@ -21999,20 +22263,28 @@
     "name_zh": "英属印度洋领地",
     "sovereign_iso2": "GB",
     "stablecoin": {
-      "status": "unclear",
-      "nuance_en": "Territorial application unverified",
-      "nuance_zh": "属地规则尚未核实",
-      "summary_en": "The territory is UK-administered and the UK–Mauritius treaty has not entered into force. The application of either country’s stablecoin regime locally could not be verified.",
-      "summary_zh": "该地区目前由英国管理，英毛主权条约尚未生效；两国稳定币制度是否适用于当地尚未核实。",
+      "status": "legal_regulated",
+      "nuance_en": "UK regime inherited; commencement pending",
+      "nuance_zh": "按英国制度归类，尚待生效",
+      "summary_en": "Following the atlas inheritance rule, the UK stablecoin regime is attributed to this UK-administered territory. The UK regime is enacted and expected to apply from 25 October 2027; its territorial application has not been independently verified.",
+      "summary_zh": "按本图谱属地继承规则，归入英国稳定币制度。英国制度已颁布，预计于2027年10月25日适用；其在本地的适用性尚未独立核实。",
       "crypto_general": "unclear",
       "confidence": "low",
       "sources": [
         {
-          "title": "International law and the Chagos Archipelago",
+          "title": "House of Lords: Stablecoins and UK regulations",
+          "url": "https://publications.parliament.uk/pa/ld5902/ldselect/ldfsrc/6/604.htm"
+        },
+        {
+          "title": "Chagos Archipelago: UK parliamentary briefing",
           "url": "https://commonslibrary.parliament.uk/research-briefings/cbp-10512/"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "key_law": "Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026",
+      "regulator": "UK Financial Conduct Authority (inherited classification)",
+      "effective_date": "2027-10-25",
+      "in_force": false
     },
     "fx_controls": {
       "level": "unclear",
@@ -22032,7 +22304,8 @@
       "anchor": "USD"
     },
     "flags": [
-      "patched:qa-fx"
+      "patched:qa-fx",
+      "patched:fc-20261129-c2-africa-east-middle-south-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -22189,7 +22462,7 @@
       "parallel_rate_note_zh": "基准货币；汇率恒为1。 直接使用美元（美元化）。",
       "direction": "flat"
     },
-    "risk_score": 35
+    "risk_score": 10
   },
   {
     "iso2": "IQ",
@@ -22228,11 +22501,14 @@
     "currency_regime": {
       "currency": "IQD",
       "regime": "hard_peg",
-      "anchor": "USD"
+      "anchor": "USD",
+      "note_en": "The official rate was reset to about 1,500 dinars per US dollar in October 2026; market rates can differ.",
+      "note_zh": "2026年10月官方汇率调整至约每美元1,500第纳尔；市场汇率可能不同。"
     },
     "flags": [
       "patched:qa-key3",
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-asia-south-central-west-1",
       "peg-break-or-devaluation"
     ],
     "fx_volatility": {
@@ -22437,8 +22713,12 @@
       "confidence": "high",
       "sources": [
         {
-          "title": "Foreign exchange evidence",
-          "url": "https://apnews.com/article/e367634d8853c8fa4a341132cd577f31"
+          "title": "IMF Iran Article IV informational annex",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2018/093/article-A002-en.xml"
+        },
+        {
+          "title": "Iranian rial hits record low",
+          "url": "https://time.com/article/2026/08/24/iranian-rial-hits-record-low-new-us-sanctions/"
         }
       ]
     },
@@ -22447,7 +22727,8 @@
       "regime": "managed_float"
     },
     "flags": [
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-c2-asia-south-central-west-1"
     ],
     "fx_volatility": {
       "currency": "IRR",
@@ -22630,7 +22911,7 @@
       "nuance_zh": "MiCA稳定币规则生效",
       "summary_en": "The EEA MiCA framework regulates asset-referenced and e-money tokens, with authorisation or notification requirements depending on the issuer and token. Crypto-asset services are also regulated.",
       "summary_zh": "欧洲经济区MiCA规则监管资产参考代币和电子货币代币，发行人须按类型满足授权或通知要求；加密资产服务亦受监管。",
-      "key_law": "MiCA as incorporated into the EEA Agreement and national law",
+      "key_law": "Act No. 101/2025 on markets for crypto-assets; MiCA as incorporated into the EEA Agreement",
       "effective_date": "2026-01-01",
       "crypto_general": "legal_regulated",
       "confidence": "high",
@@ -22644,9 +22925,14 @@
           "title": "Markets in crypto-assets and MiCA",
           "url": "https://hagvisar.sedlabanki.is/fjarmalaeftirlit/markadir-med-syndareignir-og-mica/",
           "publisher": "Central Bank of Iceland"
+        },
+        {
+          "title": "Act No. 101/2025 on markets for crypto-assets",
+          "url": "https://www.althingi.is/lagas/nuna/2025101.html",
+          "publisher": "Althingi"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Central Bank of Iceland",
       "in_force": true
     },
@@ -22668,7 +22954,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-1"
     ],
     "fx_volatility": {
       "currency": "ISK",
@@ -22860,10 +23147,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.consob.it/en/web/consob-and-its-activities/micar"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Bank of Italy and CONSOB"
     },
     "fx_controls": {
       "level": "none",
@@ -22886,6 +23178,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -23288,7 +23581,7 @@
           "publisher": "Jamaica Gleaner"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Virtual Asset Service Providers Act 2026"
     },
     "fx_controls": {
@@ -23311,7 +23604,8 @@
       "note_zh": "IMF将实际汇率安排归为类似爬行制，法定制度为浮动汇率。"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "JMD",
@@ -24157,39 +24451,49 @@
     "name_zh": "吉尔吉斯斯坦",
     "sovereign_iso2": null,
     "stablecoin": {
-      "status": "partial",
-      "summary_en": "Virtual-asset exchanges require licences; whether a specific stablecoin issuance approval is in force is uncertain.",
-      "summary_zh": "虚拟资产交易所须持牌；专门的稳定币发行审批是否生效仍不确定。",
-      "confidence": "low",
+      "status": "legal_regulated",
+      "summary_en": "The amended virtual-assets law covers stablecoin issuance and initial placement; issuances must be registered with the authorized agency. Only secured virtual assets may be issued.",
+      "summary_zh": "修订后的虚拟资产法涵盖稳定币发行及首次发售；发行须向主管机构登记，且仅允许发行有担保的虚拟资产。",
+      "confidence": "high",
       "sources": [
         {
-          "title": "Regulatory evidence",
+          "title": "National Investment Agency: virtual assets",
           "url": "https://invest.gov.kg/en/invest-compass/sectors/virtual-assets"
+        },
+        {
+          "title": "Amendments to virtual assets law signed",
+          "url": "https://en.kabar.kg/news/law-on-amendments-in-virtual-assets-signed/"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
-      "nuance_en": "Virtual asset exchanges require licences",
-      "nuance_zh": "虚拟资产交易所须持牌"
+      "nuance_en": "Stablecoin issuance requires registration",
+      "nuance_zh": "稳定币发行须登记",
+      "key_law": "Law on Virtual Assets No. 12 of 2022, as amended in 2026",
+      "regulator": "National Agency for Virtual Assets and Blockchain Technologies",
+      "in_force": true
     },
     "fx_controls": {
-      "level": "none",
-      "note_en": "Foreign currencies can generally be bought and sold; special restrictions may apply.",
-      "note_zh": "外币一般可买卖，特殊情况下可能适用限制。",
-      "confidence": "medium",
+      "level": "moderate",
+      "note_en": "Foreign exchange is generally available, but restrictions on individuals exporting US dollar cash remain.",
+      "note_zh": "外汇通常可获得，但个人携带美元现钞出境仍受限制。",
+      "confidence": "high",
       "sources": [
         {
-          "title": "Foreign exchange evidence",
-          "url": "https://www.trade.gov/country-commercial-guides/kyrgyz-republic-trade-financing"
+          "title": "IMF Kyrgyz Republic 2026 Article IV",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2026/163/article-A001-en.xml"
         }
       ]
     },
     "currency_regime": {
       "currency": "KGS",
-      "regime": "managed_float"
+      "regime": "managed_float",
+      "note_en": "The som floats de jure with intervention; the IMF classified the de facto arrangement as crawl-like in 2025.",
+      "note_zh": "索姆名义上浮动，央行进行干预；国际货币基金组织2025年将其实际安排列为类爬行制。"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-asia-south-central-west-1"
     ],
     "fx_volatility": {
       "currency": "KGS",
@@ -24342,7 +24646,7 @@
       "parallel_rate_note_zh": "",
       "direction": "flat"
     },
-    "risk_score": 20
+    "risk_score": 15
   },
   {
     "iso2": "KH",
@@ -24581,23 +24885,27 @@
         {
           "title": "IMF Kiribati 2026 Article IV",
           "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1kirea2026001.pdf"
+        },
+        {
+          "title": "IMF: digital money in Pacific island countries",
+          "url": "https://www.imf.org/-/media/files/publications/dp/2024/english/rdmea.pdf"
         }
       ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "The Australian dollar is used; IMF evidence indicates generally open current and capital transactions.",
-      "note_zh": "使用澳元；IMF资料显示经常及资本交易总体开放。",
-      "confidence": "medium",
+      "note_en": "The IMF reports no restrictions on current international payments; the absence of capital-account controls is less well documented.",
+      "note_zh": "IMF报告称经常项目国际付款不受限制；资本账户是否完全开放的证据较少。",
+      "confidence": "low",
       "sources": [
         {
-          "title": "IMF AREAER overview 2019",
-          "url": "https://www.imf.org/-/media/files/publications/areaer/aeiea2019001-overview.pdf"
+          "title": "IMF Kiribati 2026 Article IV informational annex",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2026/099/article-A002-en.xml"
         }
       ]
     },
@@ -24610,6 +24918,7 @@
     },
     "flags": [
       "patched:qa-fx",
+      "patched:fc-20261129-c2-oceania-antarctic-1",
       "anchor:AUD"
     ],
     "fx_volatility": {
@@ -24788,15 +25097,24 @@
     "name_zh": "科摩罗",
     "sovereign_iso2": null,
     "stablecoin": {
-      "status": "unclear",
-      "nuance_en": "Stablecoin rules not verified",
-      "nuance_zh": "稳定币规则尚未核实",
-      "summary_en": "Reliable jurisdiction-specific evidence was insufficient to determine the legal treatment of stablecoin issuance or use.",
-      "summary_zh": "现有可靠的当地资料不足，无法确定稳定币发行或使用的法律地位。",
-      "crypto_general": "unclear",
-      "confidence": "low",
-      "sources": [],
-      "last_reviewed": "2026-11-27"
+      "status": "partial",
+      "nuance_en": "Virtual asset services not authorised",
+      "nuance_zh": "虚拟资产服务未获授权",
+      "summary_en": "The central bank says virtual-asset services are not authorised and no corresponding licences have been issued. No stablecoin-specific issuer framework was verified.",
+      "summary_zh": "央行称虚拟资产服务未获授权，相关牌照亦未发放；尚未核实稳定币发行专门制度。",
+      "crypto_general": "restricted",
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Central Bank of Comoros warning on fraudulent authorisations",
+          "url": "https://banque-comores.km/uploads/COMMUNIQUE-BCC-banques-illegales(1).pdf"
+        },
+        {
+          "title": "Comoros crypto licence status",
+          "url": "https://jagelski.com/crypto-licensing/comoros/"
+        }
+      ],
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -24817,6 +25135,7 @@
     },
     "flags": [
       "patched:qa-fx",
+      "patched:fc-20261129-c2-africa-east-middle-south-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -24986,7 +25305,7 @@
       "parallel_rate_note_zh": "",
       "direction": "appreciation"
     },
-    "risk_score": 55
+    "risk_score": 50
   },
   {
     "iso2": "KN",
@@ -25004,19 +25323,24 @@
       "confidence": "low",
       "sources": [
         {
-          "title": "Virtual asset legislation",
-          "url": "https://www.fsrc.kn/law-library/virtual-assets?direction=asc&sort=created_on",
-          "publisher": "FSRC"
+          "title": "Regulatory framework and Virtual Asset Act",
+          "url": "https://www.nevisfsrc.com/regulatory-framework/supervision/",
+          "publisher": "Nevis FSRC"
+        },
+        {
+          "title": "Virtual Assets Amendment Bill 2021",
+          "url": "https://www.sknis.gov.kn/2021/03/03/virtual-assets-amendment-bill-2021/",
+          "publisher": "St Kitts and Nevis Information Service"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Virtual Asset Act 2020, as amended"
     },
     "fx_controls": {
       "level": "moderate",
-      "note_en": "Current payments are open, but the available exchange-control evidence indicates limits on some capital transfers.",
-      "note_zh": "经常项目付款开放，但现有外汇管制资料显示部分资本转移仍受限。",
-      "confidence": "low",
+      "note_en": "Some exchange-control provisions are suspended only up to EC$250,000; larger transfers may require approval.",
+      "note_zh": "部分外汇管制条款仅对不超过25万东加勒比元的交易暂停；较大金额可能需要审批。",
+      "confidence": "medium",
       "sources": [
         {
           "title": "Eastern Caribbean exchange-control instruments",
@@ -25034,7 +25358,8 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-stablecoin2",
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-c2-americas-caribbean-1"
     ],
     "fx_volatility": {
       "currency": "XCD",
@@ -25640,13 +25965,17 @@
           "title": "Kuwait central bank virtual asset circular",
           "url": "https://www.cbk.gov.kw/en/images/expart4-118687_v110_tcm10-118687.pdf",
           "publisher": "Central Bank of Kuwait"
+        },
+        {
+          "title": "CMA Circular No. 10 of 2023",
+          "url": "https://www.cma.gov.kw/en/web/cma/cma-board-releases/-/cmaboardreleases/detail/1384960"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "banned",
       "nuance_en": "Crypto payments, investment and mining banned",
       "nuance_zh": "禁止加密支付、投资及挖矿",
-      "key_law": "CMA Resolution 2023/111; CBK circular of 17 July 2023",
+      "key_law": "CMA Circular No. 10 of 2023; CBK circular of 17 July 2023",
       "regulator": "Capital Markets Authority and Central Bank of Kuwait"
     },
     "fx_controls": {
@@ -25668,7 +25997,8 @@
     },
     "flags": [
       "patched:qa-key2",
-      "patched:qa-fix2"
+      "patched:qa-fix2",
+      "patched:fc-20261129-c2-asia-south-central-west-1"
     ],
     "fx_volatility": {
       "currency": "KWD",
@@ -26517,11 +26847,11 @@
       "confidence": "high",
       "sources": [
         {
-          "title": "Regulatory evidence",
-          "url": "https://www.banqueduliban.gov.lb/CB%20Com/Laws%20And%20Regulations/Basic%20Circulars/Decision_7548_EN%C2%A782_3.pdf"
+          "title": "Basic Circular No. 69 to Banks, Article 10",
+          "url": "https://bdl.gov.lb/CB%20Com/Laws%20And%20Regulations/Basic%20Circulars/Decision_7548_EN%C2%A782_3.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
       "nuance_en": "Financial institutions need central bank approval",
       "nuance_zh": "金融机构须获央行批准"
@@ -26544,6 +26874,7 @@
     },
     "flags": [
       "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-asia-south-central-west-1",
       "peg-break-or-devaluation"
     ],
     "fx_volatility": {
@@ -26943,7 +27274,7 @@
       "nuance_zh": "MiCA稳定币规则生效",
       "summary_en": "The EEA MiCA framework regulates asset-referenced and e-money tokens, with authorisation or notification requirements depending on the issuer and token. Crypto-asset services are also regulated.",
       "summary_zh": "欧洲经济区MiCA规则监管资产参考代币和电子货币代币，发行人须按类型满足授权或通知要求；加密资产服务亦受监管。",
-      "key_law": "MiCA as incorporated into the EEA Agreement and national law",
+      "key_law": "Regulation (EU) 2023/1114 (MiCA); EEA MiCA Implementation Act",
       "effective_date": "2025-02-01",
       "crypto_general": "legal_regulated",
       "confidence": "high",
@@ -26957,9 +27288,14 @@
           "title": "MiCAR in Liechtenstein",
           "url": "https://www.fma-li.li/en/supervision-regulation/fintech/micar",
           "publisher": "Liechtenstein FMA"
+        },
+        {
+          "title": "MiCAR incorporation into the EEA Agreement",
+          "url": "https://www.fma-li.li/de/news/uebernahme-der-micar-in-das-ewr-abkommen-1483",
+          "publisher": "FMA Liechtenstein"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Financial Market Authority Liechtenstein",
       "in_force": true
     },
@@ -26990,6 +27326,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:CHF"
     ],
     "fx_volatility": {
@@ -27178,7 +27515,7 @@
           "url": "https://www.cbsl.gov.lk/en/node/14253"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
       "nuance_en": "Card purchases of crypto restricted",
       "nuance_zh": "使用支付卡购买加密货币受限"
@@ -27200,7 +27537,8 @@
       "regime": "managed_float"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "LKR",
@@ -27610,10 +27948,15 @@
     },
     "fx_controls": {
       "level": "moderate",
-      "note_en": "Transfers within the Common Monetary Area are generally free, while external capital transactions face exchange controls.",
-      "note_zh": "共同货币区内资金转移总体自由，对区外资本交易仍实行外汇管制。",
+      "note_en": "Transfers within the Common Monetary Area are generally free; external capital transactions remain subject to exchange controls. The IMF reported removal of the identified restriction on current payments in 2025.",
+      "note_zh": "共同货币区内资金转移总体自由，区外资本交易仍受外汇管制；国际货币基金组织报告称，经常项目付款限制已于2025年取消。",
       "confidence": "low",
       "sources": [
+        {
+          "title": "Lesotho 2025 Article IV informational annex",
+          "url": "https://www.elibrary.imf.org/abstract/journals/002/2025/267/article-A002-en.xml",
+          "publisher": "IMF"
+        },
         {
           "title": "Bank of Namibia exchange control FAQ",
           "url": "https://www.bon.com.na/Informations/FAQ/Exchange-Control.aspx"
@@ -27629,6 +27972,7 @@
     },
     "flags": [
       "patched:qa-fix3",
+      "patched:fc-20261129-c2-africa-east-middle-south-1",
       "anchor:ZAR"
     ],
     "fx_volatility": {
@@ -27821,10 +28165,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Bank of Lithuania"
     },
     "fx_controls": {
       "level": "none",
@@ -27847,6 +28196,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -28039,10 +28389,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2026-05/ESMA35-24871704-3058_Compliance_table_on_MiCA_knowledge_and_competence_Guidelines.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Commission de Surveillance du Secteur Financier (CSSF)"
     },
     "fx_controls": {
       "level": "none",
@@ -28065,6 +28420,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -28257,10 +28613,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Bank of Latvia (Latvijas Banka)"
     },
     "fx_controls": {
       "level": "none",
@@ -28283,6 +28644,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -28916,11 +29278,11 @@
           "url": "https://legimonaco.mc/tnc/loi/2022/07-07-1.528%402024.03.02/"
         },
         {
-          "title": "Parliamentary proposal No. 287",
-          "url": "https://www.conseil-national.mc/wp-content/uploads/2026/11/PPL-287-Crypto-actifs-Enregistrement-au-CN.pdf"
+          "title": "Monaco proposal 287 and bill 1131",
+          "url": "https://www.rosemont-int.com/en/article/news/monaco-proposition-de-loi-no-287-crypto-actifs-et-tokenisation-des-actifs"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated"
     },
     "fx_controls": {
@@ -28943,6 +29305,7 @@
     "flags": [
       "patched:qa-stablecoin2",
       "patched:qa-urls",
+      "patched:fc-20261129-c2-europe-other-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -29352,11 +29715,15 @@
       "confidence": "medium",
       "sources": [
         {
+          "title": "Capital Market Commission regulations and crypto-asset service provider register",
+          "url": "https://www.scmn.me/en/regulation"
+        },
+        {
           "title": "Montenegro crypto regulation",
           "url": "https://www.ronalegal.com/en/blog/montenegro-crypto-regulation"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated"
     },
     "fx_controls": {
@@ -29378,6 +29745,7 @@
     },
     "flags": [
       "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-europe-other-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -29559,8 +29927,8 @@
       "status": "legal_regulated",
       "nuance_en": "MiCA stablecoin rules apply",
       "nuance_zh": "适用MiCA稳定币规则",
-      "summary_en": "EU MiCA imposes authorisation and reserve requirements for covered asset-referenced and e-money tokens. French regulators supervise applicable activities.",
-      "summary_zh": "欧盟MiCA对资产参考代币和电子货币代币规定授权及储备要求，由法国监管机构执行。",
+      "summary_en": "As a French territory within the EU, Saint Martin is covered by MiCA’s authorisation and reserve requirements for asset-referenced and e-money tokens, supervised by French authorities.",
+      "summary_zh": "作为法国的欧盟境内领土，法属圣马丁适用MiCA资产参考代币和电子货币代币的授权及储备要求，由法国监管机构执行。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
@@ -29570,12 +29938,12 @@
           "publisher": "ESMA"
         },
         {
-          "title": "Territorial scope of EU law",
-          "url": "https://mtca.gov.mt/docs/default-source/documents/news/2025/implementing-guidelines-on-automatic-exchange-of-financial-account-information_version-4-7.pdf",
-          "publisher": "Malta tax authority"
+          "title": "EU territorial scope: French outermost regions",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1769942658106&uri=CELEX%3A52021XC0323%2803%29",
+          "publisher": "European Commission"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Regulation (EU) 2023/1114 (MiCA)",
       "regulator": "AMF and ACPR",
       "effective_date": "2024-06-30",
@@ -29595,6 +29963,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-americas-caribbean-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -29993,14 +30362,18 @@
         {
           "title": "APG Marshall Islands mutual evaluation",
           "url": "https://apgml.org/sites/default/files/documents/The_Marshall_Islands_MER_2024_-_Published_version.pdf"
+        },
+        {
+          "title": "IMF: operationalizing the monetary authority",
+          "url": "https://www.imf.org/-/media/files/publications/tar/2026/english/tarea2026048.pdf"
         }
       ],
       "confidence": "medium",
       "crypto_general": "restricted",
       "nuance_en": "VASP licensing required; none licensed",
       "nuance_zh": "虚拟资产服务商须持牌",
-      "last_reviewed": "2026-11-27",
-      "regulator": "Banking Commissioner"
+      "last_reviewed": "2026-11-29",
+      "regulator": "Marshall Islands Monetary Authority"
     },
     "fx_controls": {
       "level": "none",
@@ -30021,7 +30394,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-oceania-antarctic-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -31264,8 +31638,8 @@
     "sovereign_iso2": "US",
     "stablecoin": {
       "status": "legal_regulated",
-      "summary_en": "The GENIUS Act establishes a federal payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
-      "summary_zh": "《GENIUS法案》建立联邦支付稳定币发行监管框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
+      "summary_en": "As a US territory, federal law applies: the GENIUS Act establishes a payment stablecoin issuer framework, effective 18 January 2027, with implementation and transition continuing.",
+      "summary_zh": "作为美国领地，适用联邦法律：《GENIUS法案》建立支付稳定币发行框架，自2027年1月18日起生效，实施和过渡安排仍在推进。",
       "sources": [
         {
           "title": "Federal Register: GENIUS Act commencement",
@@ -31276,7 +31650,7 @@
       "crypto_general": "legal_regulated",
       "nuance_en": "Enacted, effective 18 January 2027",
       "nuance_zh": "已立法，2027年1月18日生效",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "GENIUS Act",
       "effective_date": "2027-01-18",
       "regulator": "Federal and state payment stablecoin regulators",
@@ -31296,7 +31670,8 @@
     },
     "flags": [
       "patched:qa-key",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-oceania-antarctic-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -31465,8 +31840,8 @@
       "status": "legal_regulated",
       "nuance_en": "MiCA stablecoin rules apply",
       "nuance_zh": "适用MiCA稳定币规则",
-      "summary_en": "EU MiCA imposes authorisation and reserve requirements for covered asset-referenced and e-money tokens. French regulators supervise applicable activities.",
-      "summary_zh": "欧盟MiCA对资产参考代币和电子货币代币规定授权及储备要求，由法国监管机构执行。",
+      "summary_en": "As a French territory within the EU, Martinique is covered by MiCA’s authorisation and reserve requirements for asset-referenced and e-money tokens, supervised by French authorities.",
+      "summary_zh": "作为法国的欧盟境内领土，马提尼克适用MiCA资产参考代币和电子货币代币的授权及储备要求，由法国监管机构执行。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
@@ -31476,12 +31851,12 @@
           "publisher": "ESMA"
         },
         {
-          "title": "Territorial scope of EU law",
-          "url": "https://mtca.gov.mt/docs/default-source/documents/news/2025/implementing-guidelines-on-automatic-exchange-of-financial-account-information_version-4-7.pdf",
-          "publisher": "Malta tax authority"
+          "title": "EU territorial scope: French outermost regions",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?qid=1769942658106&uri=CELEX%3A52021XC0323%2803%29",
+          "publisher": "European Commission"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Regulation (EU) 2023/1114 (MiCA)",
       "regulator": "AMF and ACPR",
       "effective_date": "2024-06-30",
@@ -31501,6 +31876,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-americas-caribbean-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -31903,18 +32279,20 @@
       "status": "partial",
       "nuance_en": "Local virtual asset rules",
       "nuance_zh": "当地虚拟资产规则",
-      "summary_en": "Montserrat has local virtual asset business regulations; a separate stablecoin-specific issuer framework was not verified. UK rules do not automatically apply.",
-      "summary_zh": "蒙特塞拉特有当地虚拟资产业务规则；尚未核实稳定币专门发行制度，英国规则不自动适用。",
+      "summary_en": "Montserrat, a British Overseas Territory with its own financial legislation, licenses virtual asset businesses under its 2023 Act. No stablecoin-specific issuer framework was verified.",
+      "summary_zh": "英国海外领土蒙特塞拉特依据当地2023年法律对虚拟资产业务实行许可；未核实稳定币专门发行制度。",
       "crypto_general": "legal_regulated",
       "confidence": "medium",
       "sources": [
         {
-          "title": "Eastern Caribbean Central Bank annual report 2024–2025",
-          "url": "https://cdn.eccb-centralbank.org/documents/2025-07-02-13-05-37-ECCB-2024-2025-Annual-ReportR.pdf",
-          "publisher": "ECCB"
+          "title": "Virtual Asset Business Act and regulations, revised edition",
+          "url": "https://www.gov.ms/wp-content/uploads/2026/02/11.36-Virtual-Asset-Business-Act.pdf",
+          "publisher": "Government of Montserrat"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "key_law": "Virtual Asset Business Act 2023",
+      "regulator": "Financial Services Commission Montserrat"
     },
     "fx_controls": {
       "level": "none",
@@ -31936,7 +32314,8 @@
       "note_zh": "东加勒比元与美元挂钩，汇率为2.70比1。"
     },
     "flags": [
-      "patched:qa-fx"
+      "patched:qa-fx",
+      "patched:fc-20261129-c2-americas-caribbean-2"
     ],
     "fx_volatility": {
       "currency": "XCD",
@@ -32128,10 +32507,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Malta Financial Services Authority (MFSA)"
     },
     "fx_controls": {
       "level": "none",
@@ -32154,6 +32538,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -32555,7 +32940,7 @@
           "url": "https://www.legal500.com/guides/chapter/maldives-banking-finance/"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
       "nuance_en": "Crypto is not legal tender",
       "nuance_zh": "加密货币不是法定货币"
@@ -32575,10 +32960,13 @@
     "currency_regime": {
       "currency": "MVR",
       "regime": "hard_peg",
-      "anchor": "USD"
+      "anchor": "USD",
+      "note_en": "The official dollar band is ±20% around MVR 12.85; the rate has remained near its weaker edge.",
+      "note_zh": "官方汇率围绕每美元12.85拉菲亚在上下20%区间浮动，实际汇率长期接近区间弱端。"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "MVR",
@@ -32770,7 +33158,7 @@
         },
         {
           "title": "Malawi national virtual asset risk assessment 2025",
-          "url": "https://www.fia.gov.mw/publications/VA_and_VASPs_Risk_Assessment_Report_2025.pdf",
+          "url": "https://fia.gov.mw/media/b6c73ec7c1a044a8b54c1bca2a97a3ed.pdf",
           "publisher": "Financial Intelligence Authority"
         }
       ],
@@ -32795,7 +33183,8 @@
     },
     "flags": [
       "patched:qa-stablecoin3",
-      "patched:fc-20261129-africa-east-middle-south"
+      "patched:fc-20261129-africa-east-middle-south",
+      "patched:fc-20261129-c2-africa-east-middle-south-2"
     ],
     "fx_volatility": {
       "currency": "MWK",
@@ -33431,8 +33820,14 @@
           "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1mozea2026001-source-pdf.pdf"
         },
         {
-          "title": "Mozambique extends export foreign currency conversion rule",
-          "url": "https://clubofmozambique.com/news/bank-of-mozambique-extends-rule-requiring-exporters-to-convert-50-of-foreign-currency-earnings-for-six-months/"
+          "title": "Notice 7/GBM/2026 extending export proceeds conversion",
+          "url": "https://www.bancomoc.mz/pt/media/noticias/aviso-n-%C2%BA-7-gbm-2026-de-1-de-outubro-prorroga%C3%A7%C3%A3o-do-regime-excepcional-de-convers%C3%A3o-de-receitas-de-exporta%C3%A7%C3%A3o-de-bens-e-servi%C3%A7os/",
+          "publisher": "Bank of Mozambique"
+        },
+        {
+          "title": "Notice 1/GBM/2025: 50% conversion",
+          "url": "https://www.bancomoc.mz/en/media/highlights/notice-no-1-gbm-2025-of-april-9-exceptional-regime-for-repatriation-and-conversion-of-export-earnings-of-goods-services-and-foreign-investment-income/",
+          "publisher": "Bank of Mozambique"
         }
       ]
     },
@@ -33441,7 +33836,8 @@
       "regime": "managed_float"
     },
     "flags": [
-      "patched:qa-stablecoin3"
+      "patched:qa-stablecoin3",
+      "patched:fc-20261129-c2-africa-east-middle-south-2"
     ],
     "fx_volatility": {
       "currency": "MZN",
@@ -33852,18 +34248,18 @@
       "crypto_general": "legal_regulated",
       "nuance_en": "French extension; implementation uncertain",
       "nuance_zh": "法国延伸适用，实施细节待核",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "French Monetary and Financial Code, Article L. 712-7; Ordinance 2024-936"
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "Sovereign-state open-capital treatment used as a provisional proxy; local exceptions require verification.",
-      "note_zh": "暂以宗主国资本开放制度作为参考；当地例外仍待核实。",
-      "confidence": "low",
+      "note_en": "The CFP franc area permits free capital movement with France and the rest of the world.",
+      "note_zh": "太平洋法郎区允许与法国及世界其他地区自由进行资本流动。",
+      "confidence": "high",
       "sources": [
         {
-          "title": "European Commission free movement of capital",
-          "url": "https://finance.ec.europa.eu/regulation-and-supervision/free-movement-capital_en"
+          "title": "IEOM annual report: CFP franc and capital movements",
+          "url": "https://www.ieom.fr/IMG/pdf/z251574_ieom_ra_24_bd_pap.pdf"
         }
       ]
     },
@@ -33877,6 +34273,7 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-key2",
+      "patched:fc-20261129-c2-oceania-antarctic-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -34274,8 +34671,8 @@
     "sovereign_iso2": "AU",
     "stablecoin": {
       "status": "partial",
-      "summary_en": "Existing financial and AML rules can apply to digital assets. A dedicated stablecoin issuer licensing framework remains proposed.",
-      "summary_zh": "现有金融与反洗钱规则可能适用；稳定币发行专项许可制度仍在拟议中。",
+      "summary_en": "Australian Commonwealth laws generally extend to Norfolk Island unless excluded. General financial and AML rules can apply; a dedicated stablecoin issuer framework remains proposed.",
+      "summary_zh": "澳大利亚联邦法律通常延伸至诺福克岛，除非另有排除。一般金融及反洗钱规则可能适用；稳定币发行专项制度仍在拟议中。",
       "sources": [
         {
           "title": "ASIC digital asset guidance",
@@ -34284,13 +34681,17 @@
         {
           "title": "Australian payment service provider proposal",
           "url": "https://ministers.treasury.gov.au/ministers/daniel-mulino-2025/media-releases/new-legislation-modernise-regulation-payment-service"
+        },
+        {
+          "title": "Norfolk Island Act, section 18",
+          "url": "https://www.legislation.gov.au/C2004A02035/2024-12-11/2024-12-11/text/1/epub/OEBPS/document_1/document_1.html"
         }
       ],
       "confidence": "high",
       "crypto_general": "legal_regulated",
       "nuance_en": "Issuer rules proposed",
       "nuance_zh": "发行规则拟议中",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -34305,6 +34706,7 @@
       "anchor": "AUD"
     },
     "flags": [
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:AUD"
     ],
     "fx_volatility": {
@@ -34710,11 +35112,17 @@
       "confidence": "medium",
       "sources": [
         {
+          "title": "Official Gazette, 17 January 2025",
+          "url": "https://digesto.asamblea.gob.ni/consultas/util/pdf.php?rdd=5N4UZDBc0w4%3D&type=rdd",
+          "publisher": "Government of Nicaragua"
+        },
+        {
           "title": "Nicaragua cryptoasset regulation and legal status",
           "url": "https://latamthread.com/country/nicaragua/guide/finance/fintech-payments-and-virtual-assets/"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "regulator": "Central Bank of Nicaragua and Financial Analysis Unit"
     },
     "fx_controls": {
       "level": "none",
@@ -34735,7 +35143,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-americas-mainland-1"
     ],
     "fx_volatility": {
       "currency": "NIO",
@@ -34927,10 +35336,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.dnb.nl/en/sector-information/open-book-supervision/laws-and-eu-regulations/micar/"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "De Nederlandsche Bank (DNB); Authority for the Financial Markets (AFM)"
     },
     "fx_controls": {
       "level": "none",
@@ -34953,6 +35367,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -35150,9 +35565,14 @@
           "title": "Risk Outlook December 2025",
           "url": "https://www.finanstilsynet.no/en/publications/risk-outlook-reports/risk-outlook--december-2025/html/2025/",
           "publisher": "Finanstilsynet"
+        },
+        {
+          "title": "Crypto-Assets Act (MiCA)",
+          "url": "https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/",
+          "publisher": "Finanstilsynet"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Finanstilsynet",
       "in_force": true
     },
@@ -35174,7 +35594,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2"
     ],
     "fx_volatility": {
       "currency": "NOK",
@@ -35363,7 +35784,7 @@
           "publisher": "Nepal Rastra Bank"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "banned",
       "nuance_en": "Virtual asset transactions and use banned",
       "nuance_zh": "禁止虚拟资产交易及使用",
@@ -35389,6 +35810,7 @@
     "flags": [
       "patched:qa-key2",
       "patched:qa-fix2",
+      "patched:fc-20261129-c2-asia-south-central-west-2",
       "anchor:INR"
     ],
     "fx_volatility": {
@@ -35568,19 +35990,23 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "summary_en": "AML rules cover virtual asset service providers; a separate stablecoin issuer regime was not verified.",
-      "summary_zh": "反洗钱规则涵盖虚拟资产服务商；未核实稳定币发行专项制度。",
+      "summary_en": "Virtual asset providers are subject to AML rules; Nauru established a virtual asset authority in 2025. A stablecoin-specific issuer regime was not verified.",
+      "summary_zh": "虚拟资产服务商须遵守反洗钱规则；瑙鲁于2025年设立虚拟资产监管机构。未核实稳定币发行专项制度。",
       "sources": [
         {
           "title": "Nauru mutual evaluation report",
           "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-mer/Nauru-MER-APG-November-2024.pdf.coredownload.inline.pdf"
+        },
+        {
+          "title": "IMF statement on Nauru virtual asset authority",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2025/275/article-A004-en.xml"
         }
       ],
       "confidence": "medium",
       "crypto_general": "legal_regulated",
       "nuance_en": "Virtual asset providers face AML rules",
       "nuance_zh": "虚拟资产服务商受反洗钱规则约束",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -35606,6 +36032,7 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:AUD"
     ],
     "fx_volatility": {
@@ -35784,20 +36211,20 @@
     "name_zh": "纽埃",
     "sovereign_iso2": "NZ",
     "stablecoin": {
-      "status": "unclear",
-      "summary_en": "Niue is self-governing; a local stablecoin issuer regime could not be verified, and New Zealand law does not automatically apply.",
-      "summary_zh": "纽埃实行自治；未能核实当地稳定币发行制度，新西兰法律不自动适用。",
+      "status": "partial",
+      "summary_en": "Niue is self-governing and New Zealand law does not automatically apply. The 2025 mutual evaluation says virtual asset providers are not prohibited and have suspicious transaction reporting obligations; no stablecoin-specific licensing was verified.",
+      "summary_zh": "纽埃实行自治，新西兰法律不自动适用。2025年互评报告称虚拟资产服务商不受禁止，并须报告可疑交易；未核实稳定币专项许可制度。",
       "sources": [
         {
           "title": "Niue mutual evaluation report 2025",
           "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-mer/Niue-MER-2025.pdf.coredownload.inline.pdf"
         }
       ],
-      "confidence": "low",
-      "crypto_general": "unclear",
-      "nuance_en": "Rules uncertain",
-      "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "confidence": "medium",
+      "crypto_general": "legal_regulated",
+      "nuance_en": "Virtual asset reporting rules",
+      "nuance_zh": "虚拟资产须报告可疑交易",
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -35818,6 +36245,7 @@
     },
     "flags": [
       "patched:qa-fx",
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:NZD"
     ],
     "fx_volatility": {
@@ -35987,7 +36415,7 @@
       "parallel_rate_note_zh": "",
       "direction": "depreciation"
     },
-    "risk_score": 40
+    "risk_score": 35
   },
   {
     "iso2": "NZ",
@@ -36009,7 +36437,7 @@
       "crypto_general": "legal_regulated",
       "nuance_en": "Stablecoin proposal pending",
       "nuance_zh": "稳定币方案征询中",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -36022,6 +36450,9 @@
       "currency": "NZD",
       "regime": "floating"
     },
+    "flags": [
+      "patched:fc-20261129-c2-oceania-antarctic-2"
+    ],
     "fx_volatility": {
       "currency": "NZD",
       "window_start": "2023-11-27",
@@ -36199,19 +36630,19 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "summary_en": "A virtual-asset framework has been considered; a stablecoin-specific licensing regime was not verified.",
-      "summary_zh": "当局已研究虚拟资产框架；尚未证实专门的稳定币许可制度。",
+      "summary_en": "Virtual asset providers must register for anti-money-laundering supervision; central bank approval is required before virtual assets are used for payments. No dedicated stablecoin issuance regime was verified.",
+      "summary_zh": "虚拟资产服务商须登记接受反洗钱监管；将虚拟资产用于支付须先获央行批准。尚未证实稳定币专门发行制度。",
       "confidence": "low",
       "sources": [
         {
-          "title": "Regulatory evidence",
-          "url": "https://fsa.gov.om/Home/News/9560?page=1&year=2026"
+          "title": "Virtual asset service provider AML instructions",
+          "url": "https://e.fsa.gov.om/LegislationEncyclopedia/GetPDF/73?type=Decision"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
-      "nuance_en": "Virtual asset framework under consideration",
-      "nuance_zh": "虚拟资产框架仍在研究"
+      "nuance_en": "Registration and payment approval required",
+      "nuance_zh": "须登记及取得支付批准"
     },
     "fx_controls": {
       "level": "none",
@@ -36232,7 +36663,8 @@
     },
     "flags": [
       "patched:qa-stablecoin",
-      "patched:qa-fix2"
+      "patched:qa-fix2",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "OMR",
@@ -36430,7 +36862,13 @@
       "note_en": "Current and capital transactions are generally open, subject to standard reporting and exceptions.",
       "note_zh": "经常项目和资本项目总体开放，常规申报和例外规定仍适用。",
       "confidence": "medium",
-      "sources": []
+      "sources": [
+        {
+          "title": "Panama 2024 investment climate statement",
+          "url": "https://2021-2025.state.gov/reports/2024-investment-climate-statements/panama/",
+          "publisher": "US Department of State"
+        }
+      ]
     },
     "currency_regime": {
       "currency": "USD",
@@ -36440,7 +36878,8 @@
       "note_zh": "巴波亚硬币与美元等值流通；主要流通货币为美元。"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-americas-mainland-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -36615,11 +37054,18 @@
       "confidence": "low",
       "sources": [
         {
+          "title": "Resolution SBS 02648-2024",
+          "url": "https://www.sbs.gob.pe/Portals/0/jer/REGU_TUPA/2024/El%20Peruano%20consolidado.pdf",
+          "publisher": "Superintendency of Banking, Insurance and AFP"
+        },
+        {
           "title": "Peru cryptoasset regulation and legal status",
           "url": "https://cryptoassets.gi/jurisdictions/peru/"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "key_law": "SBS Resolution 02648-2024",
+      "regulator": "SBS / UIF-Perú"
     },
     "fx_controls": {
       "level": "none",
@@ -36640,7 +37086,8 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-key3",
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-c2-americas-mainland-1"
     ],
     "fx_volatility": {
       "currency": "PEN",
@@ -36831,13 +37278,17 @@
           "title": "French Monetary and Financial Code overseas provisions",
           "url": "https://droit.jurisfac.org/sources/legi/LEGISCTA000044065425/livre-vii-dispositions-relatives-a-loutre-mer/?date=2024-12-30",
           "publisher": "Jurisfac"
+        },
+        {
+          "title": "French Monetary and Financial Code, Article L. 712-7",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051555503/2026-04-26"
         }
       ],
       "confidence": "low",
       "crypto_general": "legal_regulated",
       "nuance_en": "French extension; implementation uncertain",
       "nuance_zh": "法国延伸适用，实施细节待核",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "French Monetary and Financial Code, Article L. 712-7; Ordinance 2024-936"
     },
     "fx_controls": {
@@ -36862,6 +37313,7 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-key2",
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -37053,7 +37505,7 @@
       "crypto_general": "restricted",
       "nuance_en": "Virtual asset risks assessed by authorities",
       "nuance_zh": "当局评估虚拟资产风险",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "strict",
@@ -37080,7 +37532,8 @@
     "flags": [
       "patched:qa-stablecoin2",
       "patched:qa-urls",
-      "patched:fc-20261129-oceania-antarctic"
+      "patched:fc-20261129-oceania-antarctic",
+      "patched:fc-20261129-c2-oceania-antarctic-2"
     ],
     "fx_volatility": {
       "currency": "PGK",
@@ -37301,11 +37754,14 @@
     },
     "currency_regime": {
       "currency": "PHP",
-      "regime": "managed_float"
+      "regime": "floating",
+      "note_en": "The IMF classifies the de facto arrangement as floating; the central bank intervenes to smooth excessive volatility.",
+      "note_zh": "国际货币基金组织将实际汇率制度归为浮动；菲律宾央行进行干预以缓解过度波动。"
     },
     "flags": [
       "patched:qa-key3",
-      "patched:fc-20261129-key2"
+      "patched:fc-20261129-key2",
+      "patched:fc-20261129-c2-asia-east-southeast-1"
     ],
     "fx_volatility": {
       "currency": "PHP",
@@ -37493,8 +37949,8 @@
           "url": "https://pvara.gov.pk/advisories/virtual-asset-announcements-and-activities"
         },
         {
-          "title": "Virtual Assets Act 2026, Pakistan Gazette",
-          "url": "https://staging.na.gov.pk/uploads/documents/69aae92ebf61c_955.pdf"
+          "title": "PVARA regulatory framework and Virtual Assets Act 2026",
+          "url": "https://www.pvara.gov.pk/regulations"
         },
         {
           "title": "PVARA transitional guidance",
@@ -37728,13 +38184,14 @@
           "publisher": "Wardyński & Partners"
         },
         {
-          "title": "Statement on the lack of a competent authority for crypto-assets",
-          "url": "https://www.knf.gov.pl/knf/en/komponenty/img/Statement_of_the_Polish_Financial_Supervision_Authority_97112.pdf",
+          "title": "KNF announcement of statement on crypto-asset supervision",
+          "url": "https://www.knf.gov.pl/en?articleId=97113&p_id=19",
           "publisher": "Polish Financial Supervision Authority"
         }
       ],
       "last_reviewed": "2026-11-29",
-      "in_force": true
+      "in_force": true,
+      "regulator": "Polish Financial Supervision Authority (KNF) for e-money token issuers; ART and CASP authority not designated"
     },
     "fx_controls": {
       "level": "none",
@@ -37755,7 +38212,8 @@
     },
     "flags": [
       "patched:qa-fix1",
-      "patched:fc-20261129-europe-eu-eea"
+      "patched:fc-20261129-europe-eu-eea",
+      "patched:fc-20261129-c2-europe-eu-eea-2"
     ],
     "fx_volatility": {
       "currency": "PLN",
@@ -38154,14 +38612,23 @@
     "sovereign_iso2": "GB",
     "stablecoin": {
       "status": "unclear",
-      "summary_en": "A locally applicable stablecoin framework could not be verified from reliable sources.",
-      "summary_zh": "未能从可靠来源核实当地适用的稳定币制度。",
-      "sources": [],
+      "summary_en": "Pitcairn has its own laws and UK statutes apply where extended or otherwise applicable. The territorial application of the UK stablecoin regime was not verified.",
+      "summary_zh": "皮特凯恩有自己的法律；英国成文法须经延伸或在其他适用条件下生效。未核实英国稳定币制度是否适用于当地。",
+      "sources": [
+        {
+          "title": "Pitcairn government laws",
+          "url": "https://www.government.pn/laws"
+        },
+        {
+          "title": "UK cryptoasset regulations",
+          "url": "https://www.legislation.gov.uk/ukdsi/2025/9780348277586/data.html"
+        }
+      ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -38186,6 +38653,7 @@
     },
     "flags": [
       "patched:qa-fx",
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:NZD"
     ],
     "fx_volatility": {
@@ -38367,17 +38835,22 @@
       "status": "legal_regulated",
       "nuance_en": "Enacted, effective 18 January 2027",
       "nuance_zh": "已立法，2027年1月18日生效",
-      "summary_en": "The GENIUS Act establishes a federal payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
-      "summary_zh": "《GENIUS法案》建立联邦支付稳定币发行监管框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
+      "summary_en": "Puerto Rico is a U.S. territory covered by the federal GENIUS Act payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
+      "summary_zh": "波多黎各是美国领土，适用联邦《GENIUS法案》支付稳定币发行框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
         {
           "title": "Federal Register: GENIUS Act commencement",
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19966.htm"
+        },
+        {
+          "title": "GENIUS Act, enacted text",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm",
+          "publisher": "U.S. Congress"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "GENIUS Act",
       "effective_date": "2027-01-18",
       "regulator": "Federal and state payment stablecoin regulators",
@@ -38397,7 +38870,8 @@
     },
     "flags": [
       "patched:qa-key",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-americas-caribbean-2"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -38602,6 +39076,7 @@
     "flags": [
       "patched:qa-key2",
       "patched:fc-20261129-asia-south-central-west",
+      "patched:fc-20261129-c2-asia-south-central-west-2",
       "anchor:ILS"
     ],
     "fx_volatility": {
@@ -38794,10 +39269,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://diariodarepublica.pt/dr/detalhe/lei/69-2025-992098939"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Banco de Portugal; Portuguese Securities Market Commission (CMVM)"
     },
     "fx_controls": {
       "level": "none",
@@ -38820,6 +39300,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -39011,7 +39492,7 @@
       "crypto_general": "unclear",
       "nuance_en": "Government stablecoin pilot conducted",
       "nuance_zh": "政府开展稳定币试点",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -39031,7 +39512,8 @@
       "anchor": "USD"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-oceania-antarctic-2"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -39206,11 +39688,18 @@
       "confidence": "medium",
       "sources": [
         {
+          "title": "Resolution 314/2021 on virtual asset providers",
+          "url": "https://www.seprelad.gov.py/userfiles/files/resoluciones/314-21-activos-virtuales.pdf",
+          "publisher": "SEPRELAD"
+        },
+        {
           "title": "Paraguay cryptoasset regulation and legal status",
           "url": "https://www.seprelad.gov.py/userfiles/files/resoluciones/resolucion-seprelad-n-009-2020-1.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "key_law": "SEPRELAD Resolution 314/2021",
+      "regulator": "SEPRELAD"
     },
     "fx_controls": {
       "level": "none",
@@ -39230,7 +39719,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-americas-mainland-1"
     ],
     "fx_volatility": {
       "currency": "PYG",
@@ -39418,7 +39908,7 @@
           "url": "https://www.qfcra.com/news/qfc-regulatory-authority-clarifies-that-cryptocurrencies-stablecoins-and-certain-other-virtual-assets-are-excluded-tokens-under-the-new-digital-assets-framework/?lang=ar"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
       "nuance_en": "Crypto transactions restricted or banned",
       "nuance_zh": "加密交易受限或被禁"
@@ -39427,14 +39917,26 @@
       "level": "none",
       "note_en": "The riyal is pegged to the dollar and capital transfers are generally open.",
       "note_zh": "卡塔尔里亚尔盯住美元，资本转移总体开放。",
-      "confidence": "low",
-      "sources": []
+      "confidence": "medium",
+      "sources": [
+        {
+          "title": "Qatar 2024 investment climate statement",
+          "url": "https://2021-2025.state.gov/reports/2024-investment-climate-statements/qatar/"
+        },
+        {
+          "title": "IMF Qatar 2024 Article IV consultation",
+          "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1qatea2025001-print-pdf.pdf"
+        }
+      ]
     },
     "currency_regime": {
       "currency": "QAR",
       "regime": "hard_peg",
       "anchor": "USD"
     },
+    "flags": [
+      "patched:fc-20261129-c2-asia-south-central-west-2"
+    ],
     "fx_volatility": {
       "currency": "QAR",
       "window_start": "2023-11-27",
@@ -39643,6 +40145,11 @@
         {
           "title": "European Commission: Europe’s outermost regions",
           "url": "https://oceans-and-fisheries.ec.europa.eu/coastal-communities/europes-outermost-regions_en"
+        },
+        {
+          "title": "Free movement of capital",
+          "url": "https://finance.ec.europa.eu/regulation-and-supervision/free-movement-capital_en?prefLang=bg",
+          "publisher": "European Commission"
         }
       ]
     },
@@ -39653,6 +40160,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-africa-east-middle-south-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -39834,20 +40342,30 @@
       "status": "legal_regulated",
       "nuance_en": "MiCA stablecoin rules in force",
       "nuance_zh": "MiCA稳定币规则生效",
-      "summary_en": "MiCA regulates public offers of asset-referenced tokens and e-money tokens, with authorisation or notification requirements depending on the issuer and token. Crypto-asset services are also regulated.",
-      "summary_zh": "MiCA监管资产参考代币和电子货币代币的公开发行，发行人须按类型满足授权或通知要求；加密资产服务亦受监管。",
+      "summary_en": "MiCA regulates asset-referenced tokens and e-money tokens directly. ESMA reported national competent authority designation as pending in July 2026; later searches found no confirmed designation, complicating local authorisation.",
+      "summary_zh": "MiCA直接监管资产参考代币和电子货币代币。欧洲证券和市场管理局称，截至2026年7月罗马尼亚尚待指定主管机关；后续检索未找到明确指定，影响本地授权。",
       "key_law": "Regulation (EU) 2023/1114 (MiCA), Titles III and IV",
       "effective_date": "2024-06-30",
       "crypto_general": "legal_regulated",
-      "confidence": "high",
+      "confidence": "medium",
       "sources": [
         {
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "MiCA compliance table: competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2026-05/ESMA35-24871704-3058_Compliance_table_on_MiCA_knowledge_and_competence_Guidelines.pdf",
+          "publisher": "ESMA"
+        },
+        {
+          "title": "Romania MiCA authority status",
+          "url": "https://europelicensing.com/romania/mica-casp-license/",
+          "publisher": "Europe Licensing"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "in_force": true
     },
     "fx_controls": {
@@ -39875,7 +40393,8 @@
       "note_zh": "国际货币基金组织称其法定制度为管理浮动，2025年实际汇率趋于稳定。"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2"
     ],
     "fx_volatility": {
       "currency": "RON",
@@ -40507,7 +41026,7 @@
       "sources": [
         {
           "title": "Rwanda Law No. 023/2026, Official Gazette",
-          "url": "https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Official_gazettes_2/____2026_Igazeti_ya_Leta/____GICURASI-May-Mai/OG_n___Special_of_28.05.2026__Ubucuruzi_bw_Umutungno_koranabuhanga.pdf"
+          "url": "https://www.cma.rw/fileadmin/user_upload/law_regulating_virtual_asset_business.pdf"
         },
         {
           "title": "Rwanda CMA: draft implementing regulations",
@@ -40540,7 +41059,8 @@
       "patched:qa-key",
       "patched:qa-fix1",
       "patched:qa-fix2",
-      "patched:fc-20261129-africa-east-middle-south"
+      "patched:fc-20261129-africa-east-middle-south",
+      "patched:fc-20261129-c2-africa-east-middle-south-2"
     ],
     "fx_volatility": {
       "currency": "RWF",
@@ -40724,11 +41244,11 @@
       "confidence": "low",
       "sources": [
         {
-          "title": "Saudi regulator warning on virtual currencies",
-          "url": "https://sama.gov.sa/en-us/mediacenter/news/pages/news12082018.aspx"
+          "title": "Library of Congress: cryptocurrency regulation in the Gulf",
+          "url": "https://blogs.loc.gov/law/2025/01/falqs-regulation-of-cryptocurrencies-in-the-gulf-cooperation-council-countries-part-one/"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
       "nuance_en": "Unlicensed; regulators warn against crypto",
       "nuance_zh": "未获许可；监管机构警告加密货币风险",
@@ -40754,7 +41274,8 @@
     "flags": [
       "patched:qa-key3",
       "patched:qa-fix1",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "SAR",
@@ -40945,7 +41466,7 @@
       "crypto_general": "unclear",
       "nuance_en": "Central bank warns about cryptocurrency",
       "nuance_zh": "央行提示加密货币风险",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -40961,15 +41482,16 @@
     },
     "currency_regime": {
       "currency": "SBD",
-      "regime": "managed_float",
+      "regime": "crawling_peg",
       "anchor": "basket",
-      "note_en": "Officially pegged to a currency basket; the IMF reports discretionary deviations.",
-      "note_zh": "官方盯住一篮子货币；国际货币基金组织报告存在酌情调整。"
+      "note_en": "The IMF classifies the de facto arrangement as crawl-like; the announced policy is a currency basket peg.",
+      "note_zh": "国际货币基金组织将实际汇率安排归类为类似爬行；官方宣布盯住一篮子货币。"
     },
     "flags": [
       "patched:qa-stablecoin2",
       "patched:qa-urls",
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-c2-oceania-antarctic-2"
     ],
     "fx_volatility": {
       "currency": "SBD",
@@ -41581,10 +42103,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Finansinspektionen (FI)"
     },
     "fx_controls": {
       "level": "none",
@@ -41604,7 +42131,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2"
     ],
     "fx_volatility": {
       "currency": "SEK",
@@ -42210,10 +42738,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "Securities Market Agency (ATVP); Bank of Slovenia"
     },
     "fx_controls": {
       "level": "none",
@@ -42236,6 +42769,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -42417,8 +42951,8 @@
       "status": "unclear",
       "nuance_en": "Territorial application uncertain",
       "nuance_zh": "属地适用范围不明",
-      "summary_en": "Norwegian AML law extends to Svalbard and Jan Mayen, but the territorial application of Norway’s MiCA implementation was not verified.",
-      "summary_zh": "挪威反洗钱法适用于斯瓦尔巴和扬马延，但未核实挪威 MiCA 实施法的属地适用范围。",
+      "summary_en": "Norway implements MiCA. Jan Mayen is within the EEA, while Svalbard is excluded; whether Norway extended its crypto-asset law to Svalbard remains unverified.",
+      "summary_zh": "挪威实施MiCA。扬马延岛属于欧洲经济区，斯瓦尔巴不属该区域；挪威加密资产法是否延伸至斯瓦尔巴仍未核实。",
       "confidence": "low",
       "sources": [
         {
@@ -42428,9 +42962,13 @@
         {
           "title": "Norway crypto-assets and MiCA",
           "url": "https://www.finanstilsynet.no/tema/kryptoeiendeler-mica/"
+        },
+        {
+          "title": "Norwegian government: territorial scope of EEA law",
+          "url": "https://www.regjeringen.no/no/dokumenter/prop.-54-ls-20252026/id3154578/?ch=5"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "unclear"
     },
     "fx_controls": {
@@ -42450,7 +42988,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fx"
+      "patched:qa-fx",
+      "patched:fc-20261129-c2-europe-other-1"
     ],
     "fx_volatility": {
       "currency": "NOK",
@@ -42642,10 +43181,15 @@
           "title": "Regulation (EU) 2023/1114 on markets in crypto-assets",
           "url": "https://eur-lex.europa.eu/eli/reg/2023/1114/oj/eng",
           "publisher": "European Union"
+        },
+        {
+          "title": "National MiCA competent authorities",
+          "url": "https://www.esma.europa.eu/sites/default/files/2024-12/List_of_Competent_Authorities_notified_to_ESMA_under_MiCA.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "in_force": true
+      "last_reviewed": "2026-11-29",
+      "in_force": true,
+      "regulator": "National Bank of Slovakia (NBS)"
     },
     "fx_controls": {
       "level": "none",
@@ -42668,6 +43212,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-eu-eea-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -42923,13 +43468,18 @@
         {
           "title": "San Marino regulation 2024-03",
           "url": "https://www.bcsm.sm/en/news/announcement-of-regulation-no-2024-03-on-crypto-assets?hs_amp=true"
+        },
+        {
+          "title": "Regulation 2024-03, consolidated text, Article XII.II.1",
+          "url": "https://www.bcsm.sm/hubfs/Regolamenti/Regolamento%20n.%202024-03/Reg.2024-03%20Agg.%20I.pdf?hsLang=en"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Central Bank of San Marino",
       "key_law": "Regulation 2024-03",
       "crypto_general": "legal_regulated",
-      "in_force": true
+      "in_force": true,
+      "effective_date": "2024-10-02"
     },
     "fx_controls": {
       "level": "none",
@@ -42950,6 +43500,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-other-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -43363,195 +43914,191 @@
       "regulator": "Central Bank of Somalia"
     },
     "fx_controls": {
-      "level": "unclear",
-      "note_en": "Transfers and dollar use are widespread, but the scope of capital controls is not reliably established.",
-      "note_zh": "汇款和美元使用广泛，但资本管制范围缺乏可靠资料。",
-      "confidence": "low",
+      "level": "none",
+      "note_en": "The IMF identified no exchange restrictions in 2024; a 2025 bank cash-export limit leaves alternative current and capital transfer channels open.",
+      "note_zh": "国际货币基金组织2024年未发现外汇限制；2025年银行现金出口限额仍允许通过其他渠道进行经常和资本交易。",
+      "confidence": "medium",
       "sources": [
         {
-          "title": "US investment climate statement 2024",
-          "url": "https://2021-2025.state.gov/reports/2024-investment-climate-statements/somalia/"
+          "title": "Somalia 2024 Article IV consultation",
+          "url": "https://www.imf.org/-/media/files/publications/cr/2024/english/1somea2024002-print-pdf.pdf",
+          "publisher": "IMF"
+        },
+        {
+          "title": "Somalia fourth ECF review: cash export limit",
+          "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1somea2025002-source-pdf.pdf",
+          "publisher": "IMF"
         }
       ]
     },
     "currency_regime": {
-      "currency": "SOS",
-      "regime": "unclear",
-      "note_en": "US dollars also circulate widely; the exchange-rate arrangement is uncertain.",
-      "note_zh": "美元也广泛流通；汇率制度尚不明确。"
+      "currency": "USD",
+      "regime": "dollarised",
+      "anchor": "USD",
+      "note_en": "The Somali shilling remains the official currency; the IMF describes the economy as effectively dollarized.",
+      "note_zh": "索马里先令仍为官方货币；国际货币基金组织称当地经济实际上已美元化。"
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin3"
+      "patched:qa-stablecoin3",
+      "patched:fc-20261129-c2-africa-east-middle-south-2"
     ],
     "fx_volatility": {
-      "currency": "SOS",
+      "currency": "USD",
       "window_start": "2023-11-27",
       "window_end": "2026-11-27",
-      "rate_start": 568,
-      "rate_end": 570.35163554,
-      "change_pct": -0.412313280696297,
-      "max_depreciation_pct": -3.4524101865021417,
-      "max_appreciation_pct": 5.244627801969481,
-      "band": "stable",
-      "observations": 214,
+      "rate_start": 1,
+      "rate_end": 1,
+      "change_pct": 0,
+      "max_depreciation_pct": 0,
+      "max_appreciation_pct": 0,
+      "band": "pegged",
+      "observations": 145,
       "series": [
         [
-          "2023-11-30",
-          568
-        ],
-        [
-          "2023-12-29",
-          568
-        ],
-        [
-          "2024-01-31",
-          568
-        ],
-        [
-          "2024-02-29",
-          568
+          "2023-11-27",
+          1
         ],
         [
           "2024-03-30",
-          571.27078033
+          1
         ],
         [
           "2024-04-27",
-          570.85268584
+          1
         ],
         [
           "2024-05-25",
-          570.44303124
+          1
         ],
         [
           "2024-06-29",
-          570.92154705
+          1
         ],
         [
           "2024-07-27",
-          570.45942267
+          1
         ],
         [
           "2024-08-31",
-          570.14237613
+          1
         ],
         [
           "2024-09-28",
-          571.59863612
+          1
         ],
         [
           "2024-10-26",
-          570.68968385
+          1
         ],
         [
           "2024-11-30",
-          570.85974111
+          1
         ],
         [
           "2024-12-28",
-          570.38778286
+          1
         ],
         [
           "2025-01-25",
-          571.93913697
+          1
         ],
         [
           "2025-02-22",
-          569.67441376
+          1
         ],
         [
           "2025-03-29",
-          571.05083955
+          1
         ],
         [
           "2025-04-26",
-          568.99137552
+          1
         ],
         [
           "2025-05-31",
-          569.99994874
+          1
         ],
         [
           "2025-06-28",
-          569.69186285
+          1
         ],
         [
           "2025-07-26",
-          569.14271658
+          1
         ],
         [
           "2025-08-30",
-          571.4999445
+          1
         ],
         [
           "2025-09-27",
-          571.5601127
+          1
         ],
         [
           "2025-10-25",
-          569.46851589
+          1
         ],
         [
           "2025-11-29",
-          571.05347935
+          1
         ],
         [
           "2025-12-27",
-          570.50298259
+          1
         ],
         [
           "2026-01-31",
-          580.06708687
+          1
         ],
         [
           "2026-02-28",
-          571.43170609
+          1
         ],
         [
           "2026-03-28",
-          571.50347221
+          1
         ],
         [
           "2026-04-25",
-          570.52659949
+          1
         ],
         [
           "2026-05-30",
-          571.48715685
+          1
         ],
         [
           "2026-06-27",
-          571.52266465
+          1
         ],
         [
           "2026-07-25",
-          571.49430987
+          1
         ],
         [
           "2026-08-29",
-          571.44465073
+          1
         ],
         [
           "2026-09-26",
-          571.05158022
+          1
         ],
         [
           "2026-10-31",
-          571.49820077
+          1
         ],
         [
           "2026-11-27",
-          570.35163554
+          1
         ]
       ],
-      "source": "Yahoo Finance and fawazahmed0 currency-api",
+      "source": "fawazahmed0 currency-api",
       "source_url": "https://github.com/fawazahmed0/exchange-api",
-      "parallel_rate_note_en": "",
-      "parallel_rate_note_zh": "",
+      "parallel_rate_note_en": "Reference currency; its rate is exactly one. Uses the US dollar (dollarised).",
+      "parallel_rate_note_zh": "基准货币；汇率恒为1。 直接使用美元（美元化）。",
       "direction": "flat"
     },
-    "risk_score": 30
+    "risk_score": 20
   },
   {
     "iso2": "SR",
@@ -43891,14 +44438,20 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "unclear",
-      "nuance_en": "Stablecoin rules not verified",
-      "nuance_zh": "稳定币规则尚未核实",
-      "summary_en": "Reliable jurisdiction-specific evidence was insufficient to determine the legal treatment of stablecoin issuance or use.",
-      "summary_zh": "现有可靠的当地资料不足，无法确定稳定币发行或使用的法律地位。",
+      "nuance_en": "No VASP framework identified",
+      "nuance_zh": "尚无虚拟资产服务监管框架",
+      "summary_en": "A 2024 mutual evaluation found no legal or regulatory framework for virtual asset service providers. The legal treatment of stablecoin issuance and use remains unclear.",
+      "summary_zh": "2024年相互评估指出，虚拟资产服务商尚无法律或监管框架；稳定币发行及使用的法律地位仍不明确。",
       "crypto_general": "unclear",
       "confidence": "low",
-      "sources": [],
-      "last_reviewed": "2026-11-27"
+      "sources": [
+        {
+          "title": "São Tomé and Príncipe mutual evaluation report",
+          "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-mer/Sao-Tome-and-Principe-MER-2024.pdf.coredownload.inline.pdf",
+          "publisher": "GIABA and FATF"
+        }
+      ],
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "strict",
@@ -43918,6 +44471,7 @@
       "anchor": "EUR"
     },
     "flags": [
+      "patched:fc-20261129-c2-africa-east-middle-south-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -44081,13 +44635,18 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "legal_regulated",
-      "nuance_en": "Stablecoin regulatory framework",
-      "nuance_zh": "稳定币监管制度",
+      "nuance_en": "Stablecoin public offerings regulated",
+      "nuance_zh": "稳定币公开发行受监管",
       "summary_en": "The digital asset law and CNAD rules govern public offerings and admission to trading of covered stablecoins; algorithmic stablecoin issuance is excluded from the regulation.",
       "summary_zh": "数字资产法及国家数字资产委员会规则监管适用稳定币的公开发行与交易准入；算法稳定币发行不适用该规则。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
+        {
+          "title": "Procedures for stablecoins",
+          "url": "https://cnad.gob.sv/cnad-register-enrolls-over-20-companies-in-300-days-of-president-reyes-administration/",
+          "publisher": "CNAD"
+        },
         {
           "title": "Digital Asset Issuance Law, Legislative Decree 643",
           "url": "https://www.jurisprudencia.gob.sv/DocumentosBoveda/D/2/2020-2029/2023/01/F558F.PDF",
@@ -44104,7 +44663,7 @@
           "publisher": "Chambers and Partners"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Digital Asset Issuance Law and stablecoin public offering regulation",
       "regulator": "CNAD",
       "in_force": true
@@ -44131,7 +44690,8 @@
       "patched:qa-fix1",
       "patched:qa-fix2",
       "patched:qa-fix4b",
-      "patched:qa-fix5"
+      "patched:qa-fix5",
+      "patched:fc-20261129-c2-americas-mainland-1"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -44298,25 +44858,25 @@
     "sovereign_iso2": "NL",
     "stablecoin": {
       "status": "partial",
-      "nuance_en": "Local crypto rules uncertain",
-      "nuance_zh": "当地加密规则尚不明确",
-      "summary_en": "Sint Maarten has its own financial rules and shares a central bank with Curaçao. The latest local VASP and stablecoin licensing position remains uncertain.",
-      "summary_zh": "荷属圣马丁有自己的金融规则，并与库拉索共用央行；当地虚拟资产及稳定币许可的最新情况尚不明确。",
-      "crypto_general": "restricted",
+      "nuance_en": "VASP licensing legislation proposed",
+      "nuance_zh": "虚拟资产许可法案待议",
+      "summary_en": "Sint Maarten, a constituent country of the Kingdom of the Netherlands, has separate financial legislation. Its parliament considered a draft VASP licensing ordinance in 2026; a stablecoin-specific issuer regime was not verified.",
+      "summary_zh": "荷属圣马丁是荷兰王国内的自治国，实行独立金融立法。议会于2026年审议虚拟资产服务商许可法案；未核实稳定币专门发行制度。",
+      "crypto_general": "unclear",
       "confidence": "low",
       "sources": [
         {
-          "title": "Sint Maarten national risk assessment",
-          "url": "https://www.centralbank.cw/storage/app/media/legislation_guidelines/20250527_nra_sint_maarten_2024.pdf",
-          "publisher": "CBCS"
+          "title": "Parliamentary list of draft ordinances, March 2026",
+          "url": "https://sxmparliament.org/wp-content/uploads/2026/03/Stand-van-Zaken-Lijst-Landsverordeningen-totaal-ENG-March-1-2026.pdf",
+          "publisher": "Parliament of Sint Maarten"
         },
         {
-          "title": "Curaçao VASP registration notice",
-          "url": "https://www.centralbank.cw/storage/app/media/press_releases_2024/20240625_pb2024_023_mandatory_registration_for_virtual_asset_service_providers_payment_service_providers_and_electronic_money_institutions_en.pdf",
-          "publisher": "CBCS"
+          "title": "Mutual evaluation report 2025",
+          "url": "https://cdn.centralbank.cw/media/aml/20250723_cfatf_4mer_sxm.pdf",
+          "publisher": "CFATF"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -44339,7 +44899,8 @@
       "note_zh": "2025年加勒比盾取代荷属安的列斯盾，与美元按1.79比1挂钩。"
     },
     "flags": [
-      "patched:qa-urls"
+      "patched:qa-urls",
+      "patched:fc-20261129-c2-americas-caribbean-2"
     ],
     "fx_volatility": {
       "currency": "XCG",
@@ -44370,12 +44931,11 @@
       "confidence": "low",
       "sources": [
         {
-          "title": "Central Bank of Syria warning on digital currencies",
-          "url": "https://english.enabbaladi.net/archives/2025/08/central-bank-of-syria-warns-against-dealing-in-digital-currencies-what-are-the-reasons/",
-          "publisher": "Enab Baladi"
+          "title": "Cryptocurrency and USDT in Syria: the legal position",
+          "url": "https://sypnow.com/en/learn/crypto-in-syria"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "unclear",
       "nuance_en": "Crypto licensing framework not identified",
       "nuance_zh": "尚未发现加密资产许可制度"
@@ -44387,8 +44947,12 @@
       "confidence": "low",
       "sources": [
         {
-          "title": "Foreign exchange evidence",
-          "url": "https://kashaffacts.com/en/factcheck/central-bank-foreign-currency-2026-11-26-2/"
+          "title": "Central bank foreign-currency remittance decisions",
+          "url": "https://www.syrianow.net/en/posts/2026/11/27/central-bank-foreign-currency-decisions/"
+        },
+        {
+          "title": "Syria central bank enforcement of exchange licensing",
+          "url": "https://sana.sy/en/economic/2350967/"
         }
       ]
     },
@@ -44399,7 +44963,8 @@
     },
     "flags": [
       "patched:qa-stablecoin",
-      "patched:qa-fix2"
+      "patched:qa-fix2",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "SYP",
@@ -44584,8 +45149,9 @@
       "confidence": "low",
       "sources": [
         {
-          "title": "Bank of Namibia exchange control FAQ",
-          "url": "https://www.bon.com.na/Informations/FAQ/Exchange-Control.aspx"
+          "title": "Eswatini trade financing and exchange controls",
+          "url": "https://www.trade.gov/country-commercial-guides/eswatini-trade-financing",
+          "publisher": "U.S. International Trade Administration"
         }
       ]
     },
@@ -44599,6 +45165,7 @@
     "flags": [
       "patched:qa-stablecoin",
       "patched:qa-fix3",
+      "patched:fc-20261129-c2-africa-east-middle-south-2",
       "anchor:ZAR"
     ],
     "fx_volatility": {
@@ -44801,13 +45368,19 @@
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "No general exchange controls identified; current primary evidence on capital flows is limited.",
-      "note_zh": "未发现普遍外汇管制；有关资本流动的近期一手证据有限。",
-      "confidence": "low",
+      "note_en": "No exchange controls or limitations on capital movement are reported; ordinary financial checks still apply.",
+      "note_zh": "据法律指南，当地没有外汇管制或资本流动限制；一般金融审查仍适用。",
+      "confidence": "medium",
       "sources": [
         {
           "title": "Local exchange control legal guide",
-          "url": "https://chambers.com/practice-guides/guides/investing-in-2026/turks-and-caicos/trends-and-developments"
+          "url": "https://chambers.com/practice-guides/guides/investing-in-2026/turks-and-caicos/trends-and-developments",
+          "publisher": "Chambers and Partners"
+        },
+        {
+          "title": "Project Finance 2025: Turks and Caicos (may 404)",
+          "url": "https://practiceguides.chambers.com/practice-guides/project-finance-2025/turks-caicos",
+          "publisher": "Chambers and Partners"
         }
       ]
     },
@@ -44818,7 +45391,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-fix4b"
+      "patched:qa-fix4b",
+      "patched:fc-20261129-c2-americas-caribbean-2"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -45204,14 +45778,19 @@
     "sovereign_iso2": "FR",
     "stablecoin": {
       "status": "unclear",
-      "summary_en": "A locally applicable stablecoin framework could not be verified from reliable sources.",
-      "summary_zh": "未能从可靠来源核实当地适用的稳定币制度。",
-      "sources": [],
+      "summary_en": "French territory outside the EU; the territorial application of France’s stablecoin framework could not be verified.",
+      "summary_zh": "法国海外领地，位于欧盟之外；未能核实法国稳定币制度是否适用于当地。",
+      "sources": [
+        {
+          "title": "French Monetary and Financial Code overseas provisions",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051555503/2026-04-26"
+        }
+      ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "unclear",
@@ -45232,6 +45811,7 @@
     },
     "flags": [
       "patched:qa-fx",
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -45865,7 +46445,7 @@
           "url": "https://asiaplus.news/en/2026/02/09/are-the-gse-and-mining-of-cryptocurrencies-legal-in-tajikistan/"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "unclear",
       "nuance_en": "Official says crypto use not prohibited",
       "nuance_zh": "官员称使用加密货币未被禁止"
@@ -45888,7 +46468,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "TJS",
@@ -46057,13 +46638,17 @@
         {
           "title": "Tokelau Act 1948",
           "url": "https://www.legislation.govt.nz/act/public/1948/24/en/latest/"
+        },
+        {
+          "title": "New Zealand FMA stablecoin consultation",
+          "url": "https://www.fma.govt.nz/news/all-releases/media-releases/stablecoin-regulatory-pathway-consultation/"
         }
       ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -46084,6 +46669,7 @@
     },
     "flags": [
       "patched:qa-fx",
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:NZD"
     ],
     "fx_volatility": {
@@ -46481,7 +47067,7 @@
           "url": "https://www.turkmenhemrasy.gov.tm/en/news/1693"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
       "nuance_en": "Licensed exchanges; crypto payments barred",
       "nuance_zh": "交易所持牌；加密支付受禁"
@@ -46505,7 +47091,8 @@
     },
     "flags": [
       "patched:qa-stablecoin",
-      "patched:qa-urls"
+      "patched:qa-urls",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "TMT",
@@ -46686,10 +47273,10 @@
       "status": "partial",
       "nuance_en": "Foreign-exchange rules apply; no crypto licence",
       "nuance_zh": "适用外汇规定，尚无加密资产专门牌照",
-      "summary_en": "No dedicated crypto-asset licensing regime was identified; existing foreign-exchange and financial rules may restrict transactions.",
-      "summary_zh": "未发现专门的加密资产牌照制度；现行外汇和金融规则可能限制相关交易。",
+      "summary_en": "Tunisia has no dedicated crypto-asset licensing framework; foreign-exchange and financial rules restrict transactions. Sources differ on whether a general crypto ban applies.",
+      "summary_zh": "突尼斯尚无专门的加密资产牌照制度；外汇及金融规定限制相关交易。资料对是否存在全面禁令有不同说法。",
       "crypto_general": "restricted",
-      "confidence": "medium",
+      "confidence": "low",
       "sources": [
         {
           "title": "Africa Capital Markets Report 2026: crypto-assets and stablecoins",
@@ -46700,14 +47287,20 @@
           "title": "Tunisia trade policy review",
           "url": "https://www.wto.org/english/news_e/news_docs/s479_e.pdf",
           "publisher": "WTO"
+        },
+        {
+          "title": "Regulation of Cryptocurrency Around the World: November 2021 Update",
+          "url": "https://tile.loc.gov/storage-services/service/ll/llglrd/2021687419/2021687419.pdf",
+          "publisher": "Law Library of Congress",
+          "date": "2021-11"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "strict",
-      "note_en": "Foreign exchange transactions require central bank approval and foreign currency accounts and operations may face restrictions.",
-      "note_zh": "外汇交易须经央行批准，外币账户及业务可能受到限制。",
+      "note_en": "Foreign-exchange transactions and accounts face restrictions and approvals, with exceptions including certain nonresident investors.",
+      "note_zh": "外汇交易和账户受到限制及审批要求约束，但部分非居民投资者享有例外。",
       "confidence": "medium",
       "sources": [
         {
@@ -46719,11 +47312,14 @@
     },
     "currency_regime": {
       "currency": "TND",
-      "regime": "managed_float"
+      "regime": "crawling_peg",
+      "note_en": "De jure floating; classified as de facto crawl-like, without implying a formal peg.",
+      "note_zh": "法定浮动；实际汇率安排被列为爬行式，不代表存在正式盯住汇率。"
     },
     "flags": [
       "patched:qa-stablecoin3",
-      "patched:qa-fix2"
+      "patched:qa-fix2",
+      "patched:fc-20261129-c2-africa-north-west-1"
     ],
     "fx_volatility": {
       "currency": "TND",
@@ -46914,7 +47510,7 @@
       "crypto_general": "restricted",
       "nuance_en": "No crypto business licence issued in 2021",
       "nuance_zh": "2021年尚无加密业务持牌机构",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -46934,7 +47530,8 @@
       "anchor": "basket"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-oceania-antarctic-2"
     ],
     "fx_volatility": {
       "currency": "TOP",
@@ -47142,7 +47739,8 @@
     "flags": [
       "patched:qa-key3",
       "patched:qa-fix4a",
-      "patched:fc-20261129-asia-south-central-west"
+      "patched:fc-20261129-asia-south-central-west",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "TRY",
@@ -47548,7 +48146,7 @@
       "crypto_general": "unclear",
       "nuance_en": "Rules uncertain",
       "nuance_zh": "规则待核实",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -47571,6 +48169,7 @@
     },
     "flags": [
       "patched:qa-fx",
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:AUD"
     ],
     "fx_volatility": {
@@ -48631,17 +49230,21 @@
       "status": "legal_regulated",
       "nuance_en": "Enacted, effective 18 January 2027",
       "nuance_zh": "已立法，2027年1月18日生效",
-      "summary_en": "The GENIUS Act establishes a federal payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
-      "summary_zh": "《GENIUS法案》建立联邦支付稳定币发行监管框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
+      "summary_en": "These U.S. territories inherit the federal GENIUS Act payment stablecoin issuer framework, effective 18 January 2027. Implementation and transition are continuing.",
+      "summary_zh": "这些美国领土适用联邦《GENIUS法案》的支付稳定币发行框架，生效日期为2027年1月18日；实施和过渡工作仍在进行。",
       "crypto_general": "legal_regulated",
-      "confidence": "low",
+      "confidence": "medium",
       "sources": [
         {
-          "title": "Federal Register: GENIUS Act commencement",
-          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19966.htm"
+          "title": "OCC final rule: GENIUS Act effective date",
+          "url": "https://www.occ.gov/news-issuances/federal-register/2026/91fr67000.pdf"
+        },
+        {
+          "title": "U.S. Department of the Interior: insular area status",
+          "url": "https://www.doi.gov/oia/islands/politicatypes"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "GENIUS Act",
       "regulator": "Federal and state payment stablecoin regulators",
       "effective_date": "2027-01-18",
@@ -48649,13 +49252,17 @@
     },
     "fx_controls": {
       "level": "unclear",
-      "note_en": "No permanent civilian population; no distinct local exchange regime was verified.",
-      "note_zh": "没有常住民；未核实独立的当地外汇制度。",
+      "note_en": "No permanent civilian population or verified distinct local exchange regime; U.S. rules provide the relevant reference, with limited local evidence.",
+      "note_zh": "无常住民，也未核实独立的当地外汇制度；美国规定可供参考，但当地证据有限。",
       "confidence": "low",
       "sources": [
         {
-          "title": "Population and local-regime evidence",
-          "url": "https://www.imf.org/-/media/files/publications/areaer/aeiea2019001-overview.pdf"
+          "title": "U.S. Department of the Interior: insular area status",
+          "url": "https://www.doi.gov/oia/islands/politicatypes"
+        },
+        {
+          "title": "IMF: United States exchange arrangement",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2026/076/article-A002-en.xml"
         }
       ]
     },
@@ -48667,7 +49274,8 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-key",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-americas-mainland-2"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -49055,25 +49663,45 @@
       "confidence": "medium",
       "sources": [
         {
-          "title": "Uruguay cryptoasset regulation and legal status",
-          "url": "https://soulbit.io/es/blog/analisis/panorama-regulatorio-criptoactivos-latam-2026/"
+          "title": "BCU: virtual asset service provider authorisation and registration",
+          "url": "https://www.gub.uy/tramites/solicitud-autorizacion-registro-proveedores-servicios-activos-virtuales"
+        },
+        {
+          "title": "Uruguay Law No. 20,345",
+          "url": "https://www.impo.com.uy/bases/leyes/20345-2024"
+        },
+        {
+          "title": "BCU Circular No. 2,507: virtual asset service providers",
+          "url": "https://www.dentons.com/es/insights/articles/2026/july/29/uruguay-ya-tiene-regulacion-definitiva-para-los-proveedores-de-servicios-de-activos-virtuales"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "key_law": "Law No. 20,345 and BCU Circular No. 2,507",
+      "regulator": "Central Bank of Uruguay (BCU)"
     },
     "fx_controls": {
       "level": "none",
       "note_en": "Current and capital transactions are generally open, subject to standard reporting and exceptions.",
       "note_zh": "经常项目和资本项目总体开放，常规申报和例外规定仍适用。",
       "confidence": "medium",
-      "sources": []
+      "sources": [
+        {
+          "title": "U.S. International Trade Administration: Uruguay foreign exchange controls",
+          "url": "https://www.trade.gov/country-commercial-guides/uruguay-trade-financing"
+        },
+        {
+          "title": "IMF Uruguay 2025 Article IV informational annex",
+          "url": "https://www.elibrary.imf.org/abstract/journals/002/2025/287/article-A002-en.xml"
+        }
+      ]
     },
     "currency_regime": {
       "currency": "UYU",
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-americas-mainland-2"
     ],
     "fx_volatility": {
       "currency": "UYU",
@@ -49252,9 +49880,9 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "summary_en": "NAPP licenses crypto service providers. A special legal regime supports a pilot of the HUMO stable token for payments; a general stablecoin issuance regime was not verified.",
-      "summary_zh": "国家前景项目署为加密服务商发放牌照。特别法律制度支持HUMO稳定代币支付试点；尚未确认普遍适用的稳定币发行制度。",
-      "confidence": "medium",
+      "summary_en": "A presidential special legal regime authorises supervised pilot issuance of stable tokens, including a central-bank-registered HUMO Digital trial. This is a sandbox, not a general market licensing regime.",
+      "summary_zh": "总统专项制度允许受监督的稳定币试点发行，包括央行登记的HUMO Digital试验。这是沙盒安排，不是面向市场的普通牌照制度。",
+      "confidence": "high",
       "sources": [
         {
           "title": "Central Bank of Uzbekistan: HUMO stable-token pilot",
@@ -49263,13 +49891,18 @@
         {
           "title": "Regulatory evidence",
           "url": "https://interfax.com/newsroom/top-stories/119034/"
+        },
+        {
+          "title": "Ministry of Justice: stable token special legal regime",
+          "url": "https://advice.adliya.uz/ru/document/4663"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
-      "nuance_en": "Stable-token payments pilot under special regime",
-      "nuance_zh": "稳定代币支付在特别制度下试点",
-      "regulator": "NAPP; Central Bank of Uzbekistan"
+      "nuance_en": "Stable-token sandbox; no general licence",
+      "nuance_zh": "稳定币沙盒试点，尚无普通牌照",
+      "regulator": "NAPP; Central Bank of Uzbekistan",
+      "key_law": "Presidential Resolution PP-359; special legal regime regulation No. 3818"
     },
     "fx_controls": {
       "level": "moderate",
@@ -49285,11 +49918,15 @@
     },
     "currency_regime": {
       "currency": "UZS",
-      "regime": "managed_float"
+      "regime": "floating",
+      "note_en": "The IMF classified the de facto arrangement as floating in 2026.",
+      "note_zh": "国际货币基金组织于2026年将实际汇率安排重新列为浮动。"
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-c2-asia-south-central-west-2",
+      "patched:fc-20261129-c2-overrides"
     ],
     "fx_volatility": {
       "currency": "UZS",
@@ -49479,13 +50116,13 @@
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "Uses the euro; no general exchange-control regime was identified. Evidence on capital-account rules is limited.",
-      "note_zh": "使用欧元；未发现普遍外汇管制，资本账户规则资料有限。",
+      "note_en": "The Vatican uses the euro under its EU monetary agreement. Evidence on Vatican-specific capital controls remains insufficient.",
+      "note_zh": "梵蒂冈依据与欧盟的货币协议使用欧元；有关其专门资本管制的证据仍不足。",
       "confidence": "low",
       "sources": [
         {
-          "title": "European Commission free movement of capital",
-          "url": "https://finance.ec.europa.eu/regulation-and-supervision/free-movement-capital_en"
+          "title": "Monetary Agreement between the EU and Vatican City State",
+          "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/PDF/?uri=celex%3A02010A0204%2801%29-20260324"
         }
       ]
     },
@@ -49498,6 +50135,7 @@
       "patched:qa-fx",
       "patched:qa-urls",
       "patched:qa-fix2",
+      "patched:fc-20261129-c2-europe-other-1",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -49901,35 +50539,43 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "nuance_en": "2019 crypto framework; licensing uncertain",
-      "nuance_zh": "2019年加密框架仍在，发牌情况不明",
-      "summary_en": "A 2019 framework covers cryptoasset activity, but SUNACRIP restructuring and uncertain licensing practice complicate its application.",
-      "summary_zh": "2019年框架涵盖加密资产活动，但监管机构重组及牌照执行情况不明，增加了适用上的不确定性。",
-      "crypto_general": "legal_unregulated",
+      "nuance_en": "Crypto framework; licensing practice uncertain",
+      "nuance_zh": "加密资产监管框架，发牌情况不明",
+      "summary_en": "The 2019 decree regulates cryptoasset activity and provides for licensing. SUNACRIP has been restructured; the current scope of licensing remains uncertain, and no stablecoin-specific issuer regime was verified.",
+      "summary_zh": "2019年法令监管加密资产活动并规定许可制度。SUNACRIP经历重组，目前发牌范围仍不明，未核实稳定币发行专门制度。",
+      "crypto_general": "legal_regulated",
       "confidence": "low",
       "sources": [
         {
-          "title": "Library of Congress: Venezuela cryptoassets decree",
-          "url": "https://wwws.loc.gov/law/help/cryptocurrency/block-rewards/venezuela.php"
+          "title": "2019 cryptoassets decree: official gazette text",
+          "url": "https://dhqr.me/wp-content/uploads/2019/02/decreto-constituyente-sobre-el-sistema-integral-de-criptoactivos.pdf"
         },
         {
-          "title": "Venezuela cryptoasset regulation and legal status",
+          "title": "SUNACRIP crypto exchange operating licence",
+          "url": "https://www.crixto.com/wp-content/uploads/2026/01/Sunacrip-Crixto-Venezuela.pdf"
+        },
+        {
+          "title": "Venezuela virtual assets framework and licensing",
           "url": "https://latamthread.com/country/venezuela/guide/finance/payments-fintech-and-virtual-assets/"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "2019 Constitutional Decree on Cryptoassets",
       "regulator": "SUNACRIP"
     },
     "fx_controls": {
       "level": "strict",
-      "note_en": "Despite liberalization of formal FX trading, limited access and a substantial parallel-market gap remain; conditions change rapidly.",
-      "note_zh": "尽管正式外汇交易已放松，外汇获取仍受限，平行汇率存在明显差距；情况变化较快。",
-      "confidence": "medium",
+      "note_en": "Exchange rules have eased, but some account restrictions and a sizable official–parallel rate gap remain. The strict classification is provisional as conditions evolve.",
+      "note_zh": "外汇规定已有放松，但部分账户限制及官方与平行汇率差距仍存。情况不断变化，严格管制分类暂定。",
+      "confidence": "low",
       "sources": [
         {
-          "title": "Foreign exchange regime and controls",
+          "title": "KPMG: Investment in Venezuela 2026, foreign exchange",
           "url": "https://assets.kpmg.com/content/dam/kpmgsites/ve/pdf/2026/3/Investment%20in%20Venezuela%202026.pdf.coredownload.inline.pdf"
+        },
+        {
+          "title": "El País: central bank foreign exchange interventions",
+          "url": "https://elpais.com/america/2026-11-17/venezuela-destina-a-sostener-su-moneda-los-12000-millones-de-la-venta-tutelada-de-petroleo.html"
         }
       ]
     },
@@ -49938,7 +50584,8 @@
       "regime": "managed_float"
     },
     "flags": [
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-c2-americas-mainland-2"
     ],
     "fx_volatility": {
       "currency": "VES",
@@ -50326,17 +50973,22 @@
       "status": "legal_regulated",
       "nuance_en": "Enacted, effective 18 January 2027",
       "nuance_zh": "已立法，2027年1月18日生效",
-      "summary_en": "The GENIUS Act establishes a federal payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
-      "summary_zh": "《GENIUS法案》建立联邦支付稳定币发行监管框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
+      "summary_en": "the U.S. Virgin Islands is a U.S. territory covered by the federal GENIUS Act payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
+      "summary_zh": "美属维尔京群岛是美国领土，适用联邦《GENIUS法案》支付稳定币发行框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
         {
           "title": "Federal Register: GENIUS Act commencement",
           "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-30/html/2026-19966.htm"
+        },
+        {
+          "title": "GENIUS Act, enacted text",
+          "url": "https://www.govinfo.gov/content/pkg/PLAW-119publ27/html/PLAW-119publ27.htm",
+          "publisher": "U.S. Congress"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "GENIUS Act",
       "effective_date": "2027-01-18",
       "regulator": "Federal and state payment stablecoin regulators",
@@ -50356,7 +51008,8 @@
     },
     "flags": [
       "patched:qa-key",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-c2-americas-caribbean-2"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -50565,11 +51218,13 @@
     "currency_regime": {
       "currency": "VND",
       "regime": "managed_float",
-      "note_en": "The State Bank of Vietnam manages the dong with reference to the US dollar."
+      "note_en": "The official arrangement is a managed float; the IMF classifies the de facto arrangement as crawl-like.",
+      "note_zh": "官方汇率制度为管理浮动；国际货币基金组织将实际汇率制度归为类爬行安排。"
     },
     "flags": [
       "patched:qa-key3",
-      "patched:fc-20261129-asia-east-southeast"
+      "patched:fc-20261129-asia-east-southeast",
+      "patched:fc-20261129-c2-asia-east-southeast-1"
     ],
     "fx_volatility": {
       "currency": "VND",
@@ -50760,7 +51415,7 @@
       "crypto_general": "legal_regulated",
       "nuance_en": "Token offering issuers require licence",
       "nuance_zh": "代币首次发行人须获许可",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Virtual Asset Service Providers Act No. 3 of 2025"
     },
     "fx_controls": {
@@ -50781,7 +51436,8 @@
       "anchor": "basket"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-c2-oceania-antarctic-2"
     ],
     "fx_volatility": {
       "currency": "VUV",
@@ -50956,13 +51612,17 @@
           "title": "French Monetary and Financial Code overseas provisions",
           "url": "https://droit.jurisfac.org/sources/legi/LEGISCTA000044065425/livre-vii-dispositions-relatives-a-loutre-mer/?date=2024-12-30",
           "publisher": "Jurisfac"
+        },
+        {
+          "title": "French Monetary and Financial Code, Article L. 712-7",
+          "url": "https://www.legifrance.gouv.fr/codes/article_lc/LEGIARTI000051555503/2026-04-26"
         }
       ],
       "confidence": "low",
       "crypto_general": "legal_regulated",
       "nuance_en": "French extension; implementation uncertain",
       "nuance_zh": "法国延伸适用，实施细节待核",
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "French Monetary and Financial Code, Article L. 712-7; Ordinance 2024-936"
     },
     "fx_controls": {
@@ -50987,6 +51647,7 @@
     "flags": [
       "patched:qa-fx",
       "patched:qa-key2",
+      "patched:fc-20261129-c2-oceania-antarctic-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -51374,11 +52035,12 @@
           "url": "https://bqk-kos.org/wp-content/uploads/2026/04/LAW_NO._08_L-295_ON_CRYPTO-ASSETS.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Central Bank of Kosovo",
       "key_law": "Law No. 08/L-295 on crypto-assets",
       "crypto_general": "legal_regulated",
-      "in_force": true
+      "in_force": true,
+      "effective_date": "2024-12-07"
     },
     "fx_controls": {
       "level": "none",
@@ -51399,6 +52061,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-europe-other-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -51587,7 +52250,7 @@
           "url": "https://soken.dev/crypto-map/countries/yemen.html"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
       "nuance_en": "Financial institutions face crypto restrictions",
       "nuance_zh": "金融机构经营加密资产受限"
@@ -51606,11 +52269,13 @@
     },
     "currency_regime": {
       "currency": "YER",
-      "regime": "managed_float",
-      "note_en": "Different exchange rates and banknote issues apply in different areas."
+      "regime": "floating",
+      "note_en": "The IMF classifies the de facto arrangement as floating; exchange rates and banknotes differ across areas.",
+      "note_zh": "国际货币基金组织将实际汇率安排列为浮动；不同地区汇率及流通纸币有差异。"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-c2-asia-south-central-west-2"
     ],
     "fx_volatility": {
       "currency": "YER",
@@ -51820,6 +52485,11 @@
         {
           "title": "European Commission: Europe’s outermost regions",
           "url": "https://oceans-and-fisheries.ec.europa.eu/coastal-communities/europes-outermost-regions_en"
+        },
+        {
+          "title": "Free movement of capital",
+          "url": "https://finance.ec.europa.eu/regulation-and-supervision/free-movement-capital_en?prefLang=bg",
+          "publisher": "European Commission"
         }
       ]
     },
@@ -51830,6 +52500,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-c2-africa-east-middle-south-2",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -52489,18 +53160,139 @@
     ],
     "fx_volatility": {
       "currency": "ZWG",
-      "window_start": "2023-11-27",
+      "window_start": "2024-07-13",
       "window_end": "2026-11-27",
-      "rate_start": null,
-      "rate_end": null,
-      "change_pct": null,
-      "max_depreciation_pct": null,
-      "max_appreciation_pct": null,
-      "band": "no_data",
-      "series": [],
-      "source": "No usable observations in the FX dataset",
-      "source_url": "https://github.com/fawazahmed0/exchange-api"
+      "rate_start": 14.06356347,
+      "rate_end": 26.4667266,
+      "change_pct": -46.86323064220568,
+      "max_depreciation_pct": -52.70906883494381,
+      "max_appreciation_pct": 13.459028663768514,
+      "band": "severe",
+      "observations": 125,
+      "series": [
+        [
+          "2024-07-27",
+          13.77153748
+        ],
+        [
+          "2024-08-31",
+          14.09010907
+        ],
+        [
+          "2024-09-28",
+          14.08925765
+        ],
+        [
+          "2024-10-26",
+          27.64869074
+        ],
+        [
+          "2024-11-30",
+          25.47783656
+        ],
+        [
+          "2024-12-28",
+          25.47385213
+        ],
+        [
+          "2025-01-25",
+          26.29286553
+        ],
+        [
+          "2025-02-22",
+          26.75613935
+        ],
+        [
+          "2025-03-29",
+          26.72732405
+        ],
+        [
+          "2025-04-26",
+          26.92146967
+        ],
+        [
+          "2025-05-31",
+          26.91223778
+        ],
+        [
+          "2025-06-28",
+          26.94555839
+        ],
+        [
+          "2025-07-26",
+          26.78365112
+        ],
+        [
+          "2025-08-30",
+          26.78780523
+        ],
+        [
+          "2025-09-27",
+          26.64667034
+        ],
+        [
+          "2025-10-25",
+          26.56757452
+        ],
+        [
+          "2025-11-29",
+          26.17177631
+        ],
+        [
+          "2025-12-27",
+          26.02660001
+        ],
+        [
+          "2026-01-31",
+          25.58326223
+        ],
+        [
+          "2026-02-28",
+          25.77625691
+        ],
+        [
+          "2026-03-21",
+          25.2865433
+        ],
+        [
+          "2026-04-04",
+          25.35711628
+        ],
+        [
+          "2026-05-30",
+          26.90822928
+        ],
+        [
+          "2026-06-27",
+          26.8347074
+        ],
+        [
+          "2026-07-25",
+          26.6565107
+        ],
+        [
+          "2026-08-29",
+          26.50590135
+        ],
+        [
+          "2026-09-26",
+          26.63982625
+        ],
+        [
+          "2026-10-31",
+          26.78815577
+        ],
+        [
+          "2026-11-27",
+          26.4667266
+        ]
+      ],
+      "source": "fawazahmed0 currency-api",
+      "source_url": "https://github.com/fawazahmed0/exchange-api",
+      "parallel_rate_note_en": "ZiG (ZWG) replaced the Zimbabwe dollar (ZWL) on 5 April 2024. This series starts at the first usable ZWG observation in the public API, not 27 November 2023. The April 2024 redenomination is therefore not treated as a period depreciation. Official and parallel rates can differ.",
+      "parallel_rate_note_zh": "ZWG（ZiG）于2024年4月5日取代津巴布韦元（ZWL）。本序列始于公开接口中第一条可用的ZWG观测，而非2023年11月27日，因此不把2024年4月的货币改革计为期间贬值。官方与平行汇率可能不同。",
+      "direction": "depreciation"
     },
-    "risk_score": 45
+    "risk_score": 65
   }
 ]
