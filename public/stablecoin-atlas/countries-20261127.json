@@ -20,12 +20,17 @@
         {
           "title": "Digital asset supervision",
           "url": "https://www.afa.ad/es/entitats-supervisades/activos-digitales/copy_of_innovacion-fintech"
+        },
+        {
+          "title": "Law 24/2022 consolidated",
+          "url": "https://bopa.mca.ad/en/llei/24-2022"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Law 24/2022",
       "regulator": "Andorran Financial Authority",
-      "in_force": true
+      "in_force": true,
+      "effective_date": "2022-10-20"
     },
     "fx_controls": {
       "level": "none",
@@ -46,6 +51,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-europe-other",
       "anchor:EUR"
     ],
     "fx_volatility": {
@@ -876,9 +882,14 @@
           "title": "ECCU 2024 Article IV report",
           "url": "https://www.elibrary.imf.org/view/journals/002/2024/093/article-A001-en.xml",
           "publisher": "IMF"
+        },
+        {
+          "title": "Anguilla FSC legislative library",
+          "url": "https://www.fsc.org.ai/legislation.php",
+          "publisher": "Anguilla Financial Services Commission"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Digital Asset Business Act 2023"
     },
     "fx_controls": {
@@ -903,7 +914,8 @@
     },
     "flags": [
       "patched:qa-urls",
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-americas-caribbean"
     ],
     "fx_volatility": {
       "currency": "XCD",
@@ -1115,10 +1127,13 @@
     "currency_regime": {
       "currency": "ALL",
       "regime": "crawling_peg",
-      "anchor": "EUR"
+      "anchor": "EUR",
+      "note_en": "The central bank describes a free float; the IMF classifies the observed arrangement as crawl-like against the euro, not a formal peg.",
+      "note_zh": "央行称实行自由浮动；国际货币基金组织按实际走势将其归为对欧元爬行式安排，并非正式盯住。"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-europe-other"
     ],
     "fx_volatility": {
       "currency": "ALL",
@@ -1302,15 +1317,18 @@
       "confidence": "high",
       "sources": [
         {
-          "title": "Regulatory evidence",
-          "url": "https://www.arlis.am/en/acts/210999"
+          "title": "Central Bank of Armenia: crypto-asset service providers",
+          "url": "https://www.cba.am/en/crypto-asset-service-providers/"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
       "nuance_en": "Stablecoin issuance regulated",
       "nuance_zh": "稳定币发行受监管",
-      "in_force": true
+      "in_force": true,
+      "effective_date": "2025-07-04",
+      "key_law": "Law on Crypto-assets HO-159-N",
+      "regulator": "Central Bank of Armenia"
     },
     "fx_controls": {
       "level": "none",
@@ -1329,7 +1347,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-asia-south-central-west"
     ],
     "fx_volatility": {
       "currency": "AMD",
@@ -1736,19 +1755,23 @@
       "status": "partial",
       "nuance_en": "PSAV registration; no dedicated issuer regime",
       "nuance_zh": "服务商须登记，发行制度未明确",
-      "summary_en": "Virtual asset providers must register; a separate stablecoin issuer regime was not verified.",
-      "summary_zh": "虚拟资产服务商须登记；未核实专门的稳定币发行制度。",
+      "summary_en": "Virtual asset providers must register with the CNV. Resolution 1172/2026 updated the existing provider framework; a separate stablecoin issuer regime was not verified.",
+      "summary_zh": "虚拟资产服务商须向国家证券委员会登记。第1172/2026号决议更新了现有服务商规则；尚未核实专门的稳定币发行制度。",
       "crypto_general": "legal_regulated",
       "confidence": "low",
       "sources": [
         {
           "title": "CNV creates virtual asset service provider register",
           "url": "https://www.argentina.gob.ar/node/420251"
+        },
+        {
+          "title": "CNV updates virtual asset provider rules in October 2026",
+          "url": "https://www.argentina.gob.ar/noticias/reordenamiento-del-marco-regulatorio-de-los-proveedores-de-servicios-de-activos-virtuales"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Comisión Nacional de Valores",
-      "key_law": "Law 27,739 and CNV General Resolution 994/2024"
+      "key_law": "Law 27,739; CNV General Resolutions 994/2024, 1058/2025 and 1172/2026"
     },
     "fx_controls": {
       "level": "moderate",
@@ -1772,7 +1795,9 @@
     "flags": [
       "patched:qa-key3",
       "patched:qa-fix3",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-americas-mainland",
+      "patched:fc-20261129-key"
     ],
     "fx_volatility": {
       "currency": "ARS",
@@ -2370,44 +2395,55 @@
       "status": "partial",
       "nuance_en": "Payment stablecoin licensing proposed",
       "nuance_zh": "支付稳定币许可制度拟议中",
-      "summary_en": "Existing financial services rules can apply to stablecoins. A dedicated payment stablecoin framework remains proposed; the separate digital asset platforms law was enacted in April 2026.",
-      "summary_zh": "现有金融服务规则可能适用于稳定币。支付稳定币专门制度仍在拟议中；另行制定的数字资产平台法已于2026年4月颁布。",
-      "key_law": "Corporations Amendment (Digital Assets Framework) Act 2026; draft Payment Systems Modernisation Bill",
+      "summary_en": "Some stablecoins are financial products and their issuers can require an Australian financial services licence. ASIC provides conditional relief for distributors; a dedicated payment stablecoin framework remains proposed. The separate digital asset platforms law was enacted in April 2026.",
+      "summary_zh": "部分稳定币属于金融产品，发行人可能需要澳大利亚金融服务牌照。澳证监会为符合条件的分销商提供豁免；支付稳定币专项制度仍在拟议中。另行制定的数字资产平台法已于2026年4月颁布。",
+      "key_law": "Corporations Act 2001; ASIC Corporations (Stablecoin and Wrapped Token Relief) Instrument 2025/867; Corporations Amendment (Digital Assets Framework) Act 2026",
       "regulator": "Australian Securities and Investments Commission and Australian Prudential Regulation Authority",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
         {
-          "title": "Digital Assets Framework Bill parliamentary history",
-          "url": "https://www.aph.gov.au/Parliamentary_Business/Bills_Legislation/Bills_Search_Results/Result?bId=r7411",
-          "publisher": "Parliament of Australia"
+          "title": "ASIC digital assets: financial products and services",
+          "url": "https://www.asic.gov.au/regulatory-resources/digital-transformation/digital-assets-financial-products-and-services",
+          "publisher": "ASIC"
+        },
+        {
+          "title": "ASIC stablecoin and wrapped token relief instrument",
+          "url": "https://www.legislation.gov.au/F2025L01512/latest/downloads",
+          "publisher": "Federal Register of Legislation"
+        },
+        {
+          "title": "Digital Assets Framework Act 2026",
+          "url": "https://www.legislation.gov.au/C2026A00038/asmade/2026-04-08/text/original/epub/OEBPS/document_1/document_1.html",
+          "publisher": "Federal Register of Legislation"
         },
         {
           "title": "Payment Systems Modernisation exposure draft explanatory materials",
           "url": "https://storage.googleapis.com/files-au-treasury/treasury/p/prj3b32637aef8e79c8f1b96/page/c2026_746108_explanatory_memorandum.pdf",
           "publisher": "Australian Treasury"
-        },
-        {
-          "title": "Payment systems modernisation proposal",
-          "url": "https://www.sparke.com.au/insights/payments-modernisation-proposed-new-payments-licensing-framework/",
-          "publisher": "Sparke Helmore"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
       "note_en": "Current and capital transactions are generally open, subject to ordinary reporting and sanctions.",
       "note_zh": "经常及资本交易总体开放，仍须遵守一般申报及制裁规定。",
-      "sources": [],
-      "confidence": "medium"
+      "sources": [
+        {
+          "title": "IMF Australia 2025 Article IV informational annex",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2026/038/article-A002-en.xml"
+        }
+      ],
+      "confidence": "high"
     },
     "currency_regime": {
       "currency": "AUD",
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-key2"
+      "patched:qa-key2",
+      "patched:fc-20261129-oceania-antarctic"
     ],
     "fx_volatility": {
       "currency": "AUD",
@@ -5818,8 +5854,8 @@
     },
     "fx_controls": {
       "level": "strict",
-      "note_en": "FX shortages and a parallel market restricted practical access; a 2026 IMF program aims to move to a market-determined rate, so conditions are changing.",
-      "note_zh": "外汇短缺和平行市场限制实际购汇；2026年改革正推动汇率市场化，情况仍在变化。",
+      "note_en": "Official and market rates were unified in 2026 and the IMF reported no persistent parallel premium; remaining deposit restrictions and practical FX access need monitoring.",
+      "note_zh": "2026年官方与市场汇率并轨，IMF称持续性平行汇率溢价已消失；存款限制及实际购汇情况仍需观察。",
       "confidence": "low",
       "sources": [
         {
@@ -5829,6 +5865,11 @@
         {
           "title": "IMF: stablecoins and foreign exchange scarcity in Bolivia",
           "url": "https://www.elibrary.imf.org/view/journals/001/2026/144/article-A001-en.xml"
+        },
+        {
+          "title": "IMF Bolivia 2026 program staff report",
+          "url": "https://www.oxigeno.bo/wp-content/uploads/2026/10/1bolea2026001.pdf",
+          "publisher": "IMF"
         }
       ]
     },
@@ -5840,6 +5881,7 @@
     },
     "flags": [
       "patched:qa-key3",
+      "patched:fc-20261129-americas-mainland",
       "peg-break-or-devaluation"
     ],
     "fx_volatility": {
@@ -6226,8 +6268,8 @@
       "status": "legal_regulated",
       "nuance_en": "Licensed providers; stablecoin offerings regulated",
       "nuance_zh": "服务商须持牌，稳定币发售受监管",
-      "summary_en": "BCB rules authorize virtual asset providers and explicitly govern the selection and offering of stablecoins; certain stablecoin transactions receive foreign-exchange treatment. This does not establish a standalone issuer licence.",
-      "summary_zh": "巴西央行规则对虚拟资产服务商实行授权，明确监管稳定币的选择和发售；部分稳定币交易按外汇业务处理。这并不意味着设有独立的发行人牌照。",
+      "summary_en": "BCB rules authorize virtual asset providers and explicitly govern the selection and offering of stablecoins; certain transactions receive foreign-exchange treatment. In September 2026 the BCB updated provider and AML rules. These rules do not create a standalone stablecoin issuer licence.",
+      "summary_zh": "巴西央行授权虚拟资产服务商，明确监管稳定币的选择和发售，部分交易按外汇业务处理。央行于2026年9月更新服务商及反洗钱规则；这些规则并未设立独立的稳定币发行人牌照。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
@@ -6245,9 +6287,13 @@
           "title": "BCB Resolution 521 of 2025",
           "url": "https://www.bcb.gov.br/estabilidadefinanceira/exibenormativo?numero=521&tipo=resolu%C3%A7%C3%A3o+bcb",
           "publisher": "Central Bank of Brazil"
+        },
+        {
+          "title": "BCB updates virtual asset provider and AML rules",
+          "url": "https://www.bcb.gov.br/detalhenoticia/21267/nota"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "BCB Resolutions 519, 520 and 521 of 2025",
       "regulator": "Central Bank of Brazil",
       "effective_date": "2026-02-02",
@@ -6270,7 +6316,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-key"
     ],
     "fx_volatility": {
       "currency": "BRL",
@@ -6460,12 +6507,18 @@
           "title": "DARE Act 2024 media release",
           "url": "https://scb.gov.bs/wp-content/uploads/2025/11/Media-Release-The-Bahamas-Introduces-Transformative-Digital-Asset-Legislation-The-DARE-Act-2024.pdf",
           "publisher": "Securities Commission of The Bahamas"
+        },
+        {
+          "title": "Securities Commission annual report 2024",
+          "url": "https://scb.gov.bs/wp-content/uploads/2025/11/SCB-AR-2024-web-1.pdf",
+          "publisher": "Securities Commission of The Bahamas"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Digital Assets and Registered Exchanges Act 2024",
       "regulator": "Securities Commission of The Bahamas",
-      "in_force": true
+      "in_force": true,
+      "effective_date": "2024-07-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -6490,7 +6543,8 @@
     "flags": [
       "patched:qa-urls",
       "patched:qa-fix1",
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-americas-caribbean"
     ],
     "fx_volatility": {
       "currency": "BSD",
@@ -6882,8 +6936,8 @@
       "confidence": "low",
       "sources": [
         {
-          "title": "Population and local-regime evidence",
-          "url": "https://www.antarctica.gov.au/site/assets/files/61178/himi_conservation_report1.pdf"
+          "title": "Norwegian Offshore Directorate: Bouvet Island is uninhabited",
+          "url": "https://www.sodir.no/en/whats-new/news/general-news/2019/continental-shelfs-extent-outside-bouvet-island-clarified/"
         }
       ]
     },
@@ -6894,7 +6948,8 @@
       "note_zh": "当地无流通货币；XXX是无货币的ISO代码。"
     },
     "flags": [
-      "patched:qa-fx"
+      "patched:qa-fx",
+      "patched:fc-20261129-oceania-antarctic"
     ],
     "fx_volatility": {
       "currency": "XXX",
@@ -7564,7 +7619,7 @@
       "nuance_zh": "已立法，生效日期待定",
       "summary_en": "Canada enacted the Stablecoin Act, but the proposed regulations and issuer framework are intended to come into force in fall 2027. Existing securities and AML rules can still apply.",
       "summary_zh": "加拿大已制定《稳定币法》，但拟议条例及发行人监管框架计划于2027年秋季生效。现有证券及反洗钱规则仍可能适用。",
-      "crypto_general": "legal_unregulated",
+      "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
         {
@@ -7574,9 +7629,14 @@
         {
           "title": "Canada Gazette: proposed Stablecoin Regulations",
           "url": "https://gazette.gc.ca/rp-pr/p1/2026/2026-10-24/html/reg1-eng.html"
+        },
+        {
+          "title": "Canada assessment of money laundering and terrorist financing risks: crypto-asset platforms",
+          "url": "https://www.canada.ca/en/department-finance/programs/financial-sector-policy/nira-neri-2025.html",
+          "publisher": "Department of Finance Canada"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Stablecoin Act",
       "regulator": "Bank of Canada; securities regulators",
       "in_force": false
@@ -7601,7 +7661,8 @@
       "patched:qa-key",
       "patched:qa-fix1",
       "patched:qa-fix2",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-key2"
     ],
     "fx_volatility": {
       "currency": "CAD",
@@ -9298,8 +9359,8 @@
       "status": "partial",
       "nuance_en": "Fintech services regulated; payment oversight",
       "nuance_zh": "金融科技服务及支付受监管",
-      "summary_en": "The Fintech Law regulates specified financial services involving crypto assets. The central bank has authority over payment stablecoins issued locally by CMF-supervised entities; a dedicated stablecoin issuer licensing regime was not verified.",
-      "summary_zh": "金融科技法监管涉及加密资产的特定金融服务。央行有权监管由金融市场委员会监管机构在境内发行的支付型稳定币；尚未确认专门发行牌照制度。",
+      "summary_en": "The Fintech Law regulates specified crypto-asset services and gives the central bank authority over payment stablecoins. The bank planned a consultation on local issuance rules; a dedicated stablecoin issuer licensing regime was not verified.",
+      "summary_zh": "金融科技法监管特定加密资产服务，并赋予央行监管支付型稳定币的权限。央行计划就本地发行规则征求意见；尚未确认专门发行牌照制度。",
       "crypto_general": "legal_regulated",
       "confidence": "medium",
       "sources": [
@@ -9310,9 +9371,14 @@
         {
           "title": "Chile cryptoasset regulation and legal status",
           "url": "https://www.cmfchile.cl/portal/principal/623/w4-article-77242.html"
+        },
+        {
+          "title": "2026 payment systems report",
+          "url": "https://www.bcentral.cl/web/banco-central/contenido/-/detalle/publicaciones/politica-financiera/informe-de-sistemas-de-pago-agosto-2026",
+          "publisher": "Banco Central de Chile"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "CMF; Banco Central de Chile"
     },
     "fx_controls": {
@@ -9333,7 +9399,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-americas-mainland"
     ],
     "fx_volatility": {
       "currency": "CLP",
@@ -9971,11 +10038,12 @@
           "url": "https://soulbit.io/es/blog/analisis/panorama-regulatorio-criptoactivos-latam-2026/"
         },
         {
-          "title": "Financial Superintendency legal opinion",
-          "url": "https://www.ambitojuridico.com/sites/default/files/2026-03/Cpto-2025162821-26.pdf"
+          "title": "Financial Superintendency: cryptoasset circulars",
+          "url": "https://www.superfinanciera.gov.co/publicaciones/10103299/innovasfcelhub-10103299/",
+          "publisher": "Superintendencia Financiera de Colombia"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "none",
@@ -9994,7 +10062,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-americas-mainland"
     ],
     "fx_volatility": {
       "currency": "COP",
@@ -10187,9 +10256,16 @@
         {
           "title": "Costa Rica VASP AML amendment",
           "url": "https://chambers.com/articles/virtual-asset-providers-in-costa-rica-will-need-to-comply-with-new-anti-money-laundering-requirement"
+        },
+        {
+          "title": "SUGEF Agreement 13-19, November 2026",
+          "url": "https://www.sugef.fi.cr/normativa/normativa_vigente/SUGEF%2013-19%20%28v7%2011%20de%20noviembre%20de%202026%29.pdf",
+          "publisher": "SUGEF"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "key_law": "Law 10,961 amending Law 7786; SUGEF Agreement 13-19",
+      "regulator": "SUGEF; CONASSIF"
     },
     "fx_controls": {
       "level": "none",
@@ -10209,7 +10285,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-americas-mainland"
     ],
     "fx_volatility": {
       "currency": "CRC",
@@ -10412,14 +10489,14 @@
     },
     "fx_controls": {
       "level": "strict",
-      "note_en": "Foreign currency access is tightly controlled and official and informal exchange rates diverge substantially.",
-      "note_zh": "外汇获取受到严格管制，官方与非正式市场汇率差距明显。",
+      "note_en": "Foreign currency access remains constrained. Cuba has multiple official exchange-rate segments and an informal market; the size of the gap varies.",
+      "note_zh": "外币获取仍受限制。古巴实行多档官方汇率，另有非正式市场；两者价差会变化。",
       "confidence": "high",
       "sources": [
         {
-          "title": "Cuba cash shortages and multiple exchange rates",
-          "url": "https://apnews.com/article/1bb0c49c286495c66a94e32feffc042d",
-          "publisher": "Associated Press"
+          "title": "UN Secretary-General report on Cuba, 2026",
+          "url": "https://digitallibrary.un.org/record/4126636/files/A_81_76-EN.pdf",
+          "publisher": "United Nations"
         }
       ]
     },
@@ -10430,7 +10507,8 @@
       "note_zh": "可兑换比索已退出流通；多种官方及非正式汇率并存。"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-americas-caribbean"
     ],
     "fx_volatility": {
       "currency": "CUP",
@@ -11763,8 +11841,8 @@
       "status": "partial",
       "nuance_en": "Crypto service provider circular",
       "nuance_zh": "加密资产服务商通函",
-      "summary_en": "The central bank lists Circular 2026-01 on crypto-asset service providers. The scanned text could not be independently read, and a stablecoin-specific issuer regime was not verified.",
-      "summary_zh": "央行列出2026-01号加密资产服务商通函；扫描文本无法独立读取，尚未核实稳定币发行专门制度。",
+      "summary_en": "The central bank lists a 2026 amendment to its crypto-asset service provider circular. A stablecoin-specific issuer regime has not been verified.",
+      "summary_zh": "央行列出2026年加密资产服务商通函修订；尚未核实稳定币发行专门制度。",
       "crypto_general": "unclear",
       "confidence": "low",
       "sources": [
@@ -11773,21 +11851,25 @@
           "url": "https://banque-centrale.dj/wp-content/uploads/2026/11/Circulaire-2026-01-PSAV-du-08-04-2026.pdf"
         },
         {
-          "title": "Central bank list of circulars",
-          "url": "https://banque-centrale.dj/les-circulaires/",
-          "publisher": "Central Bank of Djibouti"
+          "title": "Circular 2025-01: crypto-asset service providers",
+          "url": "https://countryprofiles.crcgs.academy/countries/djibouti/laws/dj-psav-circ"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Circular 2026-01 (details not independently verified)",
       "regulator": "Central Bank of Djibouti"
     },
     "fx_controls": {
       "level": "none",
-      "note_en": "The IMF reports no restrictions on current international payments; capital-account openness was not independently verified.",
-      "note_zh": "国际货币基金组织报告经常项目国际支付不受限制；资本账户开放程度尚未独立核实。",
-      "confidence": "low",
+      "note_en": "The IMF reports open capital-account policies and no restrictions on current international payments.",
+      "note_zh": "国际货币基金组织报告称，资本账户政策开放，经常项目国际支付不受限制。",
+      "confidence": "medium",
       "sources": [
+        {
+          "title": "Djibouti Article IV staff report",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2024/148/article-A001-en.xml",
+          "publisher": "IMF"
+        },
         {
           "title": "Djibouti 2025 Article IV informational annex",
           "url": "https://www.imf.org/-/media/files/publications/cr/2025/english/1djiea2025001-source-pdf.pdf"
@@ -11801,7 +11883,8 @@
     },
     "flags": [
       "patched:qa-stablecoin",
-      "patched:qa-fix4b"
+      "patched:qa-fix4b",
+      "patched:fc-20261129-africa-east-middle-south"
     ],
     "fx_volatility": {
       "currency": "DJF",
@@ -12861,9 +12944,14 @@
         {
           "title": "Ecuador cryptoasset regulation and legal status",
           "url": "https://www.bce.fin.ec/comunicado-oficial-sobre-el-uso-del-bitcoin-2/"
+        },
+        {
+          "title": "Cryptoassets and authorised payment methods",
+          "url": "https://www.bce.fin.ec/los-criptoactivos-no-son-una-moneda-de-curso-legal-ni-un-medio-de-pago-autorizado-en-ecuador/",
+          "publisher": "Banco Central del Ecuador"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -12883,7 +12971,8 @@
       "anchor": "USD"
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-americas-mainland"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -14973,13 +15062,17 @@
     },
     "fx_controls": {
       "level": "moderate",
-      "note_en": "Chuuk requires approval for business-profit repatriation above US$50,000; the US dollar circulates.",
-      "note_zh": "楚克州对超过5万美元的企业利润汇出要求审批；当地使用美元。",
-      "confidence": "medium",
+      "note_en": "Chuuk rules require foreign investment permit holders to obtain approval before repatriating invested capital over US$50,000; current international payments are unrestricted.",
+      "note_zh": "楚克州规定，外国投资许可证持有人汇回超过5万美元的投入资本须获批准；经常项目国际付款不受限制。",
+      "confidence": "low",
       "sources": [
         {
-          "title": "US investment climate statements",
-          "url": "https://2021-2025.state.gov/report/custom/9c194aabfa/"
+          "title": "Chuuk Foreign Investment Regulations, section 15",
+          "url": "https://img1.wsimg.com/blobby/go/03465d55-d45f-4daf-a19f-877991a60874/downloads/Foreign-Investment-Act-Reg-Chuuk.pdf?ver=1719353672783"
+        },
+        {
+          "title": "IMF Micronesia 2026 Article IV informational annex",
+          "url": "https://www.elibrary.imf.org/view/journals/002/2026/090/article-A003-en.xml"
         }
       ]
     },
@@ -14989,7 +15082,8 @@
       "anchor": "USD"
     },
     "flags": [
-      "patched:qa-fx"
+      "patched:qa-fx",
+      "patched:fc-20261129-oceania-antarctic"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -15815,16 +15909,20 @@
       "status": "legal_regulated",
       "nuance_en": "Enacted, effective 25 October 2027",
       "nuance_zh": "已立法，2027年10月25日生效",
-      "summary_en": "The FCA regime covers qualifying stablecoin issuance but comes into force on 25 October 2027. Existing AML registration and financial promotion rules apply meanwhile.",
-      "summary_zh": "FCA 合格稳定币发行监管制度将于2027年10月25日生效；此前适用现有反洗钱登记等规则。",
+      "summary_en": "The 2026 regulations create an FCA regime for qualifying stablecoin issuance, due to take effect on 25 October 2027. The FCA published final rules in June 2026 and opened its application gateway on 30 September 2026; existing AML and financial promotion rules apply meanwhile.",
+      "summary_zh": "2026年条例建立合格稳定币发行监管制度，计划于2027年10月25日生效。FCA于2026年6月发布最终规则，9月30日开放申请；此前仍适用现有反洗钱及金融推广规则。",
       "confidence": "high",
       "sources": [
         {
           "title": "Cryptoassets Regulations 2026, as made",
           "url": "https://www.legislation.gov.uk/uksi/2026/102/made/data.html"
+        },
+        {
+          "title": "FCA stablecoin rules and application gateway",
+          "url": "https://www.fca.org.uk/publications/techsprints/stablecoin-sprint"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Financial Services and Markets Act 2000 (Cryptoassets) Regulations 2026",
       "regulator": "Financial Conduct Authority; Bank of England for systemic issuers",
       "effective_date": "2027-10-25",
@@ -15850,7 +15948,8 @@
     "flags": [
       "patched:qa-key",
       "patched:qa-fix1",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-key"
     ],
     "fx_volatility": {
       "currency": "GBP",
@@ -16252,9 +16351,14 @@
           "title": "Virtual Asset Service Providers Supervision, including stablecoin offering rule",
           "url": "https://nbg.gov.ge/en/page/virtual-asset-service-providers-vasps",
           "publisher": "National Bank of Georgia"
+        },
+        {
+          "title": "National Bank of Georgia Order No. 52/04 on stablecoin initial offerings",
+          "url": "https://nbg.gov.ge/fm/%E1%83%A1%E1%83%92%E1%83%90%E1%83%93%E1%83%90%E1%83%AE%E1%83%93%E1%83%9D/vasps/initial-coin-offering-stablecoin-final-eng.pdf",
+          "publisher": "National Bank of Georgia"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
       "nuance_en": "Stablecoin offerings require prior consent",
       "nuance_zh": "稳定币首次发行须事先获批",
@@ -16281,7 +16385,8 @@
     "flags": [
       "patched:qa-key",
       "patched:qa-fix1",
-      "patched:qa-fix5"
+      "patched:qa-fix5",
+      "patched:fc-20261129-asia-south-central-west"
     ],
     "fx_volatility": {
       "currency": "GEL",
@@ -16882,11 +16987,17 @@
       "confidence": "medium",
       "sources": [
         {
-          "title": "Ghana Virtual Asset Service Providers Act 2025",
-          "url": "https://africanlii.org/fr/akn/gh/act/2025/1154/eng%402025-12-24"
+          "title": "Virtual Asset Service Providers Act, 2025",
+          "url": "https://repository.parliament.gh/items/85f2ede4-6ec6-40b8-9de1-627d48d004a7",
+          "publisher": "Parliament of Ghana"
+        },
+        {
+          "title": "Public notice on virtual assets and stablecoins",
+          "url": "https://www.bog.gov.gh/wp-content/uploads/2026/02/PRESS-RELEASE-PUBLIC-NOTICE-ON-UNAUTHORISED-ADVERTISING-OF-VIRTUAL-ASSET-AND-STABLECOIN-PRODUCTS-200226.pdf",
+          "publisher": "Bank of Ghana and Securities and Exchange Commission"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "in_force": true
     },
     "fx_controls": {
@@ -16909,7 +17020,8 @@
       "patched:qa-fx",
       "patched:qa-key",
       "patched:qa-urls",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-africa-north-west"
     ],
     "fx_volatility": {
       "currency": "GHS",
@@ -21659,8 +21771,8 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "summary_en": "Virtual digital asset service providers must meet AML registration requirements; no dedicated stablecoin regime was verified.",
-      "summary_zh": "虚拟数字资产服务商须履行反洗钱登记义务，尚未证实稳定币专门制度。",
+      "summary_en": "Crypto assets are not comprehensively regulated; virtual digital asset providers must register for AML. A 2026 private member’s asset-tokenisation bill was introduced, but no dedicated stablecoin regime was verified.",
+      "summary_zh": "加密资产尚无全面监管，虚拟数字资产服务商须反洗钱登记。2026年提出的资产代币化私人议员法案尚非稳定币专门制度。",
       "confidence": "high",
       "sources": [
         {
@@ -21672,9 +21784,19 @@
           "title": "Parliamentary answer on VDA registration",
           "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU5805_lMTYNK.pdf?source=pqals",
           "publisher": "Parliament of India"
+        },
+        {
+          "title": "Parliamentary answer on crypto assets and AML, February 2026",
+          "url": "https://sansad.in/getFile/loksabhaquestions/annex/187/AU309_hUU4jL.pdf?source=pqals",
+          "publisher": "Parliament of India"
+        },
+        {
+          "title": "Asset Tokenisation (Regulation) Bill, 2026, as introduced",
+          "url": "https://sansad.in/getFile/BillsTexts/RSBillTexts/Asintroduced/18e3192026103415AM.pdf?source=legislation",
+          "publisher": "Parliament of India"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_unregulated",
       "nuance_en": "VDA providers subject to AML registration",
       "nuance_zh": "虚拟数字资产服务商须反洗钱登记",
@@ -21698,7 +21820,8 @@
       "regime": "managed_float"
     },
     "flags": [
-      "patched:qa-key2"
+      "patched:qa-key2",
+      "patched:fc-20261129-key2"
     ],
     "fx_volatility": {
       "currency": "INR",
@@ -22941,11 +23064,11 @@
     "name_zh": "泽西岛",
     "sovereign_iso2": "GB",
     "stablecoin": {
-      "status": "legal_regulated",
-      "nuance_en": "Stablecoin issuance requires consent",
-      "nuance_zh": "稳定币发行须获同意",
-      "summary_en": "Jersey requires regulatory consent for token issuance and has specific disclosure and reserve-related guidance for stablecoin issuers under its broader consent regime.",
-      "summary_zh": "泽西岛要求代币发行取得监管同意，并对稳定币发行人的披露和储备作出专门指引。",
+      "status": "partial",
+      "nuance_en": "General consent; stablecoin guidance",
+      "nuance_zh": "一般同意制度及稳定币指引",
+      "summary_en": "Jersey applies a general COBO consent process to token issuers, with specific JFSC guidance on stablecoin collateral and disclosures. A stablecoin-specific licensing regime enacted in legislation was not identified.",
+      "summary_zh": "泽西岛对代币发行人适用一般COBO同意程序；金融服务委员会另有稳定币抵押及披露指引。未发现已立法的稳定币专门许可制度。",
       "confidence": "medium",
       "sources": [
         {
@@ -22953,10 +23076,10 @@
           "url": "https://www.jerseyfsc.org/industry/guidance-and-policy/tokenisation-of-real-world-assets-rwas/"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Jersey Financial Services Commission",
       "crypto_general": "legal_regulated",
-      "in_force": true
+      "key_law": "Control of Borrowing (Jersey) Order 1958"
     },
     "fx_controls": {
       "level": "none",
@@ -22972,6 +23095,7 @@
     },
     "flags": [
       "patched:qa-fix1",
+      "patched:fc-20261129-europe-other",
       "anchor:GBP"
     ],
     "fx_volatility": {
@@ -23141,7 +23265,7 @@
       "parallel_rate_note_zh": "",
       "direction": "appreciation"
     },
-    "risk_score": 15
+    "risk_score": 35
   },
   {
     "iso2": "JM",
@@ -23594,10 +23718,10 @@
           "url": "https://www.fsa.go.jp/en/news/2025/20250625/02.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Payment Services Act",
       "regulator": "Financial Services Agency",
-      "effective_date": "2023-06",
+      "effective_date": "2023-06-01",
       "in_force": true
     },
     "fx_controls": {
@@ -23619,7 +23743,8 @@
     "flags": [
       "patched:qa-key",
       "patched:qa-fix1",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-asia-east-southeast"
     ],
     "fx_volatility": {
       "currency": "JPY",
@@ -23812,9 +23937,14 @@
         {
           "title": "Operationalisation of VASP Regulations 2026",
           "url": "https://www.centralbank.go.ke/wp-content/uploads/2026/11/CBK-CMA-Public-Notice-Operationalisation-of-the-VASP-Regulations-2026-.pdf"
+        },
+        {
+          "title": "Virtual Asset Service Providers Act 2025",
+          "url": "https://www.centralbank.go.ke/wp-content/uploads/2026/11/Virtual-Asset-Service-Providers-Act-2025.pdf",
+          "publisher": "Central Bank of Kenya"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Virtual Asset Service Providers Act 2025 and Regulations 2026",
       "regulator": "Central Bank of Kenya and Capital Markets Authority",
       "in_force": true,
@@ -23848,7 +23978,8 @@
     },
     "flags": [
       "patched:qa-fix1",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-africa-east-middle-south"
     ],
     "fx_volatility": {
       "currency": "KES",
@@ -24221,10 +24352,10 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "nuance_en": "Banks need approval for backed crypto",
-      "nuance_zh": "银行开展有支持加密业务须获批",
-      "summary_en": "The central bank permits certain backed crypto-asset activities by banks with prior approval, while restricting unbacked assets. A general stablecoin issuer licensing regime was not verified.",
-      "summary_zh": "央行允许银行经批准开展部分有资产支持的加密业务；尚未确认普遍适用的稳定币发行牌照。",
+      "nuance_en": "Banks need approval for backed crypto services",
+      "nuance_zh": "银行开展资产支持类加密服务须获批",
+      "summary_en": "Banks may seek approval to offer services involving qualifying asset-backed crypto; banks may not issue cryptoassets for their own account. A 2026 joint statement addresses virtual-asset providers. No dedicated general stablecoin issuer regime was verified.",
+      "summary_zh": "银行可申请提供符合条件的资产支持类加密服务，但不得自行发行加密资产。2026年联合声明明确虚拟资产服务商监管；尚未确认一般稳定币发行制度。",
       "crypto_general": "restricted",
       "confidence": "medium",
       "sources": [
@@ -24233,10 +24364,17 @@
           "url": "https://commerce-cambodia.com/wp-content/uploads/2024/12/20241226_PrakasonCryptoassetactivities-Eng.pdf",
           "publisher": "National Bank of Cambodia",
           "date": "2024-12-26"
+        },
+        {
+          "title": "Joint statement on management of virtual assets and service providers",
+          "url": "https://opendevelopmentcambodia.net/announcements/joint-statement-on-management-of-virtual-assets-and-virtual-asset-service-providers/",
+          "publisher": "Securities and Exchange Regulator of Cambodia and National Bank of Cambodia",
+          "date": "2026-09-23"
         }
       ],
-      "last_reviewed": "2026-11-27",
-      "regulator": "National Bank of Cambodia"
+      "last_reviewed": "2026-11-29",
+      "regulator": "National Bank of Cambodia; Securities and Exchange Regulator of Cambodia",
+      "key_law": "NBC Prakas B7-024-735 on cryptoasset transactions"
     },
     "fx_controls": {
       "level": "none",
@@ -24257,7 +24395,8 @@
       "note_en": "The US dollar circulates widely alongside the riel; the exchange rate is managed against the dollar."
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-asia-east-southeast"
     ],
     "fx_volatility": {
       "currency": "KHR",
@@ -25275,7 +25414,7 @@
       "nuance_en": "Bank-led stablecoins proposed",
       "nuance_zh": "拟议银行主导稳定币发行",
       "summary_en": "Virtual asset service providers and user protection are regulated. A November 2026 government proposal would allow bank-led won stablecoin issuance; enactment was not verified.",
-      "summary_zh": "虚拟资产服务及用户保护已有监管；2026年11月政府方案拟允许银行主导发行韩元稳定币，尚未确认立法生效。",
+      "summary_zh": "虚拟资产服务及用户保护已有监管；2026年11月政府方案拟允许银行主导发行韩元稳定币，尚未确认立法通过。",
       "crypto_general": "legal_regulated",
       "confidence": "medium",
       "sources": [
@@ -25285,7 +25424,7 @@
           "publisher": "Financial Services Commission"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Financial Services Commission",
       "key_law": "Act on the Protection of Virtual Asset Users; Act on Reporting and Using Specified Financial Transaction Information"
     },
@@ -25313,7 +25452,8 @@
     },
     "flags": [
       "patched:qa-key2",
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-key2"
     ],
     "fx_volatility": {
       "currency": "KRW",
@@ -25927,21 +26067,25 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "legal_regulated",
-      "summary_en": "The 2026 framework treats money-backed stablecoins as digital financial assets and regulates their circulation and platforms. The precise issuer authorisation route requires further verification.",
-      "summary_zh": "2026年监管框架将货币支持的稳定币列为数字金融资产，并监管其流通和交易平台。发行人的具体授权路径仍需核实。",
-      "confidence": "low",
+      "summary_en": "The AIFC has a licensing framework for fiat-backed stablecoin issuers. Separately, Kazakhstan regulates money-backed stablecoins as digital financial assets; the national issuer authorisation route needs further verification.",
+      "summary_zh": "阿斯塔纳国际金融中心对法币支持的稳定币发行实行许可。哈萨克斯坦另将货币支持的稳定币列为数字金融资产，国家层面的发行授权路径仍需核实。",
+      "confidence": "medium",
       "sources": [
+        {
+          "title": "AFSA: first fiat stablecoin issuer licence",
+          "url": "https://afsa.aifc.kz/afsa-grants-first-stablecoin-issuer-license/"
+        },
         {
           "title": "National Bank of Kazakhstan: digital asset regulation",
           "url": "https://nationalbank.kz/en/news/informacionnye-soobshcheniya/19193"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
-      "nuance_en": "Money-backed digital assets regulated",
-      "nuance_zh": "货币支持的数字资产受监管",
-      "key_law": "Law on Digital Assets",
-      "regulator": "National Bank of Kazakhstan",
+      "nuance_en": "AIFC licenses fiat-backed stablecoin issuers",
+      "nuance_zh": "阿斯塔纳金融中心许可法币稳定币发行",
+      "key_law": "AIFC Rules on Digital Asset Activities; Law on Digital Assets",
+      "regulator": "Astana Financial Services Authority; National Bank of Kazakhstan",
       "in_force": true
     },
     "fx_controls": {
@@ -25962,7 +26106,8 @@
     },
     "flags": [
       "patched:qa-key",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-asia-south-central-west"
     ],
     "fx_volatility": {
       "currency": "KZT",
@@ -26143,18 +26288,25 @@
       "status": "partial",
       "nuance_en": "Selected crypto activities under pilot",
       "nuance_zh": "部分加密活动获准试点",
-      "summary_en": "Authorities have permitted selected cryptocurrency activities under a pilot. A stablecoin-specific issuer regime was not verified.",
-      "summary_zh": "当局允许部分加密业务试点；尚未确认专门的稳定币发行制度。",
+      "summary_en": "Selected cryptocurrency activities are permitted under a pilot. In 2026 banks were told to block card channels for crypto purchases on unlicensed foreign platforms. A stablecoin-specific issuer regime was not verified.",
+      "summary_zh": "部分加密业务获准试点。2026年央行要求银行封堵通过未获许可境外平台购买加密资产的银行卡渠道；尚未确认专门的稳定币发行制度。",
       "crypto_general": "restricted",
       "confidence": "medium",
       "sources": [
         {
-          "title": "Lao PDR 2023 Article IV consultation",
+          "title": "Lao PDR: Technical assistance on crypto-asset regulation",
           "url": "https://www.elibrary.imf.org/view/journals/002/2023/319/article-A001-en.xml",
           "publisher": "IMF"
+        },
+        {
+          "title": "Laos orders banks to block crypto purchases on unlicensed foreign platforms",
+          "url": "https://laotiantimes.com/2026/09/28/laos-orders-banks-to-block-crypto-purchases-on-unlicensed-foreign-platforms",
+          "publisher": "Laotian Times",
+          "date": "2026-09-28"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29",
+      "regulator": "Bank of the Lao PDR; Ministry of Technology and Communications"
     },
     "fx_controls": {
       "level": "strict",
@@ -26180,7 +26332,8 @@
       "note_en": "The kip is managed, with substantial exchange market pressures."
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-asia-east-southeast"
     ],
     "fx_volatility": {
       "currency": "LAK",
@@ -28968,11 +29121,11 @@
     "name_zh": "摩尔多瓦",
     "sovereign_iso2": null,
     "stablecoin": {
-      "status": "partial",
-      "nuance_en": "Crypto law begins March 2027",
-      "nuance_zh": "加密资产法2027年3月生效",
-      "summary_en": "The 2026 crypto-assets law partially transposes MiCA, but takes effect on 17 March 2027. Local virtual-asset services have faced restrictions before commencement.",
-      "summary_zh": "2026年加密资产法部分引入 MiCA，2027年3月17日生效；此前本地虚拟资产服务受到限制。",
+      "status": "legal_regulated",
+      "nuance_en": "Enacted; effective 17 March 2027",
+      "nuance_zh": "已立法，2027年3月17日生效",
+      "summary_en": "Law 180/2026 establishes authorisation for public offers of asset-referenced tokens and rules for e-money tokens. It enters into force on 17 March 2027; implementing measures remain to be adopted.",
+      "summary_zh": "第180/2026号法为资产参考代币公开发行设立授权制度，并规定电子货币代币规则；法律于2027年3月17日生效，配套措施仍待制定。",
       "confidence": "high",
       "sources": [
         {
@@ -28984,10 +29137,12 @@
           "url": "https://legix.md/aviz/2026/22-22"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Law No. 180/2026",
       "effective_date": "2027-03-17",
-      "crypto_general": "restricted"
+      "crypto_general": "restricted",
+      "in_force": false,
+      "regulator": "National Commission for Financial Market; National Bank of Moldova"
     },
     "fx_controls": {
       "level": "moderate",
@@ -29010,7 +29165,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-europe-other"
     ],
     "fx_volatility": {
       "currency": "MDL",
@@ -29179,7 +29335,7 @@
       "parallel_rate_note_zh": "",
       "direction": "appreciation"
     },
-    "risk_score": 50
+    "risk_score": 30
   },
   {
     "iso2": "ME",
@@ -30491,7 +30647,7 @@
       "sources": [
         {
           "title": "Myanmar Economic Monitor, June 2025",
-          "url": "https://themimu.info/sites/themimu.info/files/documents/Report_Myanmar_Economic_Monitor_Economic_Aftershocks_WB_Jun2025.pdf",
+          "url": "https://documents1.worldbank.org/curated/en/099061125205014652/pdf/P507203-cbcf81b5-0107-4517-8ad7-82b588a6328f.pdf",
           "publisher": "World Bank",
           "date": "2025-06"
         },
@@ -30508,7 +30664,8 @@
       "note_en": "Multiple official and market rates make a single exchange-rate classification approximate."
     },
     "flags": [
-      "patched:qa-fix6"
+      "patched:qa-fix6",
+      "patched:fc-20261129-asia-east-southeast"
     ],
     "fx_volatility": {
       "currency": "MMK",
@@ -30723,11 +30880,13 @@
     },
     "currency_regime": {
       "currency": "MNT",
-      "regime": "crawling_peg",
-      "note_en": "IMF classified the de facto arrangement as crawl-like; the simplified category is approximate."
+      "regime": "managed_float",
+      "note_en": "The IMF classifies the de facto arrangement as stabilized from April 2025; the de jure regime is floating. Managed float is the closest available category.",
+      "note_zh": "国际货币基金组织将2025年4月以来的实际汇率制度列为稳定安排；法定制度为浮动。有管理浮动是最接近的可选分类。"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-asia-east-southeast"
     ],
     "fx_volatility": {
       "currency": "MNT",
@@ -31523,19 +31682,24 @@
       "status": "banned",
       "nuance_en": "Virtual asset activity prohibited",
       "nuance_zh": "禁止虚拟资产业务",
-      "summary_en": "A 2020 central bank circular prohibited virtual asset transactions; the 2026 amendment could not be independently retrieved.",
-      "summary_zh": "央行2020年通函禁止虚拟资产交易；无法独立获取2026年修订文件。",
-      "key_law": "Central Bank Circular 11/GR/2020",
+      "summary_en": "The central bank prohibits virtual asset transactions. A January 2026 amendment adds definitions of virtual assets and service providers to the 2020 prohibition circular.",
+      "summary_zh": "央行禁止虚拟资产交易。2026年1月的修订在2020年禁令通函中增加了虚拟资产及其服务商的定义。",
+      "key_law": "Central Bank Circular 11/GR/2020, amended by Circular 02/GR/2026",
       "crypto_general": "banned",
-      "confidence": "low",
+      "confidence": "medium",
       "sources": [
         {
           "title": "Mauritania enhanced follow-up report",
           "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-fur/MENAFATF-FUR-Mauritania-Nov-2021.pdf",
           "publisher": "FATF"
+        },
+        {
+          "title": "Circular 02/GR/2026 amending the virtual asset prohibition",
+          "url": "https://umef.mr/wp-content/uploads/2026/08/%D8%A7%D9%84%D8%AA%D8%B9%D9%85%D9%8A%D9%85-%D8%B1%D9%82%D9%85-02-2026-%D8%A7%D9%84%D9%85%D8%AA%D8%B6%D9%85%D9%86-%D8%AA%D8%B9%D8%AF%D9%8A%D9%84-%D8%A8%D8%B9%D8%B6-%D8%A3%D8%AD%D9%83%D8%A7%D9%85-%D8%AA%D8%B9%D9%85%D9%8A%D9%85-%D8%A7%D9%84%D9%85%D8%AD%D8%A7%D9%81%D8%B8-%D8%B1%D9%82%D9%85-11-%D9%85-2020-%D9%8A%D8%AA%D8%B9%D9%84%D9%82-%D8%A8%D8%AD%D8%B8%D8%B1-%D8%A7%D9%84%D8%AA%D8%B9%D8%A7%D9%85%D9%84-%D9%81%D9%8A-%D8%A7%D9%84%D8%A3%D8%B5%D9%88%D9%84-%D8%A7%D9%84%D8%A7%D9%81%D8%AA%D8%B1%D8%A7%D8%B6%D9%8A%D8%A9.pdf",
+          "publisher": "Mauritania Financial Intelligence Unit"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Central Bank of Mauritania"
     },
     "fx_controls": {
@@ -31557,7 +31721,8 @@
     },
     "flags": [
       "patched:qa-key2",
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-africa-north-west"
     ],
     "fx_volatility": {
       "currency": "MRU",
@@ -32592,19 +32757,24 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "nuance_en": "2026 strategy identifies VASP framework gap",
-      "nuance_zh": "2026年支付战略指出虚拟资产监管缺口",
-      "summary_en": "The central bank’s 2026–2030 payments strategy says Malawi lacks a defined framework for virtual assets and their service providers.",
-      "summary_zh": "央行2026至2030年支付战略称，虚拟资产及其服务商仍缺乏明确监管框架。",
+      "nuance_en": "Virtual asset framework remains undeveloped",
+      "nuance_zh": "虚拟资产监管框架尚未建立",
+      "summary_en": "A 2025 government risk assessment found no dedicated legal framework for virtual assets or their service providers.",
+      "summary_zh": "2025年政府风险评估认为，虚拟资产及其服务商缺少专门法律框架。",
       "crypto_general": "unclear",
       "confidence": "medium",
       "sources": [
         {
           "title": "National Payments System Vision and Strategy 2026–2030",
           "url": "https://docs.publicnow.com/viewDoc?filename=8175%5CEXT%5CF47CFB7BD1C1EBAF68F56D46CC0E929AB9F52C3E_B52125EFEE4C5FC55AF98BC10D060C35D9CF29E8.PDF"
+        },
+        {
+          "title": "Malawi national virtual asset risk assessment 2025",
+          "url": "https://www.fia.gov.mw/publications/VA_and_VASPs_Risk_Assessment_Report_2025.pdf",
+          "publisher": "Financial Intelligence Authority"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Reserve Bank of Malawi"
     },
     "fx_controls": {
@@ -32624,7 +32794,8 @@
       "regime": "managed_float"
     },
     "flags": [
-      "patched:qa-stablecoin3"
+      "patched:qa-stablecoin3",
+      "patched:fc-20261129-africa-east-middle-south"
     ],
     "fx_volatility": {
       "currency": "MWK",
@@ -32815,11 +32986,12 @@
           "url": "https://www.banxico.org.mx/regulations-and-supervision/normative-issued-by-banco-de-mexico/circular-4-2019/%7B7C7FB718-13FA-2017-D6A3-C81DE3679CED%7D.pdf"
         },
         {
-          "title": "Mexico cryptoasset regulation and legal status",
-          "url": "https://elpais.com/mexico/economia/2026-08-13/mexico-amplia-la-vigilancia-antilavado-con-cercos-a-las-criptomonedas-casinos-e-inmobiliarias.html"
+          "title": "Virtual asset activities and AML reporting",
+          "url": "https://sppld.sat.gob.mx/pld/interiores/activos.html",
+          "publisher": "Servicio de Administración Tributaria"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Banco de México; CNBV"
     },
     "fx_controls": {
@@ -32834,7 +33006,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-americas-mainland"
     ],
     "fx_volatility": {
       "currency": "MXN",
@@ -33041,8 +33214,8 @@
       "confidence": "high",
       "sources": [
         {
-          "title": "Foreign exchange policy: borrowing",
-          "url": "https://www.bnm.gov.my/-/fep/res-rule3",
+          "title": "Foreign Exchange Policy Notices",
+          "url": "https://www.bnm.gov.my/en/our-roles/ringgit-and-financial-markets/foreign-exchange-policy/policies/notices/",
           "publisher": "Bank Negara Malaysia"
         }
       ]
@@ -33051,6 +33224,9 @@
       "currency": "MYR",
       "regime": "managed_float"
     },
+    "flags": [
+      "patched:fc-20261129-asia-east-southeast"
+    ],
     "fx_volatility": {
       "currency": "MYR",
       "window_start": "2023-11-27",
@@ -34322,25 +34498,20 @@
           "title": "Regulations for non-security virtual assets",
           "url": "https://www.cbn.gov.ng/Out/2026/CCD/REGULATIONS%20FOR%20THE%20OPERATIONS%20OF%20NON-SECURITY%20VIRTUAL%20ASSETS%20IN%20NIGERIA.pdf",
           "publisher": "Central Bank of Nigeria"
-        },
-        {
-          "title": "Nigeria introduces stablecoin licensing rules",
-          "url": "https://www.theblock.co/news/regulation/2026-11-06-nigerias-central-bank-introduces-stablecoin-licensing-rules-bans-algorithmic-versions-435867",
-          "publisher": "The Block"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "in_force": true
     },
     "fx_controls": {
       "level": "moderate",
-      "note_en": "The exchange rate has been liberalized, but the IMF identifies remaining restrictions on some current international payments.",
-      "note_zh": "汇率已趋于市场化，但IMF指出部分经常项目国际付款仍受限制。",
+      "note_en": "The naira floats, but the IMF reported five current-payment restrictions in April 2026, including limits on travel and some foreign transfers.",
+      "note_zh": "奈拉实行浮动汇率；IMF报告称，截至2026年4月仍有五项经常项目付款限制，包括旅行及部分境外汇款限额。",
       "confidence": "high",
       "sources": [
         {
-          "title": "Nigeria 2025 informational annex",
-          "url": "https://www.elibrary.imf.org/view/journals/002/2025/157/article-A002-en.xml",
+          "title": "Nigeria 2026 Article IV consultation and informational annex",
+          "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1ngaea2026001.pdf",
           "publisher": "IMF"
         }
       ]
@@ -34350,7 +34521,9 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-africa-north-west",
+      "patched:fc-20261129-key"
     ],
     "fx_volatility": {
       "currency": "NGN",
@@ -36884,12 +37057,16 @@
     },
     "fx_controls": {
       "level": "strict",
-      "note_en": "Foreign exchange shortages and rationing persist, with low priority for some capital and dividend transactions.",
-      "note_zh": "外汇短缺和配给仍在持续，部分资本及股息交易的优先级较低。",
+      "note_en": "Foreign exchange shortages persist, although the IMF reports easing and the central bank says the backlog has fallen significantly; priority rules still affect some capital and dividend payments.",
+      "note_zh": "外汇短缺仍然存在，但IMF称情况有所缓解，央行称积压订单已大幅减少；优先顺序规则仍影响部分资本及股息付款。",
       "sources": [
         {
           "title": "IMF Papua New Guinea 2026 review",
           "url": "https://www.elibrary.imf.org/view/journals/002/2026/129/article-A001-en.xml"
+        },
+        {
+          "title": "IMF October 2026 Papua New Guinea review",
+          "url": "https://www.imf.org/en/news/articles/2026/10/06/pr26322-imf-agreement-papua-new-guinea-extended-credit-facility-resilience-sustainability"
         }
       ],
       "confidence": "high"
@@ -36902,7 +37079,8 @@
     },
     "flags": [
       "patched:qa-stablecoin2",
-      "patched:qa-urls"
+      "patched:qa-urls",
+      "patched:fc-20261129-oceania-antarctic"
     ],
     "fx_volatility": {
       "currency": "PGK",
@@ -37083,8 +37261,8 @@
       "status": "partial",
       "nuance_en": "SEC CASP rules; BSP licensing moratorium",
       "nuance_zh": "证监会监管服务商，央行暂停发牌",
-      "summary_en": "SEC crypto-asset service provider rules apply alongside BSP VASP rules; the BSP continues a moratorium on new VASP licences. A dedicated stablecoin issuer regime was not verified.",
-      "summary_zh": "证监会加密资产服务商规则与央行虚拟资产服务商规则并行；央行继续暂停发放新牌照。尚未确认专门的稳定币发行制度。",
+      "summary_en": "SEC crypto-asset service provider rules apply alongside BSP VASP rules and a moratorium on new VASP licences. BSP 2026 listing guidance addresses stablecoins and reserves; a dedicated stablecoin issuer regime was not verified.",
+      "summary_zh": "证监会加密资产服务商规则与央行虚拟资产服务商规则并行，央行继续暂停发放新牌照。央行2026年上币指引涵盖稳定币及储备；尚未确认专门的稳定币发行制度。",
       "crypto_general": "legal_regulated",
       "confidence": "medium",
       "sources": [
@@ -37097,9 +37275,15 @@
           "url": "https://www.bsp.gov.ph/Regulations/Issuances/2025/M-2025-031.pdf",
           "publisher": "Bangko Sentral ng Pilipinas",
           "date": "2025"
+        },
+        {
+          "title": "Coin/token listing guidelines for VASPs",
+          "url": "https://www.bsp.gov.ph/Regulations/Issuances/2026/M-2026-023.pdf",
+          "publisher": "Bangko Sentral ng Pilipinas",
+          "date": "2026"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Bangko Sentral ng Pilipinas; Securities and Exchange Commission"
     },
     "fx_controls": {
@@ -37120,7 +37304,8 @@
       "regime": "managed_float"
     },
     "flags": [
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-key2"
     ],
     "fx_volatility": {
       "currency": "PHP",
@@ -37305,16 +37490,25 @@
       "sources": [
         {
           "title": "PVARA advisory on virtual assets",
-          "url": "https://www.pvara.gov.pk/advisories/virtual-asset-announcements-and-activities"
+          "url": "https://pvara.gov.pk/advisories/virtual-asset-announcements-and-activities"
+        },
+        {
+          "title": "Virtual Assets Act 2026, Pakistan Gazette",
+          "url": "https://staging.na.gov.pk/uploads/documents/69aae92ebf61c_955.pdf"
+        },
+        {
+          "title": "PVARA transitional guidance",
+          "url": "https://www.pvara.gov.pk/"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
       "nuance_en": "Stablecoin issuance requires prior authorisation",
       "nuance_zh": "稳定币发行须事先获授权",
       "key_law": "Virtual Assets Act, 2026; Virtual Asset Services Regulations, 2026",
       "regulator": "Pakistan Virtual Assets Regulatory Authority",
-      "in_force": true
+      "in_force": true,
+      "effective_date": "2026-03-05"
     },
     "fx_controls": {
       "level": "moderate",
@@ -37334,7 +37528,8 @@
     },
     "flags": [
       "patched:qa-key",
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-asia-south-central-west"
     ],
     "fx_volatility": {
       "currency": "PKR",
@@ -37515,8 +37710,8 @@
       "status": "legal_regulated",
       "nuance_en": "MiCA stablecoin rules in force",
       "nuance_zh": "MiCA稳定币规则生效",
-      "summary_en": "MiCA regulates public offers of asset-referenced tokens and e-money tokens, with authorisation or notification requirements depending on the issuer and token. Crypto-asset services are also regulated. Domestic implementation and the designation of competent authorities have faced delays.",
-      "summary_zh": "MiCA监管资产参考代币和电子货币代币的公开发行，发行人须按类型满足授权或通知要求；加密资产服务亦受监管。波兰国内配套立法和主管机关指定曾遭延误。",
+      "summary_en": "MiCA regulates asset-referenced and e-money tokens. Poland has lacked a designated competent authority for asset-referenced tokens and crypto-asset services after repeated vetoes of domestic legislation, complicating local authorisation; cross-border MiCA services remain possible.",
+      "summary_zh": "MiCA监管资产参考代币和电子货币代币。波兰国内配套法案屡遭否决，资产参考代币及加密资产服务主管机关尚未指定，本地授权因而受阻；跨境MiCA服务仍可开展。",
       "key_law": "Regulation (EU) 2023/1114 (MiCA), Titles III and IV",
       "effective_date": "2024-06-30",
       "crypto_general": "legal_regulated",
@@ -37531,9 +37726,14 @@
           "title": "Blockchain law in Poland 2026",
           "url": "https://wlaw.pl/en/legal500-blockchain-law-poland-2026/",
           "publisher": "Wardyński & Partners"
+        },
+        {
+          "title": "Statement on the lack of a competent authority for crypto-assets",
+          "url": "https://www.knf.gov.pl/knf/en/komponenty/img/Statement_of_the_Polish_Financial_Supervision_Authority_97112.pdf",
+          "publisher": "Polish Financial Supervision Authority"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "in_force": true
     },
     "fx_controls": {
@@ -37554,7 +37754,8 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix1"
+      "patched:qa-fix1",
+      "patched:fc-20261129-europe-eu-eea"
     ],
     "fx_volatility": {
       "currency": "PLN",
@@ -38368,12 +38569,12 @@
       "confidence": "medium",
       "sources": [
         {
-          "title": "National Payments Law No. 41 of 2022",
-          "url": "https://regalert.today/document/law-no-41-of-2022-concerning-the-national-payments-b23a9112-5123-4105-a6cb-3086be058198",
-          "publisher": "Palestine Monetary Authority"
+          "title": "National Payments Law No. 41 of 2022, official text",
+          "url": "https://mjr.ogb.gov.ps/Decrees/ViewText/33225",
+          "publisher": "Palestinian Official Gazette"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "banned",
       "nuance_en": "Trading banned pending regulation",
       "nuance_zh": "监管出台前禁止虚拟资产交易",
@@ -38400,6 +38601,7 @@
     },
     "flags": [
       "patched:qa-key2",
+      "patched:fc-20261129-asia-south-central-west",
       "anchor:ILS"
     ],
     "fx_volatility": {
@@ -40072,8 +40274,8 @@
       "status": "partial",
       "nuance_en": "Domestic crypto payments restricted",
       "nuance_zh": "境内加密支付受限",
-      "summary_en": "A cryptocurrency law took effect on 1 September 2026 and provides for regulated intermediaries. Domestic crypto payments remain restricted; a separate stablecoin framework was under consultation.",
-      "summary_zh": "加密货币法于2026年9月1日生效，规定受监管的中介机构。境内加密支付仍受限制；稳定币专门框架仍在征询。",
+      "summary_en": "The digital-currency law took effect on 1 September 2026; domestic crypto payments remain restricted. From 17 November, USDT may be publicly traded, subject to investor rules. A separate ruble stablecoin framework was consulted on.",
+      "summary_zh": "数字货币法于2026年9月1日生效，境内加密支付仍受限制。自11月17日起，USDT可在投资者规则约束下公开交易；卢布稳定币专门框架曾公开征询。",
       "confidence": "medium",
       "sources": [
         {
@@ -40083,9 +40285,13 @@
         {
           "title": "Bank of Russia stablecoin consultation",
           "url": "https://www.cbr.ru/eng/press/event/?id=32666"
+        },
+        {
+          "title": "Bank of Russia: cryptocurrencies for non-qualified investors",
+          "url": "https://www.cbr.ru/eng/press/event?id=32966"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "restricted",
       "effective_date": "2026-09-01",
       "regulator": "Bank of Russia"
@@ -40112,7 +40318,8 @@
     },
     "flags": [
       "patched:qa-key3",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-europe-other"
     ],
     "fx_volatility": {
       "currency": "RUB",
@@ -40299,11 +40506,15 @@
       "confidence": "medium",
       "sources": [
         {
+          "title": "Rwanda Law No. 023/2026, Official Gazette",
+          "url": "https://www.minijust.gov.rw/fileadmin/user_upload/Minijust/Official_gazettes_2/____2026_Igazeti_ya_Leta/____GICURASI-May-Mai/OG_n___Special_of_28.05.2026__Ubucuruzi_bw_Umutungno_koranabuhanga.pdf"
+        },
+        {
           "title": "Rwanda CMA: draft implementing regulations",
           "url": "https://www.cma.rw/news-publications/press-center/invitation-for-public-comments-on-the-draft-regulations-implementing-the-law-regulating-virtual-asset-business-in-rwanda"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Law No. 023/2026 regulating virtual asset business",
       "effective_date": "2026-05-28",
       "regulator": "Capital Market Authority and National Bank of Rwanda",
@@ -40328,7 +40539,8 @@
     "flags": [
       "patched:qa-key",
       "patched:qa-fix1",
-      "patched:qa-fix2"
+      "patched:qa-fix2",
+      "patched:fc-20261129-africa-east-middle-south"
     ],
     "fx_volatility": {
       "currency": "RWF",
@@ -41573,8 +41785,8 @@
       "status": "partial",
       "nuance_en": "MAS stablecoin legislation still pending",
       "nuance_zh": "稳定币立法仍待落实",
-      "summary_en": "MAS finalised its single-currency stablecoin policy framework in 2023, but consulted in 2026 on legislative amendments needed to implement it. The dedicated issuer regime has not been verified as in force.",
-      "summary_zh": "新加坡金融管理局于2023年确定单一货币稳定币政策框架，并于2026年就落实框架所需的修法征求意见。尚未核实专门发行监管制度已生效。",
+      "summary_en": "MAS published its single-currency stablecoin policy in 2023. Its consultation on Payment Services Act amendments to implement the issuer framework closed on 16 October 2026; enactment has not been verified.",
+      "summary_zh": "新加坡金融管理局于2023年公布单一货币稳定币政策。落实发行监管框架所需的《支付服务法》修法咨询于2026年10月16日结束；尚未核实修法已通过。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
@@ -41583,7 +41795,7 @@
           "url": "https://www.mas.gov.sg/publications/consultations/2026/consultation-on-proposed-amendments-to-the-payment-services-act-for-stablecoin-regulation"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Monetary Authority of Singapore"
     },
     "fx_controls": {
@@ -41606,7 +41818,8 @@
     },
     "flags": [
       "patched:qa-key",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-key"
     ],
     "fx_volatility": {
       "currency": "SGD",
@@ -45418,8 +45631,8 @@
       "status": "partial",
       "nuance_en": "Stablecoins allowed in regulated trading",
       "nuance_zh": "受监管交易可用稳定币",
-      "summary_en": "The SEC permits specified stablecoins in regulated digital asset trading. Baht-backed payment tokens may fall under e-money rules; a separate general stablecoin issuer regime was not verified.",
-      "summary_zh": "证监会允许指定稳定币用于受监管的数字资产交易；泰铢支付代币可能适用电子货币规则。",
+      "summary_en": "The SEC permits specified stablecoins in regulated digital asset trading. In September 2026 its board approved principles for supervising stablecoin transactions by digital asset operators; baht-backed payment tokens may also fall under e-money rules.",
+      "summary_zh": "泰国证监会允许指定稳定币用于受监管的数字资产交易，并于2026年9月批准监管数字资产经营者稳定币交易的原则；泰铢支付代币亦可能适用电子货币规则。",
       "crypto_general": "legal_regulated",
       "confidence": "medium",
       "sources": [
@@ -45432,9 +45645,13 @@
           "title": "Bank of Thailand clarification on stablecoins",
           "url": "https://www.bot.or.th/en/news-and-media/news/news-20210319-2.html",
           "publisher": "Bank of Thailand"
+        },
+        {
+          "title": "SEC approves principles for stablecoin transaction supervision",
+          "url": "https://www.sec.or.th/EN/Pages/News_Detail.aspx?SECID=13294"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Securities and Exchange Commission; Bank of Thailand"
     },
     "fx_controls": {
@@ -45459,6 +45676,9 @@
       "currency": "THB",
       "regime": "managed_float"
     },
+    "flags": [
+      "patched:fc-20261129-key"
+    ],
     "fx_volatility": {
       "currency": "THB",
       "window_start": "2023-11-27",
@@ -46045,17 +46265,23 @@
       "status": "partial",
       "nuance_en": "No VASP framework in 2024",
       "nuance_zh": "2024年尚无服务商监管框架",
-      "summary_en": "The 2024 APG assessment found no VASP licensing or AML framework. Parliament approved a financial-system bill in 2026; the current application to stablecoins remains uncertain.",
-      "summary_zh": "亚太反洗钱组织2024年评估称尚无虚拟资产服务商许可或反洗钱框架。议会2026年通过金融体系法案，其对稳定币的适用情况仍不明确。",
+      "summary_en": "The 2024 APG assessment found no VASP licensing or AML framework. Law No. 10/2026 established a general financial-system and banking framework; its application to stablecoins remains uncertain.",
+      "summary_zh": "亚太反洗钱组织2024年评估称尚无虚拟资产服务商许可或反洗钱框架。2026年第10号法律建立一般金融及银行体系框架，其对稳定币的适用情况仍不明确。",
       "crypto_general": "unclear",
       "confidence": "low",
       "sources": [
         {
           "title": "APG Timor-Leste mutual evaluation",
           "url": "https://www.fatf-gafi.org/content/dam/fatf-gafi/fsrb-mer/Timor-Leste-MER-APG-June-2024.pdf.coredownload.inline.pdf"
+        },
+        {
+          "title": "Law No. 10/2026, General Regime of the Financial System and Banking Activity",
+          "url": "https://www.bancocentral.tl/media/laws/255/255_en.pdf",
+          "publisher": "Central Bank of Timor-Leste",
+          "date": "2026-08-12"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "regulator": "Central Bank of Timor-Leste"
     },
     "fx_controls": {
@@ -46078,7 +46304,8 @@
       "note_en": "The US dollar is the main currency; domestic centavo coins circulate."
     },
     "flags": [
-      "patched:qa-stablecoin"
+      "patched:qa-stablecoin",
+      "patched:fc-20261129-asia-east-southeast"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -46870,20 +47097,20 @@
     "sovereign_iso2": null,
     "stablecoin": {
       "status": "partial",
-      "summary_en": "Crypto asset service providers require Capital Markets Board authorisation under the 2024 law. Crypto assets cannot be used directly or indirectly for payments.",
-      "summary_zh": "2024年法律要求加密资产服务商取得资本市场委员会许可；加密资产不得直接或间接用于支付。",
+      "summary_en": "Crypto asset service providers require Capital Markets Board authorisation under the 2024 law. Crypto payments are prohibited, and a dedicated stablecoin framework remains absent.",
+      "summary_zh": "2024年法律要求加密资产服务商取得资本市场委员会许可；加密支付被禁止，尚无稳定币专门监管制度。",
       "confidence": "high",
       "sources": [
         {
-          "title": "Capital Markets Board: crypto asset service provider rules",
-          "url": "https://spk.gov.tr/duyurular/basin-duyurulari/2025/kripto-varlik-hizmet-saglayicilarina-iliskin-iki-teblig-yayimlandi"
+          "title": "FSB peer review of Türkiye, November 2026",
+          "url": "https://www.fsb.org/2026/11/peer-review-of-turkiye/"
         },
         {
           "title": "Central Bank: regulation on disuse of crypto assets in payments",
           "url": "https://www.tcmb.gov.tr/wps/wcm/connect/c241af16-e730-45b5-bb0d-31d3af28884e/Regulation%2Bon%2Bthe%2BDisuse%2Bof%2BCrypto%2BAssets%2Bin%2BPayments.pdf?CACHE=NONE&CONTENTCACHE=NONE&MOD=AJPERES"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "crypto_general": "legal_regulated",
       "nuance_en": "Licensed providers; crypto payments prohibited",
       "nuance_zh": "服务商持牌，加密支付被禁",
@@ -46892,13 +47119,13 @@
     },
     "fx_controls": {
       "level": "moderate",
-      "note_en": "Export proceeds have been subject to repatriation and mandatory conversion rules; the latest verified 35% surrender requirement ran through July 2026, and its later status is unverified.",
-      "note_zh": "出口收入曾受汇回和强制结汇规定约束；已核实的35%结汇要求至2026年7月，之后状态未核实。",
-      "confidence": "low",
+      "note_en": "Export proceeds are subject to repatriation and mandatory conversion; the 35% surrender requirement was extended through 31 January 2027.",
+      "note_zh": "出口收入须按规定汇回和结汇；35%强制结汇要求已延长至2027年1月31日。",
+      "confidence": "high",
       "sources": [
         {
-          "title": "Central Bank export circular, April 2026",
-          "url": "https://www.tcmb.gov.tr/wps/wcm/connect/e90670f7-fc2e-453c-acd3-88098334b484/%C4%B0hracat%2BGenelgesi_nisan_2026.pdf?MOD=AJPERES"
+          "title": "OECD/UNCTAD report on G20 investment measures, November 2026",
+          "url": "https://www.oecd.org/content/dam/oecd/en/publications/reports/2026/11/33rd-oecd-unctad-report-on-g20-investment-measures_3908c9bf/418cfab1-en.pdf"
         },
         {
           "title": "IMF Türkiye 2025 Article IV report",
@@ -46914,7 +47141,8 @@
     },
     "flags": [
       "patched:qa-key3",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-asia-south-central-west"
     ],
     "fx_volatility": {
       "currency": "TRY",
@@ -47524,10 +47752,10 @@
       "status": "legal_regulated",
       "nuance_en": "Enacted; commencement date TBD",
       "nuance_zh": "已立法，生效日期待定",
-      "summary_en": "The Virtual Asset Service Act provides for stablecoin licensing, but its commencement date had not been set in the sources reviewed. Taiwan has its own regulatory regime.",
-      "summary_zh": "《虚拟资产服务法》设有稳定币牌照规定，但所查资料显示施行日期尚未确定。",
+      "summary_en": "The Virtual Asset Service Act was promulgated on 22 July 2026 and provides for stablecoin issuer licensing. The Ministry of Justice lists its commencement as not yet determined; the Executive Yuan sets the date.",
+      "summary_zh": "《虚拟资产服务法》于2026年7月22日公布，规定稳定币发行须获许可。法务部列示施行日期尚未确定，将由行政院决定。",
       "crypto_general": "legal_regulated",
-      "confidence": "low",
+      "confidence": "medium",
       "sources": [
         {
           "title": "Virtual Asset Service Act",
@@ -47546,7 +47774,7 @@
           "date": "2026-06-30"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Virtual Asset Service Act",
       "regulator": "Financial Supervisory Commission",
       "in_force": false
@@ -47577,7 +47805,9 @@
       "patched:qa-fix1",
       "patched:qa-fix2",
       "patched:qa-fix3",
-      "patched:qa-fix5"
+      "patched:qa-fix5",
+      "patched:fc-20261129-asia-east-southeast",
+      "patched:fc-20261129-key"
     ],
     "fx_volatility": {
       "currency": "TWD",
@@ -48606,19 +48836,27 @@
       "status": "legal_regulated",
       "nuance_en": "Enacted, effective 18 January 2027",
       "nuance_zh": "已立法，2027年1月18日生效",
-      "summary_en": "The GENIUS Act establishes a federal payment stablecoin issuer framework. The Act and key issuer requirements take effect on 18 January 2027; implementation and transition continue.",
-      "summary_zh": "《GENIUS法案》建立联邦支付稳定币发行监管框架。法案及主要发行要求于2027年1月18日生效，配套实施和过渡安排仍在推进。",
+      "summary_en": "Signed 18 July 2025, the GENIUS Act and OCC final rule take effect 18 January 2027. Issuance generally requires prior approval then; regulators may grant up to 12-month waivers for eligible pending applications. Certain distribution restrictions start in July 2028.",
+      "summary_zh": "GENIUS法案于2025年7月18日签署，法案及OCC最终规则于2027年1月18日生效。届时发行通常须事先获准；符合条件的待审申请可获最长12个月豁免。部分销售限制于2028年7月开始。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
         {
-          "title": "OCC final GENIUS Act rule and commencement",
-          "url": "https://occ.treas.gov/news-issuances/news-releases/2026/nr-occ-2026-92.html"
+          "title": "OCC GENIUS Act final rule",
+          "url": "https://www.occ.gov/news-issuances/bulletins/2026/bulletin-2026-50.html"
+        },
+        {
+          "title": "OCC application waivers and prior approval",
+          "url": "https://www.occ.treas.gov/news-issuances/bulletins/2026/bulletin-2026-51.html"
+        },
+        {
+          "title": "Federal Reserve proposed rule and transition",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-09-29/html/2026-19860.htm"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "GENIUS Act",
-      "regulator": "Federal and state payment stablecoin regulators",
+      "regulator": "OCC; Federal Reserve; FDIC; NCUA; Treasury; state regulators",
       "effective_date": "2027-01-18",
       "in_force": false
     },
@@ -48641,7 +48879,8 @@
     "flags": [
       "patched:qa-key",
       "patched:qa-fix1",
-      "patched:qa-fix4a"
+      "patched:qa-fix4a",
+      "patched:fc-20261129-key"
     ],
     "fx_volatility": {
       "currency": "USD",
@@ -49458,13 +49697,18 @@
     },
     "fx_controls": {
       "level": "unclear",
-      "note_en": "Current payments are generally open; the scope of capital controls could not be verified.",
-      "note_zh": "经常项目付款通常开放，但尚未核实资本管制范围。",
+      "note_en": "Current payments are generally open. The IMF reported controls on capital transactions in 2019, but their current scope requires verification.",
+      "note_zh": "经常项目付款通常开放。IMF在2019年报告存在资本交易管制，但现行范围仍待核实。",
       "confidence": "low",
       "sources": [
         {
           "title": "Eastern Caribbean exchange-control instruments",
           "url": "https://www.investcaricom.org/market-rating-index/evidence/national-law/exchange-control/"
+        },
+        {
+          "title": "IMF AREAER 2019: St. Vincent and the Grenadines",
+          "url": "https://www.imf.org/-/media/files/publications/areaer/aeiea2019001-overview.pdf",
+          "publisher": "IMF"
         }
       ]
     },
@@ -49477,7 +49721,8 @@
     },
     "flags": [
       "patched:qa-fx",
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-americas-caribbean"
     ],
     "fx_volatility": {
       "currency": "XCD",
@@ -50290,12 +50535,12 @@
           "url": "https://ssc.gov.vn/cs/idcplg?IdcService=GET_FILE&allowInterrupt=1&dDocName=APPSSCGOVVN1620162698&dID=170615&filename=Resolution+No.05.pdf"
         },
         {
-          "title": "Vietnam cryptocurrencies: legal framework and market outlook",
-          "url": "https://www.pwc.com/vn/en/publications/2025/vietnam-cryptocurrencies.pdf",
-          "publisher": "PwC"
+          "title": "Resolution 05/2025/NQ-CP, English translation",
+          "url": "https://static3.luatvietnam.vn/uploaded/vietlawfile/2025/10/05_2025_nq_cp_231025170046.pdf",
+          "publisher": "LuatVietnam"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Resolution 05/2025/NQ-CP",
       "regulator": "Ministry of Finance; State Bank of Vietnam"
     },
@@ -50323,7 +50568,8 @@
       "note_en": "The State Bank of Vietnam manages the dong with reference to the US dollar."
     },
     "flags": [
-      "patched:qa-key3"
+      "patched:qa-key3",
+      "patched:fc-20261129-asia-east-southeast"
     ],
     "fx_volatility": {
       "currency": "VND",
@@ -50924,16 +51170,16 @@
       "summary_zh": "央行提示加密货币风险；未核实稳定币发行专项制度。",
       "sources": [
         {
-          "title": "Central Bank cryptocurrency warning",
-          "url": "https://mpmc.gov.ws/pr-pr020918-01/",
-          "publisher": "Government of Samoa"
+          "title": "Central Bank of Samoa cryptocurrency notices",
+          "url": "https://cbs.gov.ws/cryptocurrency",
+          "publisher": "Central Bank of Samoa"
         }
       ],
       "confidence": "low",
       "crypto_general": "unclear",
       "nuance_en": "Central bank warns about cryptocurrency",
       "nuance_zh": "央行提示加密货币风险",
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
@@ -50953,7 +51199,8 @@
       "anchor": "basket"
     },
     "flags": [
-      "patched:qa-stablecoin2"
+      "patched:qa-stablecoin2",
+      "patched:fc-20261129-oceania-antarctic"
     ],
     "fx_volatility": {
       "currency": "WST",
@@ -51764,24 +52011,33 @@
       "status": "partial",
       "nuance_en": "Crypto service licensing",
       "nuance_zh": "加密服务须持牌",
-      "summary_en": "Crypto assets are regulated as financial products and relevant service providers require authorisation. A separate stablecoin issuance law was not yet in force in the OECD review.",
-      "summary_zh": "加密资产作为金融产品受到监管，相关服务商须获授权；经合组织报告称稳定币发行专法尚未生效。",
+      "summary_en": "Crypto assets are regulated as financial products and relevant service providers require authorisation. A 2026 intergovernmental discussion paper examines how existing regulation could apply to rand-pegged stablecoins; a dedicated issuer regime was not verified.",
+      "summary_zh": "加密资产作为金融产品受到监管，相关服务商须获授权。2026年跨部门讨论文件研究现有法规如何适用于锚定兰特的稳定币；尚未核实专门发行制度。",
       "crypto_general": "legal_regulated",
       "confidence": "high",
       "sources": [
         {
           "title": "Africa Capital Markets Report 2026: crypto-assets",
           "url": "https://www.oecd.org/en/publications/2026/11/africa-capital-markets-report-2026_a5928b5c/full-report/developments-in-crypto-asset-and-stablecoin-markets-in-africa_a5934f7c.html"
+        },
+        {
+          "title": "IFWG discussion paper on rand stablecoin arrangements",
+          "url": "https://www.ifwg.co.za/Reports/Functional%20analysis%20of%20existing%20regulatory%20frameworks%20and%20rand-pegged%20stablecoin%20arrangements.pdf"
         }
       ],
-      "last_reviewed": "2026-11-27"
+      "last_reviewed": "2026-11-29"
     },
     "fx_controls": {
       "level": "moderate",
-      "note_en": "Transfers within the Common Monetary Area are generally free, while external capital transactions face exchange controls.",
-      "note_zh": "共同货币区内资金转移总体自由，对区外资本交易仍实行外汇管制。",
-      "confidence": "low",
+      "note_en": "Transfers within the Common Monetary Area are generally free; transfers outside it face exchange controls and individual allowances.",
+      "note_zh": "共同货币区内资金转移总体自由；区外转移受外汇管制和个人额度限制。",
+      "confidence": "high",
       "sources": [
+        {
+          "title": "Exchange control frequently asked questions",
+          "url": "https://www.resbank.co.za/en/home/quick-links/frequently-asked-questions",
+          "publisher": "South African Reserve Bank"
+        },
         {
           "title": "Bank of Namibia exchange control FAQ",
           "url": "https://www.bon.com.na/Informations/FAQ/Exchange-Control.aspx"
@@ -51793,7 +52049,9 @@
       "regime": "floating"
     },
     "flags": [
-      "patched:qa-fix3"
+      "patched:qa-fix3",
+      "patched:fc-20261129-africa-east-middle-south",
+      "patched:fc-20261129-key"
     ],
     "fx_volatility": {
       "currency": "ZAR",
@@ -51980,8 +52238,8 @@
       "confidence": "medium",
       "sources": [
         {
-          "title": "Bank of Zambia Directives on Virtual Assets 2026",
-          "url": "https://regalert.today/document/the-bank-of-zambia-directives-on-virtual-assets-2026-67275152-7980-475a-804f-22f855dc303a"
+          "title": "Client brief on Bank of Zambia virtual asset directives",
+          "url": "https://mmlp.co.zm/wp-content/uploads/2026/11/Landscape-Client-Brief-BOZ-12.11.2026.pdf"
         },
         {
           "title": "Circular 5/2026: registration of virtual asset and stablecoin providers",
@@ -51989,7 +52247,7 @@
           "publisher": "Bank of Zambia"
         }
       ],
-      "last_reviewed": "2026-11-27",
+      "last_reviewed": "2026-11-29",
       "key_law": "Bank of Zambia Directives on Virtual Assets 2026",
       "regulator": "Bank of Zambia"
     },
@@ -52010,7 +52268,8 @@
       "regime": "managed_float"
     },
     "flags": [
-      "patched:qa-stablecoin3"
+      "patched:qa-stablecoin3",
+      "patched:fc-20261129-africa-east-middle-south"
     ],
     "fx_volatility": {
       "currency": "ZMW",
